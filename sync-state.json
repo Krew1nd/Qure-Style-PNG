@@ -1,11 +1,11 @@
 {
   "upstream": "aaANDkk/Qure_Style_SVG",
-  "upstream_commit": "6b72b9e91ad6b362e5a5ea546be972bbc514949b",
+  "upstream_commit": "8bbbb834fbc105010f80ab5b8c5a348d4452a5c4",
   "renderer": "resvg-2.6.2-256-v1",
   "size": 256,
-  "count": 2479,
+  "count": 2480,
   "categories": {
-    "common": 2208,
+    "common": 2209,
     "flag": 271
   },
   "icons": {
@@ -5922,8 +5922,8 @@
       "png_sha256": "1bcf263102784d5c5f12a7b52e8b7eeef788a764ff7e059da46b06b13a3cfc3b"
     },
     "common/PayPal.svg": {
-      "svg_sha256": "95b731ed74b7e17caeecaa694399a2bcbb1a2cae715721fc4b7174e3f2c4befe",
-      "png_sha256": "54c340cacfa9afb78d173e0b6b83700754d6763523383d0adc8794f3e8370096"
+      "svg_sha256": "324c9bdb132c2e1bd2cb7326e0dced98a245803e5041bb3645d69e7f936f3f26",
+      "png_sha256": "513b275d900616b58e829045db8f333a99ab32421cf0a928c33eea60ca11b0b4"
     },
     "common/Paychex.svg": {
       "svg_sha256": "640fb0ad33007be1521149c1102955422c6df4a32ae485e8f5fac90c10f9bcf4",
@@ -6334,8 +6334,8 @@
       "png_sha256": "423d7e8abf49cd82f45b402632f816efcb0beaadfdc82ee90a989f0e9b14a988"
     },
     "common/QQ.svg": {
-      "svg_sha256": "88a27f9f68bc2e9078f66b3c3d83984f72506c47446b9457f085da72be43059c",
-      "png_sha256": "60c91723f7d5f091f7226a0f1ea479acd2271b380914637e250abc778bb112a2"
+      "svg_sha256": "8f2a40c5f0d945d2fff46018f1f055bb830486521dff78de23b02cfcaab320fa",
+      "png_sha256": "5910a7a967095fe5ee0d52c0cb66b33bbdec11058e445ab516d2c6a09f0331cb"
     },
     "common/QQMail.svg": {
       "svg_sha256": "eab9d0cb430da42314438b760f62fda9c85e51e40182dc8f704f35a15a3ae5c7",
@@ -6525,9 +6525,13 @@
       "svg_sha256": "31615ed9ed896211d9b81272d0dd31bcd2772238df50339e627214e2e5ff599e",
       "png_sha256": "5f12016ddee18e5b6baadd59611880f6a07f165848e922eb4fdd7a8ecf3f3736"
     },
-    "common/Reddit.svg": {
+    "common/Reddit(1).svg": {
       "svg_sha256": "eb602cb1a7d9a532b6f221cd793f603f30916c180f80941b1cf6f2d976f2f603",
       "png_sha256": "364d74b89adfc677f02a1c9a1685887bcf028979f4cedf5ef745efb9e244bc9b"
+    },
+    "common/Reddit.svg": {
+      "svg_sha256": "54bb907125b77b82750a593fb46136d17edb962cabc57f05176e28d89a05c73d",
+      "png_sha256": "00a1c126bd9e6bea264d94a784e6758365f13e2422383d83257440fc6d818133"
     },
     "common/Redis.svg": {
       "svg_sha256": "43a67461a1345e3be8a0d8a231b59e40f45ee2ee9999dc45825a0beeb396f82e",
