@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144"><g data-canvas-fit="2px" transform="matrix(1.060606061 0 0 1.060606061 -4.363636364 -4.363636364)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144"/></clipPath></defs><g clip-path="url(#canvas-fit-clip)"><title>XXAI 机场</title><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="24" y1="8" x2="111" y2="140"><stop stop-color="#71DCCB" /><stop offset="1" stop-color="#2DB7B5" /></linearGradient></defs><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 -0.00000048)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000048)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 -0.00000048)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000048)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 -0.00000048)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000048)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 -0.00000048)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000381 0.00000048)"><g transform="matrix(1.14782609 0 0 1.14782609 -10.64347826 -10.64347826)"><path d="M31 21L72 65L113 21M31 123L72 79L113 123" fill="none" stroke="url(#g)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" /></g></g></g></g></g></g></g></g></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <title>XXAI 机场</title>
+  <desc>Qure-style vector redraw of the XXAI mint-teal split geometric X emblem.</desc>
+  <defs>
+    <linearGradient id="xx-top" gradientUnits="userSpaceOnUse" x1="16" y1="10" x2="128" y2="66">
+      <stop offset="0" stop-color="#42F0BE" />
+      <stop offset="0.52" stop-color="#22D6BC" />
+      <stop offset="1" stop-color="#18C2CF" />
+    </linearGradient>
+    <linearGradient id="xx-bot" gradientUnits="userSpaceOnUse" x1="16" y1="78" x2="128" y2="134">
+      <stop offset="0" stop-color="#20DF98" />
+      <stop offset="0.52" stop-color="#19C7B5" />
+      <stop offset="1" stop-color="#13AFC6" />
+    </linearGradient>
+  </defs>
+  <!-- Top downward chevron V -->
+  <path d="M 10.0,12.0 H 41.5 L 72.0,42.5 L 102.5,12.0 H 134.0 C 137.8,12.0 139.6,16.5 136.8,19.2 L 84.8,63.2 C 77.6,69.2 66.4,69.2 59.2,63.2 L 7.2,19.2 C 4.4,16.5 6.2,12.0 10.0,12.0 Z" fill="url(#xx-top)" />
+  <!-- Bottom upward chevron Lambda -->
+  <path d="M 10.0,132.0 H 41.5 L 72.0,101.5 L 102.5,132.0 H 134.0 C 137.8,132.0 139.6,127.5 136.8,124.8 L 84.8,80.8 C 77.6,74.8 66.4,74.8 59.2,80.8 L 7.2,124.8 C 4.4,127.5 6.2,132.0 10.0,132.0 Z" fill="url(#xx-bot)" />
+</svg>

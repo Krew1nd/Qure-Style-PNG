@@ -1,1 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144"><g data-canvas-fit="2px" transform="matrix(1.060606061 0 0 1.060606061 -4.363636364 -4.363636364)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144"/></clipPath></defs><g clip-path="url(#canvas-fit-clip)"><title>iNetS</title><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="24" y1="8" x2="111" y2="140"><stop stop-color="#ADA6FF" /><stop offset="1" stop-color="#6462DF" /></linearGradient></defs><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000000)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000000)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000000)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000000)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000000)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000000)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000000)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000000)"><g transform="matrix(1.53488372 0 0 1.53488372 -38.51162791 -40.04651163)"><path d="M79.804 61.399L79.804 106.503Q79.804 111.206 77.572 113.603Q75.339 116 71.918 116Q68.478 116 66.337 113.548Q64.196 111.078 64.196 106.503L64.196 61.857Q64.196 57.227 66.337 54.885Q68.478 52.525 71.918 52.525Q75.339 52.525 77.572 54.885Q79.804 57.227 79.804 61.399ZM72.082 45.26Q68.825 45.26 66.501 43.266Q64.196 41.271 64.196 37.612Q64.196 34.282 66.556 32.141Q68.935 30 72.082 30Q75.12 30 77.462 31.958Q79.804 33.897 79.804 37.612Q79.804 41.217 77.517 43.248Q75.23 45.26 72.082 45.26Z" fill="url(#g)" /></g></g></g></g></g></g></g></g></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <title>iNetS</title>
+  <desc>Qure-style vector redraw of the iNetS logo with crimson i-dot, electric cyan speed-streaked S, and gradient underline bar.</desc>
+  <defs>
+    <linearGradient id="in-dark" gradientUnits="userSpaceOnUse" x1="40" y1="42" x2="40" y2="96">
+      <stop offset="0" stop-color="#586178" />
+      <stop offset="0.5" stop-color="#2E3444" />
+      <stop offset="1" stop-color="#191D28" />
+    </linearGradient>
+    <linearGradient id="in-dot" gradientUnits="userSpaceOnUse" x1="12" y1="42" x2="12" y2="54">
+      <stop offset="0" stop-color="#FF5B64" />
+      <stop offset="1" stop-color="#D91B28" />
+    </linearGradient>
+    <linearGradient id="in-cyan" gradientUnits="userSpaceOnUse" x1="88" y1="46" x2="138" y2="92">
+      <stop offset="0" stop-color="#45F5DC" />
+      <stop offset="0.55" stop-color="#11D4C2" />
+      <stop offset="1" stop-color="#08A6B8" />
+    </linearGradient>
+    <linearGradient id="in-bar" gradientUnits="userSpaceOnUse" x1="8" y1="100" x2="134" y2="100">
+      <stop offset="0" stop-color="#15D6C2" />
+      <stop offset="0.52" stop-color="#189AC2" />
+      <stop offset="1" stop-color="#1C3F8C" />
+    </linearGradient>
+  </defs>
+  <!-- Red dot of i -->
+  <circle cx="11.2" cy="49.2" r="5.0" fill="url(#in-dot)" />
+  <!-- iNet bold geometric letters -->
+  <g fill="url(#in-dark)">
+    <!-- i stem -->
+    <rect x="6.8" y="58.5" width="8.8" height="31.5" rx="1.5" />
+    <!-- N -->
+    <path d="M 21.0,49.0 H 29.8 L 43.2,74.2 V 49.0 H 51.6 V 90.0 H 43.0 L 29.4,64.4 V 90.0 H 21.0 Z" />
+    <!-- e -->
+    <path fill-rule="evenodd" d="M 70.8,58.0 C 79.4,58.0 84.8,64.2 84.8,73.5 V 76.2 H 64.4 C 65.2,80.4 68.0,82.8 72.2,82.8 C 75.4,82.8 77.8,81.6 79.8,79.8 L 83.8,85.2 C 80.6,88.6 76.4,90.6 71.2,90.6 C 62.0,90.6 56.2,84.2 56.2,74.2 C 56.2,64.4 62.0,58.0 70.8,58.0 Z M 76.8,70.2 C 76.4,66.4 74.2,64.4 70.8,64.4 C 67.4,64.4 65.0,66.6 64.4,70.2 Z" />
+    <!-- t -->
+    <path d="M 90.0,50.5 H 98.2 V 58.8 H 104.5 V 65.5 H 98.2 V 79.6 C 98.2,82.0 99.6,83.2 102.0,83.2 H 105.0 V 90.0 H 99.6 C 92.8,90.0 90.0,86.8 90.0,80.0 V 65.5 H 85.8 V 58.8 H 90.0 Z" />
+  </g>
+  <!-- Electric cyan speed-streaked S -->
+  <g fill="url(#in-cyan)">
+    <!-- Speed lines top -->
+    <rect x="92.0" y="47.2" width="38.5" height="3.2" rx="1.6" />
+    <rect x="133.5" y="47.2" width="6.5" height="3.2" rx="1.6" />
+    <!-- Main bold italic S body -->
+    <path d="M 109.5,53.2 H 134.8 L 132.2,61.0 H 114.6 C 112.4,61.0 111.5,62.0 111.5,63.2 C 111.5,64.6 112.8,65.2 115.6,65.6 L 124.2,66.8 C 131.6,67.8 135.2,71.8 133.8,78.8 C 132.4,86.0 126.6,90.2 117.4,90.2 H 98.0 L 100.6,81.8 H 117.2 C 120.4,81.8 122.4,80.4 122.8,78.4 C 123.1,76.6 121.8,75.4 118.4,74.8 L 109.6,73.4 C 103.0,72.4 99.8,68.2 101.2,61.8 C 102.2,56.6 105.6,53.2 109.5,53.2 Z" />
+    <!-- Extra tiny streak accents -->
+    <rect x="98.0" y="55.0" width="9.0" height="2.6" rx="1.3" />
+    <rect x="103.5" y="64.0" width="11.0" height="2.4" rx="1.2" opacity="0.85" />
+    <rect x="133.0" y="55.2" width="5.0" height="2.6" rx="1.3" />
+  </g>
+  <!-- Crisp gradient underline speed bar -->
+  <rect x="7.0" y="96.5" width="118.0" height="6.4" rx="3.2" fill="url(#in-bar)" />
+</svg>

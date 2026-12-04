@@ -1,1 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144"><g data-canvas-fit="2px" transform="matrix(1.059001513 0 0 1.059001513 -4.142208775 -4.248108926)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144"/></clipPath></defs><g clip-path="url(#canvas-fit-clip)"><title>FSCloud</title><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="24" y1="8" x2="111" y2="140"><stop stop-color="#79BCFF" /><stop offset="1" stop-color="#3172BD" /></linearGradient></defs><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 -0.00000191)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000191)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 -0.00000191)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000191)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 -0.00000191)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 0.00000191)"><g transform="matrix(1.00000000 0 0 1.00000000 0.00000000 -0.00000381)"><g transform="matrix(0.99999988 0 0 0.99999988 0.00000022 0.00000451)"><g transform="matrix(1.06451613 0 0 1.06451613 -4.64516129 -5.70967742)"><path d="M38.356 56.796L19.544 56.796L19.544 68.85L35.27 68.85Q37.451 68.85 38.52 69.837Q39.6 70.814 39.6 72.45Q39.6 74.095 38.51 75.062Q37.42 76.019 35.27 76.019L19.544 76.019L19.544 91.539Q19.544 94.501 18.207 95.93Q16.881 97.36 14.793 97.36Q12.674 97.36 11.337 95.92Q10 94.47 10 91.539L10 55.284Q10 53.227 10.607 51.931Q11.224 50.625 12.52 50.039Q13.826 49.442 15.852 49.442L38.356 49.442Q40.629 49.442 41.74 50.46Q42.85 51.468 42.85 53.104Q42.85 54.77 41.74 55.788Q40.629 56.796 38.356 56.796ZM85.756 82.416Q85.756 86.694 83.555 90.099Q81.354 93.503 77.106 95.437Q72.868 97.36 67.057 97.36Q60.074 97.36 55.548 94.727Q52.329 92.824 50.324 89.667Q48.318 86.499 48.318 83.506Q48.318 81.768 49.521 80.534Q50.725 79.3 52.586 79.3Q54.098 79.3 55.137 80.266Q56.186 81.223 56.927 83.126Q57.832 85.368 58.871 86.88Q59.92 88.392 61.812 89.379Q63.715 90.356 66.8 90.356Q71.038 90.356 73.691 88.381Q76.345 86.396 76.345 83.444Q76.345 81.099 74.915 79.639Q73.486 78.168 71.213 77.397Q68.95 76.625 65.155 75.762Q60.074 74.568 56.649 72.985Q53.234 71.39 51.218 68.644Q49.213 65.898 49.213 61.815Q49.213 57.927 51.332 54.904Q53.461 51.88 57.472 50.265Q61.493 48.64 66.924 48.64Q71.264 48.64 74.432 49.72Q77.6 50.79 79.687 52.579Q81.775 54.358 82.732 56.323Q83.699 58.277 83.699 60.139Q83.699 61.846 82.495 63.214Q81.292 64.582 79.492 64.582Q77.857 64.582 77.003 63.759Q76.149 62.936 75.152 61.075Q73.866 58.411 72.066 56.919Q70.266 55.418 66.286 55.418Q62.583 55.418 60.321 57.043Q58.058 58.668 58.058 60.941Q58.058 62.36 58.829 63.389Q59.601 64.417 60.948 65.158Q62.295 65.898 63.674 66.32Q65.062 66.731 68.24 67.534Q72.231 68.469 75.46 69.591Q78.69 70.712 80.952 72.326Q83.215 73.931 84.48 76.389Q85.756 78.847 85.756 82.416ZM134 81.675Q134 83.928 132.889 86.551Q131.789 89.163 129.403 91.693Q127.027 94.213 123.324 95.786Q119.632 97.36 114.716 97.36Q110.992 97.36 107.938 96.65Q104.883 95.951 102.394 94.46Q99.905 92.958 97.807 90.51Q95.945 88.299 94.629 85.553Q93.312 82.796 92.654 79.68Q91.996 76.564 91.996 73.067Q91.996 67.369 93.652 62.874Q95.308 58.37 98.393 55.181Q101.479 51.983 105.624 50.316Q109.769 48.64 114.458 48.64Q120.177 48.64 124.641 50.923Q129.115 53.196 131.49 56.559Q133.877 59.912 133.877 62.905Q133.877 64.541 132.714 65.795Q131.562 67.05 129.917 67.05Q128.086 67.05 127.171 66.186Q126.255 65.312 125.134 63.193Q123.262 59.696 120.743 57.958Q118.223 56.22 114.52 56.22Q108.647 56.22 105.151 60.694Q101.664 65.158 101.664 73.386Q101.664 78.878 103.207 82.529Q104.749 86.18 107.578 87.98Q110.406 89.78 114.201 89.78Q118.315 89.78 121.154 87.744Q124.003 85.697 125.453 81.737Q126.06 79.876 126.955 78.703Q127.86 77.531 129.855 77.531Q131.562 77.531 132.776 78.724Q134 79.906 134 81.675Z" fill="url(#g)" /></g></g></g></g></g></g></g></g></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <title>FSCloud</title>
+  <desc>Qure-style vector redraw of the FSCloud colorful concentric orbital badge with bold FSC lettering.</desc>
+  <defs>
+    <radialGradient id="fsc-navy" cx="50%" cy="46%" r="55%">
+      <stop offset="0" stop-color="#0B1E66" />
+      <stop offset="0.7" stop-color="#061245" />
+      <stop offset="1" stop-color="#040B2E" />
+    </radialGradient>
+    <linearGradient id="fsc-blue" gradientUnits="userSpaceOnUse" x1="16" y1="8" x2="128" y2="128">
+      <stop offset="0" stop-color="#2CA4FF" />
+      <stop offset="0.52" stop-color="#0B7FF5" />
+      <stop offset="1" stop-color="#0659CC" />
+    </linearGradient>
+    <linearGradient id="fsc-red" gradientUnits="userSpaceOnUse" x1="20" y1="16" x2="106" y2="108">
+      <stop offset="0" stop-color="#FF4752" />
+      <stop offset="0.55" stop-color="#F02634" />
+      <stop offset="1" stop-color="#C91422" />
+    </linearGradient>
+    <linearGradient id="fsc-gold" gradientUnits="userSpaceOnUse" x1="44" y1="24" x2="112" y2="114">
+      <stop offset="0" stop-color="#FFE442" />
+      <stop offset="0.52" stop-color="#FFC212" />
+      <stop offset="1" stop-color="#F09600" />
+    </linearGradient>
+    <linearGradient id="fsc-green" gradientUnits="userSpaceOnUse" x1="36" y1="26" x2="122" y2="126">
+      <stop offset="0" stop-color="#19D69E" />
+      <stop offset="0.55" stop-color="#00B584" />
+      <stop offset="1" stop-color="#008C68" />
+    </linearGradient>
+    <linearGradient id="fsc-cream" gradientUnits="userSpaceOnUse" x1="72" y1="44" x2="72" y2="96">
+      <stop offset="0" stop-color="#FFFFF9" />
+      <stop offset="1" stop-color="#EDE7D4" />
+    </linearGradient>
+    <clipPath id="fsc-inner-disk" clipPathUnits="userSpaceOnUse">
+      <circle cx="72" cy="72" r="57.6" />
+    </clipPath>
+    <clipPath id="fsc-right-of-f" clipPathUnits="userSpaceOnUse">
+      <rect x="45.0" y="0" width="99" height="144" />
+    </clipPath>
+    <clipPath id="fsc-left-col" clipPathUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="26.2" height="144" />
+    </clipPath>
+    <clipPath id="fsc-green-fin-clip" clipPathUnits="userSpaceOnUse">
+      <rect x="29.5" y="18" width="12.0" height="33.0" />
+    </clipPath>
+  </defs>
+
+  <!-- Midnight-navy circular base -->
+  <circle cx="72" cy="72" r="70" fill="url(#fsc-navy)" />
+
+  <!-- Outer bright azure arc & warm ivory-cream orbital ring -->
+  <path d="M 5.06,77.86 A 67.20,67.20 0 0,1 137.97,59.18" fill="none" stroke="url(#fsc-blue)" stroke-width="4.2" stroke-linecap="round" />
+  <path d="M 133.74,79.58 A 62.20,62.20 0 1,1 133.59,63.34" fill="none" stroke="url(#fsc-cream)" stroke-width="3.6" stroke-linecap="round" />
+
+  <!-- Inner concentric geometric color mosaic -->
+  <g clip-path="url(#fsc-inner-disk)">
+    <!-- Top-right crimson + golden outer band -->
+    <g clip-path="url(#fsc-right-of-f)">
+      <path d="M 39.85,24.33 A 57.50,57.50 0 0,1 111.94,30.64 L 107.57,35.17 A 51.20,51.20 0 0,0 43.37,29.55 Z" fill="url(#fsc-red)" />
+      <path d="M 113.01,31.70 A 57.50,57.50 0 0,1 127.79,58.09 L 121.68,59.61 A 51.20,51.20 0 0,0 108.52,36.11 Z" fill="url(#fsc-gold)" />
+      <path d="M 43.67,33.01 A 48.20,48.20 0 0,1 69.48,23.87 L 69.78,29.66 A 42.40,42.40 0 0,0 47.08,37.70 Z" fill="url(#fsc-gold)" />
+      <path d="M 74.37,26.76 A 45.30,45.30 0 0,1 96.67,34.01" fill="none" stroke="url(#fsc-blue)" stroke-width="5.6" stroke-linecap="round" />
+      <path d="M 105.48,37.33 A 48.20,48.20 0 0,1 117.84,57.11 L 112.32,58.90 A 42.40,42.40 0 0,0 101.45,41.50 Z" fill="url(#fsc-gold)" />
+    </g>
+
+    <!-- Upper-left emerald-teal curved fin above F -->
+    <g clip-path="url(#fsc-green-fin-clip)">
+      <circle cx="72" cy="72" r="52.5" fill="url(#fsc-green)" />
+    </g>
+
+    <!-- Left-column red upper wedge and azure lower wedge -->
+    <g clip-path="url(#fsc-left-col)">
+      <path d="M 10,36 H 26.2 V 76.2 H 10 Z" fill="url(#fsc-red)" />
+      <path d="M 10,79.8 H 26.2 V 114 H 10 Z" fill="url(#fsc-blue)" />
+    </g>
+
+    <!-- Central upper electric-blue crescent dome arching behind F-S-C -->
+    <path d="M 45.2,52.0 C 50.5,39.0 62.5,33.5 74.5,35.5 C 88.0,37.8 97.5,45.5 103.0,55.5 C 95.5,58.0 91.0,64.5 90.0,73.5 C 87.5,61.0 80.5,52.0 70.5,51.2 C 61.5,50.5 53.5,53.5 45.2,52.0 Z" fill="url(#fsc-blue)" />
+    <!-- Subtle inner dome highlight arc -->
+    <path d="M 55.5,45.2 C 66.0,40.0 81.5,40.8 92.2,49.5" fill="none" stroke="#063B9C" stroke-width="1.4" stroke-linecap="round" opacity="0.65" />
+
+    <!-- Mid-left bright blue accent block behind F & S -->
+    <path d="M 35.0,74.5 H 64.0 C 60.5,80.0 60.5,86.5 64.0,91.0 H 35.0 Z" fill="url(#fsc-blue)" />
+
+    <!-- Bottom signature golden-yellow banana crescent cradling under F & S -->
+    <path d="M 35.5,93.2 H 68.0 C 80.5,93.2 88.2,85.2 89.2,74.5 C 93.8,77.8 95.6,86.2 92.4,95.4 C 88.2,107.2 75.5,112.5 61.5,111.2 C 49.0,110.0 39.8,102.8 35.5,93.2 Z" fill="url(#fsc-gold)" />
+    <!-- Subtle warm-amber banana accent curve -->
+    <path d="M 54.0,101.8 C 63.0,104.2 71.8,103.6 79.2,100.2" fill="none" stroke="#C76E00" stroke-width="1.5" stroke-linecap="round" opacity="0.72" />
+    <path d="M 83.2,97.6 C 85.4,96.0 87.0,93.8 88.2,91.4" fill="none" stroke="#C76E00" stroke-width="1.5" stroke-linecap="round" opacity="0.72" />
+
+    <!-- Bottom concentric red, azure, and emerald orbital arcs -->
+    <path d="M 48.33,122.75 A 56.00,56.00 0 0,1 18.17,87.44" fill="none" stroke="url(#fsc-blue)" stroke-width="4.0" stroke-linecap="round" />
+    <path d="M 126.60,87.66 A 56.80,56.80 0 0,1 50.72,124.66 L 53.46,117.90 A 49.50,49.50 0 0,0 119.58,85.64 Z" fill="url(#fsc-green)" />
+    <path d="M 47.78,117.56 A 51.60,51.60 0 0,1 26.44,96.22" fill="none" stroke="url(#fsc-red)" stroke-width="4.2" stroke-linecap="round" />
+    <path d="M 110.80,98.17 A 46.80,46.80 0 0,1 57.54,116.51" fill="none" stroke="url(#fsc-blue)" stroke-width="3.4" stroke-linecap="round" />
+  </g>
+
+  <!-- Crisp dark-navy separation + bold rounded F S C -->
+  <g stroke="#050D38" stroke-width="4.4" stroke-linejoin="round" paint-order="stroke">
+    <!-- F (warm ivory-cream) -->
+    <path d="M 29.8,53.8 H 51.6 C 54.2,53.8 56.0,55.6 56.0,58.0 C 56.0,60.4 54.2,62.2 51.6,62.2 H 39.2 V 67.6 H 47.4 C 49.8,67.6 51.6,69.4 51.6,71.6 C 51.6,73.8 49.8,75.6 47.4,75.6 H 39.2 V 85.8 C 39.2,88.4 37.2,90.2 34.5,90.2 C 31.8,90.2 29.8,88.4 29.8,85.8 Z" fill="url(#fsc-cream)" />
+    <!-- S (vibrant golden-yellow) -->
+    <path d="M 79.2,64.2 C 77.2,62.2 74.8,61.2 72.2,61.2 C 69.8,61.2 68.4,62.2 68.4,63.8 C 68.4,65.4 70.0,66.4 73.8,67.4 C 80.2,69.0 84.4,72.4 84.4,78.6 C 84.4,85.8 78.6,90.2 70.6,90.2 C 65.4,90.2 61.2,88.0 58.6,84.4 L 64.4,78.6 C 66.2,80.8 68.4,82.0 71.0,82.0 C 73.6,82.0 75.2,80.8 75.2,79.0 C 75.2,77.2 73.4,76.0 69.2,75.0 C 63.0,73.4 59.4,70.2 59.4,64.4 C 59.4,57.4 64.8,53.2 72.4,53.2 C 77.2,53.2 81.2,55.0 84.0,58.2 Z" fill="url(#fsc-gold)" />
+    <!-- C (warm ivory-cream) -->
+    <path d="M 124.2,82.4 C 120.6,87.4 114.8,90.2 108.4,90.2 C 97.4,90.2 90.0,82.4 90.0,71.8 C 90.0,61.2 97.4,53.4 108.4,53.4 C 114.8,53.4 120.6,56.2 124.2,61.2 L 117.4,67.0 C 115.2,64.0 112.2,62.2 108.6,62.2 C 103.0,62.2 99.4,66.2 99.4,71.8 C 99.4,77.4 103.0,81.4 108.6,81.4 C 112.2,81.4 115.2,79.6 117.4,76.6 Z" fill="url(#fsc-cream)" />
+  </g>
+</svg>
