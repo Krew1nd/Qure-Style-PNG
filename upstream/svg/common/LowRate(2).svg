@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <title>低倍率 · 节能电池</title>
+  <defs>
+    <linearGradient id="pw5-low" gradientUnits="userSpaceOnUse" x1="28" y1="6" x2="116" y2="138">
+      <stop offset="0" stop-color="#5CF5AC" />
+      <stop offset="0.52" stop-color="#19C982" />
+      <stop offset="1" stop-color="#0A8F6A" />
+    </linearGradient>
+    <linearGradient id="pw5-cap" gradientUnits="userSpaceOnUse" x1="50" y1="4" x2="94" y2="20">
+      <stop offset="0" stop-color="#7DF7C2" />
+      <stop offset="1" stop-color="#25CF8E" />
+    </linearGradient>
+  </defs>
+  <!-- iOS continuous-curvature battery cap -->
+  <path d="M 85.00,4.00 C 85.69,4.00 86.26,4.01 86.43,4.03 A 6.20,6.20 0 0,1 91.97,9.57 C 91.99,9.74 92.00,10.31 92.00,11.00 L 92.00,11.00 C 92.00,11.69 91.99,12.26 91.97,12.43 A 6.20,6.20 0 0,1 86.43,17.97 C 86.26,17.99 85.69,18.00 85.00,18.00 L 59.00,18.00 C 58.31,18.00 57.74,17.99 57.57,17.97 A 6.20,6.20 0 0,1 52.03,12.43 C 52.01,12.26 52.00,11.69 52.00,11.00 L 52.00,11.00 C 52.00,10.31 52.01,9.74 52.03,9.57 A 6.20,6.20 0 0,1 57.57,4.03 C 57.74,4.01 58.31,4.00 59.00,4.00 Z" fill="url(#pw5-cap)" />
+  <!-- iOS continuous-curvature battery body -->
+  <path d="M 77.60,22.00 C 90.10,22.00 100.07,23.18 102.90,24.62 A 24.00,24.00 0 0,1 113.38,35.10 C 114.82,37.93 116.00,47.90 116.00,60.40 L 116.00,101.60 C 116.00,114.10 114.82,124.07 113.38,126.90 A 24.00,24.00 0 0,1 102.90,137.38 C 100.07,138.82 90.10,140.00 77.60,140.00 L 66.40,140.00 C 53.90,140.00 43.93,138.82 41.10,137.38 A 24.00,24.00 0 0,1 30.62,126.90 C 29.18,124.07 28.00,114.10 28.00,101.60 L 28.00,60.40 C 28.00,47.90 29.18,37.93 30.62,35.10 A 24.00,24.00 0 0,1 41.10,24.62 C 43.93,23.18 53.90,22.00 66.40,22.00 Z" fill="url(#pw5-low)" />
+  <!-- Clean organic white leaf emblem inside -->
+  <path d="M 96,52 C 66,52 48,68 48,92 C 48,98 50,103 53,106 C 58,109 64,110 70,110 C 92,110 102,88 96,52 Z" fill="#FFFFFF" />
+  <!-- Crisp curving green midrib cut inside white leaf -->
+  <path d="M 52,107 C 61,96 73,83 85,71" fill="none" stroke="url(#pw5-low)" stroke-width="5.6" stroke-linecap="round" />
+</svg>

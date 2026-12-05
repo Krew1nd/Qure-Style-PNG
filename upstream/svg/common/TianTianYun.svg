@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
   <title>天天云</title>
-  <desc>Qure-style vector redraw of the TianTianYun (TTCloud) interlocking luminous cyan and azure chevrons with smooth deep-blue overlap.</desc>
+  <desc>Qure-style vector redraw of the TianTianYun (TTCloud) interlocking luminous cyan and azure chevrons with pure clipPath overlap.</desc>
   <defs>
     <linearGradient id="tt-cyan" gradientUnits="userSpaceOnUse" x1="20" y1="38" x2="94" y2="140">
       <stop offset="0" stop-color="#4DF2FF" />
@@ -12,22 +12,20 @@
       <stop offset="0.52" stop-color="#228BFF" />
       <stop offset="1" stop-color="#187BFF" />
     </linearGradient>
-    <!-- Signature TTCLOUD overlap gradient: bright aqua-blue top-left fading into rich electric cobalt bottom-right -->
     <linearGradient id="tt-overlap" gradientUnits="userSpaceOnUse" x1="50" y1="46" x2="94" y2="96">
       <stop offset="0" stop-color="#20BAFF" />
       <stop offset="0.45" stop-color="#0E6DF5" />
       <stop offset="0.82" stop-color="#053BE0" />
       <stop offset="1" stop-color="#0A2CC4" />
     </linearGradient>
-    <mask id="tt-mask-cyan">
-      <rect x="0" y="0" width="144" height="144" fill="#000000" />
-      <path d="M 38.0,56.0 L 77.0,95.0 L 48.0,124.0" fill="none" stroke="#FFFFFF" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" />
-    </mask>
+    <clipPath id="tt-clip-cyan" clipPathUnits="userSpaceOnUse">
+      <path d="M 51.44,42.56 L 90.44,81.56 A 19.00,19.00 0 0,1 90.44,108.44 L 61.44,137.44 A 19.00,19.00 0 0,1 34.56,110.56 L 50.13,95.00 L 24.56,69.44 A 19.00,19.00 0 0,1 51.44,42.56 Z" />
+    </clipPath>
   </defs>
   <!-- Left luminous cyan '>' chevron -->
-  <path d="M 38.0,56.0 L 77.0,95.0 L 48.0,124.0" fill="none" stroke="url(#tt-cyan)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.44,42.56 L 90.44,81.56 A 19.00,19.00 0 0,1 90.44,108.44 L 61.44,137.44 A 19.00,19.00 0 0,1 34.56,110.56 L 50.13,95.00 L 24.56,69.44 A 19.00,19.00 0 0,1 51.44,42.56 Z" fill="url(#tt-cyan)" />
   <!-- Right vibrant azure '<' chevron -->
-  <path d="M 96.0,20.0 L 67.0,49.0 L 106.0,88.0" fill="none" stroke="url(#tt-blue)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" />
-  <!-- Exact smooth overlap lens (no hard dark seam, rich cyan-to-cobalt depth) -->
-  <path d="M 96.0,20.0 L 67.0,49.0 L 106.0,88.0" fill="none" stroke="url(#tt-overlap)" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" mask="url(#tt-mask-cyan)" />
+  <path d="M 82.56,6.56 L 53.56,35.56 A 19.00,19.00 0 0,0 53.56,62.44 L 92.56,101.44 A 19.00,19.00 0 0,0 119.44,74.56 L 93.87,49.00 L 109.44,33.44 A 19.00,19.00 0 0,0 82.56,6.56 Z" fill="url(#tt-blue)" />
+  <!-- Crisp overlap lens via pure clipPath -->
+  <path d="M 82.56,6.56 L 53.56,35.56 A 19.00,19.00 0 0,0 53.56,62.44 L 92.56,101.44 A 19.00,19.00 0 0,0 119.44,74.56 L 93.87,49.00 L 109.44,33.44 A 19.00,19.00 0 0,0 82.56,6.56 Z" fill="url(#tt-overlap)" clip-path="url(#tt-clip-cyan)" />
 </svg>

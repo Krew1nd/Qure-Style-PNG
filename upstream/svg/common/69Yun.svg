@@ -35,9 +35,6 @@
     <clipPath id="clip-p9-ring" clipPathUnits="userSpaceOnUse">
       <path d="M 141.40,53.80 A 49.50,49.50 0 1,0 42.40,53.80 A 49.50,49.50 0 1,0 141.40,53.80 Z M 120.40,53.80 A 28.50,28.50 0 1,1 63.40,53.80 A 28.50,28.50 0 1,1 120.40,53.80 Z" fill-rule="evenodd" />
     </clipPath>
-    <filter id="weave-shadow" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="1.9" />
-    </filter>
   </defs>
 
   <!-- 1. Pink 9 slanted stem (tucked cleanly behind Blue 6 ring) -->
@@ -46,7 +43,9 @@
 
   <!-- Contact shadow cast by Blue 6 ring onto Pink 9 stem -->
   <g clip-path="url(#clip-p9-stem)">
-    <path d="M 101.60,90.20 A 49.50,49.50 0 1,0 2.60,90.20 A 49.50,49.50 0 1,0 101.60,90.20 Z M 80.60,90.20 A 28.50,28.50 0 1,1 23.60,90.20 A 28.50,28.50 0 1,1 80.60,90.20 Z" fill="#4A0A26" fill-opacity="0.34" fill-rule="evenodd" transform="translate(1.8, 1.8)" filter="url(#weave-shadow)" />
+    <path d="M 101.60,90.20 A 49.50,49.50 0 1,0 2.60,90.20 A 49.50,49.50 0 1,0 101.60,90.20 Z M 80.60,90.20 A 28.50,28.50 0 1,1 23.60,90.20 A 28.50,28.50 0 1,1 80.60,90.20 Z" fill="#4A0A26" fill-opacity="0.16" fill-rule="evenodd" transform="translate(1.08, 1.08)" />
+    <path d="M 101.60,90.20 A 49.50,49.50 0 1,0 2.60,90.20 A 49.50,49.50 0 1,0 101.60,90.20 Z M 80.60,90.20 A 28.50,28.50 0 1,1 23.60,90.20 A 28.50,28.50 0 1,1 80.60,90.20 Z" fill="#4A0A26" fill-opacity="0.13" fill-rule="evenodd" transform="translate(2.07, 2.07)" />
+    <path d="M 101.60,90.20 A 49.50,49.50 0 1,0 2.60,90.20 A 49.50,49.50 0 1,0 101.60,90.20 Z M 80.60,90.20 A 28.50,28.50 0 1,1 23.60,90.20 A 28.50,28.50 0 1,1 80.60,90.20 Z" fill="#4A0A26" fill-opacity="0.08" fill-rule="evenodd" transform="translate(3.15, 3.15)" />
   </g>
 
   <!-- 2. Blue 6 slanted stem + full ring -->
@@ -57,7 +56,9 @@
 
   <!-- Contact shadow cast by Pink 9 ring onto Blue 6 stem (top-left) and Blue 6 ring (bottom-right) -->
   <g clip-path="url(#clip-b6-all)">
-    <path d="M 141.40,53.80 A 49.50,49.50 0 1,0 42.40,53.80 A 49.50,49.50 0 1,0 141.40,53.80 Z M 120.40,53.80 A 28.50,28.50 0 1,1 63.40,53.80 A 28.50,28.50 0 1,1 120.40,53.80 Z" fill="#052A4A" fill-opacity="0.34" fill-rule="evenodd" transform="translate(-1.4, 2.0)" filter="url(#weave-shadow)" />
+    <path d="M 141.40,53.80 A 49.50,49.50 0 1,0 42.40,53.80 A 49.50,49.50 0 1,0 141.40,53.80 Z M 120.40,53.80 A 28.50,28.50 0 1,1 63.40,53.80 A 28.50,28.50 0 1,1 120.40,53.80 Z" fill="#052A4A" fill-opacity="0.16" fill-rule="evenodd" transform="translate(-0.84, 1.20)" />
+    <path d="M 141.40,53.80 A 49.50,49.50 0 1,0 42.40,53.80 A 49.50,49.50 0 1,0 141.40,53.80 Z M 120.40,53.80 A 28.50,28.50 0 1,1 63.40,53.80 A 28.50,28.50 0 1,1 120.40,53.80 Z" fill="#052A4A" fill-opacity="0.13" fill-rule="evenodd" transform="translate(-1.61, 2.30)" />
+    <path d="M 141.40,53.80 A 49.50,49.50 0 1,0 42.40,53.80 A 49.50,49.50 0 1,0 141.40,53.80 Z M 120.40,53.80 A 28.50,28.50 0 1,1 63.40,53.80 A 28.50,28.50 0 1,1 120.40,53.80 Z" fill="#052A4A" fill-opacity="0.08" fill-rule="evenodd" transform="translate(-2.45, 3.50)" />
   </g>
 
   <!-- 3. Pink 9 full ring (passes OVER Blue 6 stem at top-left AND OVER Blue 6 ring at bottom-right) -->
@@ -66,7 +67,9 @@
 
   <!-- Contact shadow cast by Blue 6 top arc onto Pink 9 ring (top-left interlock) -->
   <g clip-path="url(#clip-p9-ring)">
-    <path d="M 10.12,63.97 A 49.50,49.50 0 0,1 94.08,63.97 L 76.27,75.10 A 28.50,28.50 0 0,0 27.93,75.10 Z" fill="#4A0A26" fill-opacity="0.36" transform="translate(1.6, 2.0)" filter="url(#weave-shadow)" />
+    <path d="M 10.12,63.97 A 49.50,49.50 0 0,1 94.08,63.97 L 76.27,75.10 A 28.50,28.50 0 0,0 27.93,75.10 Z" fill="#4A0A26" fill-opacity="0.16" transform="translate(0.96, 1.20)" />
+    <path d="M 10.12,63.97 A 49.50,49.50 0 0,1 94.08,63.97 L 76.27,75.10 A 28.50,28.50 0 0,0 27.93,75.10 Z" fill="#4A0A26" fill-opacity="0.13" transform="translate(1.84, 2.30)" />
+    <path d="M 10.12,63.97 A 49.50,49.50 0 0,1 94.08,63.97 L 76.27,75.10 A 28.50,28.50 0 0,0 27.93,75.10 Z" fill="#4A0A26" fill-opacity="0.08" transform="translate(2.80, 3.50)" />
   </g>
 
   <!-- 4. Blue 6 upper interlocking arc (passes OVER Pink 9 ring at top-left) -->

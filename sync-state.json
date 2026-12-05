@@ -1,11 +1,11 @@
 {
   "upstream": "aaANDkk/Qure_Style_SVG",
-  "upstream_commit": "49d6e4b42170085791b9185260a98195583954f4",
+  "upstream_commit": "8d537d3ca9a1ef563a08fb51287e0ca302145d3f",
   "renderer": "resvg-2.6.2-256-v1",
   "size": 256,
-  "count": 2480,
+  "count": 2490,
   "categories": {
-    "common": 2209,
+    "common": 2219,
     "flag": 271
   },
   "icons": {
@@ -26,8 +26,8 @@
       "png_sha256": "c18e0a98e8b7c2d7730837a0defb4e5d80b64fb4961fa1b0d1cfcd8b49000ebd"
     },
     "common/69Yun.svg": {
-      "svg_sha256": "b9e9d20fc0e6166815779cbc925697a32e110189cf5762eacf6891b544326577",
-      "png_sha256": "e6682f4cf103a7a5337b3e7f8aba54c1f3700822a0958212b9a30fe5b57ed84c"
+      "svg_sha256": "9b549825cfb91337df02f6620e206cbc2982a1e4655affef8b99397fcb9b1376",
+      "png_sha256": "94393bdef53a511f10b0abb4354fa965a214d25163ee3b938a4f1f7d6ecac3fe"
     },
     "common/7Jia.svg": {
       "svg_sha256": "8260e9e450ada7e0ec1e4ac239f50f40d7dfdb7be699bce60caaa035d212223a",
@@ -2722,12 +2722,12 @@
       "png_sha256": "ede630d5bc4c0f467bf64e11090e91f0906e1a29902ed2700cbc59824e45f02f"
     },
     "common/FSCloud.svg": {
-      "svg_sha256": "7cfbb9da39fa97f2b6a24fff89414f49a1d7b89a1a2e8863ded568ae7a351385",
+      "svg_sha256": "82b1a7ac06d137aeaa06de75383bed257057c664b7fc3c00782bdca3fcd43284",
       "png_sha256": "e5c1f6650824b5b8c7b8cf85700936b0ed3207153c2bd2cf52f7af02294defe9"
     },
     "common/FacMata.svg": {
-      "svg_sha256": "63e417de5967f16f4f2e8f7aaa0ad1dc076997f579ee972794436e55fd52e8f7",
-      "png_sha256": "7cfd8b74b714ed1e9abb9af262ec74b6de0a63acd7316bed21070bd4507a41a4"
+      "svg_sha256": "d128bf2e0f63db352cae216732bf927ae6f142d6c1dda155890d587fe951e788",
+      "png_sha256": "22badef6f1fcc5fd51c2855af9ad0ddb84188afec05d1d8d4641fb50ba3d2186"
     },
     "common/Facebook.svg": {
       "svg_sha256": "eb4ad8d81a392b288234bf7a75e22b868e37e20f1044b5805ca58e3d9547124f",
@@ -3692,6 +3692,22 @@
     "common/Hiddfy.svg": {
       "svg_sha256": "d1dd72c9cb07dbf27fdc9c7cbef79555d78594ed7542616258711421f15583a3",
       "png_sha256": "2f21c172d60694d7ff6b4e548a37be6f56160b265bab0142c784ea2e949d7fb4"
+    },
+    "common/HighRate(1).svg": {
+      "svg_sha256": "1ee32417320cd4d9e8cc9d1c6b9289976f59c9e16a01a4c8f9258f8bde98747c",
+      "png_sha256": "c6863e521aa9f4fb730f58cb8d45ef22b8ca96c20ecd2efafe0d4b3b151b3804"
+    },
+    "common/HighRate(2).svg": {
+      "svg_sha256": "bc89d39b7c158a64e7f688cba86e261700db79c1cd8fc07b91c6d3ed8983c05c",
+      "png_sha256": "1caabae617485367f124ae9ed89a89825fe1dfee9c710396dce557c1aaac75d6"
+    },
+    "common/HighRate(3).svg": {
+      "svg_sha256": "2b45711394cfd810e182bc5a572aef24451da08801b56f36ff088027929f59cb",
+      "png_sha256": "c6d357c3acd890c09d2d5bb6a3586c045b28c9725bc2cbac9d6ef12a18795927"
+    },
+    "common/HighRate.svg": {
+      "svg_sha256": "6e3fb9dc943020d11502f805aace1ebfa0ed61c9ab3822ff0f791e3518bf9279",
+      "png_sha256": "622512b23318987a66eb3f23f3b33e14dcc37e8c1d71c81441c268014ac5a916"
     },
     "common/Higress.svg": {
       "svg_sha256": "99c763609889b29b1a49c400ad513edef66fc4728ed40d16ed7a57bbfd4a5147",
@@ -4693,6 +4709,22 @@
       "svg_sha256": "abb675590ad70aa545b847c15d360947f354cd3ddfeeb700c94209a081fc81f0",
       "png_sha256": "f79a875327a0437ab1fdec65f9fe2e34bb499e376d34133f59d0c617047a271d"
     },
+    "common/LowRate(1).svg": {
+      "svg_sha256": "8e328a541b4535b82fcf9ee530536ff8cb2fa62ffd8c7dbc91ecc07c13caeb8c",
+      "png_sha256": "f7c94c467736b1cba87beea17bd50fd0ef0cb45048feb443e8a056fef89353a3"
+    },
+    "common/LowRate(2).svg": {
+      "svg_sha256": "b78f71340808c04bb6f0fc244a79c0561276ef2ae2851f13c2718d361cc6ba0d",
+      "png_sha256": "0445cde0cc37a094975046f170167b2b3660300aa578b48a4487f5595c1be385"
+    },
+    "common/LowRate(3).svg": {
+      "svg_sha256": "7c7eccd6fde3a00ec6df21b389247f7678d6d86849666f3cd4c14579a150302b",
+      "png_sha256": "270a3fe0382cd7e25118de6eb647dc2a4cb21ca071541187a619aec0bc49ef94"
+    },
+    "common/LowRate.svg": {
+      "svg_sha256": "e317107b09fc5210dc67750d85ee0eca4b564b56d3336635e4c1dc4e2ad317aa",
+      "png_sha256": "f949ccd0e574db22bb5bc6ed9237965ecf04aaed6a76741df6f3ccf09d7bc6c9"
+    },
     "common/Lua.svg": {
       "svg_sha256": "09461be4dbd8b940168471f67d6221797a82d082bfcee925fb008e63680ed336",
       "png_sha256": "d887d985400be40d1262cc11876206a31d29d29789a542c3f3527b19aa2d7100"
@@ -5660,6 +5692,10 @@
     "common/OneTrust.svg": {
       "svg_sha256": "58cdad3a3afdb35e7d7bfa8f0d5baf5debaeeeca3caade0bbfedcc2a15aeb0cc",
       "png_sha256": "326a747bb87c95352ed3707e6e0f0f8240ce8b3938a4f6b284d6cabfa9e4c33f"
+    },
+    "common/OnlyFans.svg": {
+      "svg_sha256": "efdff4a06ec0675573f35245181b21cc474bcb8862f6d893c054dcc2918acd04",
+      "png_sha256": "3080f1ff3248c0af86bc9242bb5f6ede1c10eb6d545391ef6d2f1c62f01ab45c"
     },
     "common/Open3D.svg": {
       "svg_sha256": "1d849f27900716e323f7056bd0edc17a0cc478e51effa077a0944a4303f4e5cb",
@@ -6926,8 +6962,12 @@
       "png_sha256": "cbd5a58599e714b44f9c682b408481000929d212a0db7748736e0b73716a3fb5"
     },
     "common/ShouHouWangLuo(1).svg": {
-      "svg_sha256": "ba8d90820c1f15660d909140ac4e9c2708a87f1e14e654f4b63125cfbbfa5a62",
-      "png_sha256": "1f181ab9513285e58a5b489ec079b2af9d2b5bc74e4aae2ef821db28f7e8bef0"
+      "svg_sha256": "61bb38ed2c8e08406cbca1daf1e48fa060a4f73d9d63aa01aa38598975a04be9",
+      "png_sha256": "05776415a9937b7fb961176c9ce59e94e029af962d20337ef7929166749a6593"
+    },
+    "common/ShouHouWangLuo(2).svg": {
+      "svg_sha256": "941d6b201be6dc87add0add5dd0c202e79b306dddbe63c1114753786a9e7eed1",
+      "png_sha256": "9094d484443dab5c6a189371e3ab2f2a23ad7c6a72ddbda9dccc50ea92441627"
     },
     "common/ShouHouWangLuo.svg": {
       "svg_sha256": "f7127fb58e904bbcb2a89c1baf0b98d841c3a755997d70ed4bb52afecf998574",
@@ -7590,8 +7630,8 @@
       "png_sha256": "e120293574605ff67e103e7f8c3690c69f6884cc843e7839d4a2652bbd881b3c"
     },
     "common/TianTianYun.svg": {
-      "svg_sha256": "6a466bbae7dab9cba9a98bb8f54155173d2850b56898dcf295350117700bd949",
-      "png_sha256": "5b5034e8af35e47288ed4d76f2d9adebf53ae9f09366675c7e7c83ccdcade95a"
+      "svg_sha256": "1a439275b5cc9bf39841396bf03643806f90704fdf98c851003eda964ad5385c",
+      "png_sha256": "a69819ea89b4646bae65a962e4c4191c30cb2b552fda799b22e4a1c96e2cb638"
     },
     "common/Tiangong.svg": {
       "svg_sha256": "d1068e1be06dfbb2147b17dac569904af5e5b99c47fdbc0ac27a0905d67be59b",

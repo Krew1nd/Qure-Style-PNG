@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <title>高倍率 · 炽热火焰</title>
+  <defs>
+    <linearGradient id="fl3-outer" gradientUnits="userSpaceOnUse" x1="72" y1="6" x2="72" y2="140">
+      <stop offset="0" stop-color="#FFAC2F" />
+      <stop offset="0.45" stop-color="#FF5526" />
+      <stop offset="1" stop-color="#D6143A" />
+    </linearGradient>
+    <linearGradient id="fl3-inner" gradientUnits="userSpaceOnUse" x1="72" y1="54" x2="72" y2="136">
+      <stop offset="0" stop-color="#FFF37A" />
+      <stop offset="0.55" stop-color="#FFC229" />
+      <stop offset="1" stop-color="#FF781F" />
+    </linearGradient>
+  </defs>
+  <path d="M 78,6 C 84,28 72,44 64,54 C 60,42 54,34 48,30 C 48,46 38,56 30,68 C 18,86 22,112 38,126 C 48,136 60,140 72,140 C 102,140 124,116 122,84 C 120,56 102,30 78,6 Z" fill="url(#fl3-outer)" />
+  <path d="M 74,56 C 78,70 70,80 65,86 C 62,78 58,74 54,72 C 54,82 46,90 44,102 C 42,118 54,132 72,132 C 90,132 102,118 100,100 C 98,84 88,70 74,56 Z" fill="url(#fl3-inner)" />
+</svg>
