@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.140065147 0 0 1.140065147 -10.084690554 -10.084690554)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144"/></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.140065147 0 0 1.140065147 -10.084690554 -10.084690554)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
   <title>Government</title>
   <desc>Qure-style Government icon with stately Capitol/Parliament temple columns.</desc>
   <defs>
@@ -10,7 +10,7 @@
   </defs>
   <g fill="none" stroke="url(#p6-gov-grad)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round">
   <path d="M 60.59684,106.199392 l 0,-39.901008" />
-  <path d="M 66.975301136,16.16561752 a 11.4003,11.4003 0 0,1 10.043653728,0 l 44.68912896,21.922753824 A 2.85007,2.85007 0 0,1 120.448352,43.497808 l -96.902448,0 a 2.85007,2.85007 0 0,1 -1.25403168,-5.409436656 z" />
+  <path d="M 62.70772 18.25939 C 66.89246 16.20626 68.98482 15.1797 71.21751 15.02666 A 11.4003 11.4003 0 0 1 72.77617 15.02662 C 75.00887 15.17955 77.10129 16.20601 81.28613 18.25893 L 112.33737 33.49146 C 119.68035 37.09364 123.35184 38.89473 123.30314 40.7236 A 2.85007 2.85007 0 0 1 123.04535 41.83442 C 122.2836 43.49781 118.19413 43.49781 110.01519 43.49781 L 33.98358 43.49781 C 25.80547 43.49781 21.71641 43.49781 20.95464 41.83448 A 2.85007 2.85007 0 0 1 20.69683 40.72368 C 20.64808 38.89486 24.31911 37.09376 31.66116 33.49158 Z" />
   <path d="M 83.397416,106.199392 l 0,-39.901008" />
   <path d="M 106.197992,106.199392 l 0,-39.901008" />
   <path d="M 20.695832,128.999968 l 102.602592,0" />

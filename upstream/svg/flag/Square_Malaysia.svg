@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <title>马来西亚</title>
+  <defs>
+    <clipPath id="sq-flag-clip" clipPathUnits="userSpaceOnUse">
+      <path d="M 93.4375 2 c 20.94347 0 31.41521 0 38.56372 5.63543 a 26.25 26.25 0 0 1 4.36335 4.36335 c 5.63543 7.14851 5.63543 17.62025 5.63543 38.56372 L 142 93.4375 c 0 20.94347 0 31.41521 -5.63543 38.56372 a 26.25 26.25 0 0 1 -4.36335 4.36335 c -7.14851 5.63543 -17.62025 5.63543 -38.56372 5.63543 L 50.5625 142 c -20.94347 0 -31.41521 0 -38.56372 -5.63543 a 26.25 26.25 0 0 1 -4.36335 -4.36335 c -5.63543 -7.14851 -5.63543 -17.62025 -5.63543 -38.56372 L 2 50.5625 c 0 -20.94347 0 -31.41521 5.63543 -38.56372 a 26.25 26.25 0 0 1 4.36335 -4.36335 c 7.14851 -5.63543 17.62025 -5.63543 38.56372 -5.63543 Z" />
+    </clipPath>
+    <linearGradient id="my-qure-white" x1="72" y1="2" x2="72" y2="142" gradientUnits="userSpaceOnUse"><stop stop-color="#F5F5F5"/><stop offset="1" stop-color="#E6E6E6"/></linearGradient>
+    <linearGradient id="my-qure-red" x1="72" y1="2" x2="72" y2="142" gradientUnits="userSpaceOnUse"><stop stop-color="#FF3F3E"/><stop offset="1" stop-color="#C00405"/></linearGradient>
+    <linearGradient id="my-qure-blue" x1="40" y1="2" x2="40" y2="79.78" gradientUnits="userSpaceOnUse"><stop stop-color="#3B7FE4"/><stop offset="1" stop-color="#1A359E"/></linearGradient>
+    <linearGradient id="my-qure-yellow" x1="44" y1="30" x2="44" y2="66" gradientUnits="userSpaceOnUse"><stop stop-color="#FFDD3D"/><stop offset="1" stop-color="#F7BE00"/></linearGradient>
+  </defs>
+  <g clip-path="url(#sq-flag-clip)">
+    <g opacity="0.999">
+      <rect x="0" y="0" width="144" height="144" fill="url(#my-qure-white)" />
+      <path d="M 78.00,0.00 H 144.0 V 17.68 H 78.00 Z M 78.00,33.11 H 144.0 V 48.79 H 78.00 Z M 78.00,64.22 H 144.0 V 79.90 H 78.00 Z M 0.00,95.33 H 144.0 V 111.01 H 0.00 Z M 0.00,126.44 H 144.0 V 144.00 H 0.00 Z" fill="url(#my-qure-red)" />
+      <rect x="0" y="0" width="78.50" height="79.78" fill="url(#my-qure-blue)" />
+      <g transform="translate(44.20 43.00) scale(0.9500) translate(-43.67 -49.68)">
+        <path d="M 36.07157,34.13223 A 17.0565,17.0565 0 1,0 36.07157,65.23525 A 16.8057,16.8057 0 0,1 36.07157,34.13223 Z" fill="url(#my-qure-yellow)"/>
+        <path d="M 54.88388,35.88804 L 56.22344,43.81472 L 60.86961,37.25424 L 58.63726,44.97715 L 65.66978,41.08227 L 60.30767,47.07179 L 68.33368,46.61389 L 60.90382,49.68374 L 68.33368,52.75358 L 60.30767,52.29569 L 65.66978,58.2852 L 58.63726,54.39033 L 60.86961,62.11323 L 56.22344,55.55275 L 54.88388,63.47943 L 53.54432,55.55275 L 48.89815,62.11323 L 51.1305,54.39033 L 44.09798,58.2852 L 49.46009,52.29569 L 41.43408,52.75358 L 48.86394,49.68374 L 41.43408,46.61389 L 49.46009,47.07179 L 44.09798,41.08227 L 51.1305,44.97715 L 48.89815,37.25424 L 53.54432,43.81472 Z" fill="url(#my-qure-yellow)"/>
+      </g>
+    </g>
+  </g>
+</svg>

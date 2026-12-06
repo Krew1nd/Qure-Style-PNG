@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <title>斐济</title>
+  <defs>
+    <clipPath id="sq-flag-clip" clipPathUnits="userSpaceOnUse">
+      <path d="M 93.4375 2 c 20.94347 0 31.41521 0 38.56372 5.63543 a 26.25 26.25 0 0 1 4.36335 4.36335 c 5.63543 7.14851 5.63543 17.62025 5.63543 38.56372 L 142 93.4375 c 0 20.94347 0 31.41521 -5.63543 38.56372 a 26.25 26.25 0 0 1 -4.36335 4.36335 c -7.14851 5.63543 -17.62025 5.63543 -38.56372 5.63543 L 50.5625 142 c -20.94347 0 -31.41521 0 -38.56372 -5.63543 a 26.25 26.25 0 0 1 -4.36335 -4.36335 c -5.63543 -7.14851 -5.63543 -17.62025 -5.63543 -38.56372 L 2 50.5625 c 0 -20.94347 0 -31.41521 5.63543 -38.56372 a 26.25 26.25 0 0 1 4.36335 -4.36335 c 7.14851 -5.63543 17.62025 -5.63543 38.56372 -5.63543 Z" />
+    </clipPath>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-white" x1="72" y1="21.47450" x2="72" y2="122.05260" gradientUnits="userSpaceOnUse"><stop stop-color="#F5F5F5" /><stop offset="1" stop-color="#E6E6E6" /></linearGradient>
+
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-sky" x1="72" y1="21.47450" x2="72" y2="122.05260" gradientUnits="userSpaceOnUse"><stop stop-color="#8ED0F4" /><stop offset="1" stop-color="#438FC5" /></linearGradient>
+
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-red" x1="72" y1="21.47450" x2="72" y2="105.43626" gradientUnits="userSpaceOnUse"><stop stop-color="#FF3F3E" /><stop offset="1" stop-color="#C00405" /></linearGradient>
+
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-yellow" x1="72" y1="62.41817" x2="72" y2="95.71371" gradientUnits="userSpaceOnUse"><stop stop-color="#FFDD3D" /><stop offset="1" stop-color="#F7BE00" /></linearGradient>
+
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-black" x1="72" y1="21.47450" x2="72" y2="122.05260" gradientUnits="userSpaceOnUse"><stop stop-color="#3D3838" /><stop offset="1" stop-color="#181616" /></linearGradient>
+
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-green" x1="72" y1="73.41890" x2="72" y2="99.51599" gradientUnits="userSpaceOnUse"><stop stop-color="#35C879" /><stop offset="1" stop-color="#008344" /></linearGradient>
+
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-wine" x1="72" y1="79.02155" x2="72" y2="102.20167" gradientUnits="userSpaceOnUse"><stop stop-color="#B63555" /><stop offset="1" stop-color="#77152C" /></linearGradient>
+
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-blue" x1="72" y1="21.47450" x2="72" y2="71.76355" gradientUnits="userSpaceOnUse"><stop stop-color="#3B7FE4" /><stop offset="1" stop-color="#1A359E" /></linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-simple-white" x1="72" y1="61" x2="72" y2="97" gradientUnits="userSpaceOnUse"><stop stop-color="#FFFFFF" /><stop offset="1" stop-color="#F4F4F4" /></linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-simple-red" x1="72" y1="61" x2="72" y2="97" gradientUnits="userSpaceOnUse"><stop stop-color="#FF3F3E" /><stop offset="1" stop-color="#C00405" /></linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-simple-gold" x1="72" y1="61" x2="72" y2="97" gradientUnits="userSpaceOnUse"><stop stop-color="#FFDD3D" /><stop offset="1" stop-color="#E5AF00" /></linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-canton-gb-white" x1="72" y1="21.47450" x2="72" y2="122.05260" gradientUnits="userSpaceOnUse"><stop stop-color="#F4F4F4" /><stop offset="1" stop-color="#E5E5E5" /></linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-canton-gb-blue" x1="72" y1="21.47450" x2="72" y2="122.05260" gradientUnits="userSpaceOnUse"><stop stop-color="#3C66D0" /><stop offset="1" stop-color="#0937A9" /></linearGradient>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="fj-canton-gb-red" x1="72" y1="21.47450" x2="72" y2="122.05260" gradientUnits="userSpaceOnUse"><stop stop-color="#E33B50" /><stop offset="1" stop-color="#CF152C" /></linearGradient>
+    <clipPath xmlns="http://www.w3.org/2000/svg" id="fj-canton-box"><rect x="1.329" y="21.4745" width="70.4581" height="50.28905" /></clipPath>
+    <linearGradient id="sq-uj-b" x1="36" y1="21.4745" x2="36" y2="122.0526" gradientUnits="userSpaceOnUse"><stop stop-color="#3C66D0" /><stop offset="1" stop-color="#0937A9" /></linearGradient>
+    <linearGradient id="sq-uj-w" x1="36" y1="21.4745" x2="36" y2="122.0526" gradientUnits="userSpaceOnUse"><stop stop-color="#F1F1F1" /><stop offset="1" stop-color="#E5E5E5" /></linearGradient>
+    <linearGradient id="sq-uj-r" x1="36" y1="21.4745" x2="36" y2="71.7636" gradientUnits="userSpaceOnUse"><stop stop-color="#E33B50" /><stop offset="1" stop-color="#CF142B" /></linearGradient>
+  </defs>
+  <g clip-path="url(#sq-flag-clip)">
+    <g opacity="0.999">
+      <g xmlns="http://www.w3.org/2000/svg" transform="translate(0.1702 -28.6050) scale(1.00059 1.40190)"><path d="M1.329 21.4745h140.9162v100.5781h-140.9162Z" fill="url(#fj-white)" stroke="url(#fj-white)" stroke-width=".5" stroke-linejoin="round" />
+<path d="M 1.329,21.4745 l 0,100.5781 l 140.9162,0 L 142.2452,21.4745 z" fill="url(#fj-sky)" stroke="url(#fj-sky)" stroke-width=".5" stroke-linejoin="round" />
+</g>
+      <g transform="translate(-1.4335 -26.4753) scale(1.07866 1.23287)">
+        <rect x="1.0" y="21.0" width="71.0" height="51.0" fill="url(#sq-uj-b)" />
+        <path d="m 9.58581,21.4745 l 26.86215,18.96316 L 63.20002,21.4745 l 8.58708,0 l 0,6.49567 l -26.42179,18.75362 l 26.42179,18.64886 L 71.7871,71.76355 l -8.80726,0 l -26.42179,-18.75362 L 10.24635,71.76355 L 1.329,71.76355 l 0,-6.28613 l 26.3117,-18.64886 L 1.329,28.17971 L 1.329,21.4745 z" fill="url(#sq-uj-w)" />
+        <path d="M 48.00749,50.91455 L 71.7871,67.5728 l 0,4.19075 l -29.8346,-20.849 z m -20.2567,2.09538 l 0.66054,3.66691 l -21.13743,15.08671 L 1.329,71.76355 z M 71.7871,21.4745 l 0,0.31431 l -27.4126,19.69654 l 0.22018,-4.60983 L 66.28256,21.4745 z M 1.329,21.4745 l 26.3117,18.43932 l -6.60545,0 L 1.329,25.87479 z" fill="url(#sq-uj-r)" />
+        <path d="M 27.86088,21.4745 l 0,50.28905 l 17.61453,0 L 45.4754,21.4745 z M 1.329,38.23752 l 0,16.76302 l 70.4581,0 L 71.7871,38.23752 z" fill="url(#sq-uj-w)" />
+        <path d="M 1.329,41.69489 l 0,10.05781 l 70.4581,0 l 0,-10.05781 z M 31.38378,21.4745 l 0,50.28905 l 10.56871,0 L 41.9525,21.4745 z" fill="url(#sq-uj-r)" />
+      </g>
+      <g xmlns="http://www.w3.org/2000/svg" transform="translate(-24.6500 -11.2914) scale(1.15000)"><path d="M 99.3,66.04 Q 111,62.62 122.7,66.04 L 122.7,81.16 Q 122.34,89.98 111,95.38 Q 99.66,89.98 99.3,81.16 Z" fill="url(#fj-simple-white)" /><path d="M 105.69,70.36 l 0.18,0 a 1.08,1.08 0 0,1 1.08,1.08 l 0,14.22 a 1.08,1.08 0 0,1 -1.08,1.08 l -0.18,0 a 1.08,1.08 0 0,1 -1.08,-1.08 l 0,-14.22 a 1.08,1.08 0 0,1 1.08,-1.08 Z" fill="url(#fj-simple-red)" /><path d="M 110.91,70.36 l 0.18,0 a 1.08,1.08 0 0,1 1.08,1.08 l 0,14.22 a 1.08,1.08 0 0,1 -1.08,1.08 l -0.18,0 a 1.08,1.08 0 0,1 -1.08,-1.08 l 0,-14.22 a 1.08,1.08 0 0,1 1.08,-1.08 Z" fill="url(#fj-simple-red)" /><path d="M 116.13,70.36 l 0.18,0 a 1.08,1.08 0 0,1 1.08,1.08 l 0,14.22 a 1.08,1.08 0 0,1 -1.08,1.08 l -0.18,0 a 1.08,1.08 0 0,1 -1.08,-1.08 l 0,-14.22 a 1.08,1.08 0 0,1 1.08,-1.08 Z" fill="url(#fj-simple-red)" /><path d="M 100.74,67.12 L 100.2,61 Q 100.2,58.66 102.36,60.28 L 106.86,63.34 L 109.38,57.04 Q 111,54.52 112.62,57.04 L 115.14,63.34 L 119.64,60.28 Q 121.8,58.66 121.8,61 L 121.26,67.12 Z" fill="url(#fj-simple-gold)" /><path d="M 101.82,67.12 l 18.36,0 a 1.26,1.26 0 0,1 1.26,1.26 l 0,0.54 a 1.26,1.26 0 0,1 -1.26,1.26 l -18.36,0 a 1.26,1.26 0 0,1 -1.26,-1.26 l 0,-0.54 a 1.26,1.26 0 0,1 1.26,-1.26 Z" fill="url(#fj-simple-gold)" /></g>
+    </g>
+  </g>
+</svg>

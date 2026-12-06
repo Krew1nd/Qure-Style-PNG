@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.147540984 0 0 1.147540984 -10.62295082 -10.62295082)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144"/></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.147540984 0 0 1.147540984 -10.62295082 -10.62295082)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
   <title>PhoneRepair</title>
   <desc>Qure-style Phone Repair icon with smartphone silhouette and repair cog.</desc>
   <defs>
@@ -9,7 +9,7 @@
     </linearGradient>
   </defs>
   <g fill="none" stroke="url(#p6-repair-grad)" stroke-width="8.0" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M 60.211248,120.230734 l -23.384616,0 a 11.6923,11.6923 0 0,1 -11.692308,-11.692308 l 0,-81.846156 a 11.6923,11.6923 0 0,1 11.692308,-11.692308 l 46.769232,0 a 11.6923,11.6923 0 0,1 11.692308,11.692308 l 0,38.000001" />
+  <path d="M 60.21125 120.23073 L 46.76507 120.23073 C 37.43641 120.23073 32.77208 120.23073 29.58799 117.72059 A 11.6923 11.6923 0 0 1 27.64446 115.77706 C 25.13432 112.59297 25.13432 107.92864 25.13432 98.59998 L 25.13432 36.63071 C 25.13432 27.30205 25.13432 22.63772 27.64446 19.45363 A 11.6923 11.6923 0 0 1 29.58799 17.5101 C 32.77208 14.99996 37.43641 14.99996 46.76507 14.99996 L 73.65741 14.99996 C 82.98608 14.99996 87.65041 14.99996 90.8345 17.5101 A 11.6923 11.6923 0 0 1 92.77803 19.45363 C 95.28817 22.63772 95.28817 27.30205 95.28817 36.63071 L 95.28817 64.69227" />
   <path d="M 54.365094,20.846116 l 11.692308,0" />
   <path d="M 60.211248,96.846118 l 0,0.05846154" />
   <path d="M 89.447864154,108.538426 a 11.6923,11.6923 0 0,0 23.384616,0 a 11.6923,11.6923 0 0,0 -23.384616,0" />

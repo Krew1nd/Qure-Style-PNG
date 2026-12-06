@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <title>智利</title>
+  <defs>
+    <clipPath id="sq-flag-clip" clipPathUnits="userSpaceOnUse">
+      <path d="M 93.4375 2 c 20.94347 0 31.41521 0 38.56372 5.63543 a 26.25 26.25 0 0 1 4.36335 4.36335 c 5.63543 7.14851 5.63543 17.62025 5.63543 38.56372 L 142 93.4375 c 0 20.94347 0 31.41521 -5.63543 38.56372 a 26.25 26.25 0 0 1 -4.36335 4.36335 c -7.14851 5.63543 -17.62025 5.63543 -38.56372 5.63543 L 50.5625 142 c -20.94347 0 -31.41521 0 -38.56372 -5.63543 a 26.25 26.25 0 0 1 -4.36335 -4.36335 c -5.63543 -7.14851 -5.63543 -17.62025 -5.63543 -38.56372 L 2 50.5625 c 0 -20.94347 0 -31.41521 5.63543 -38.56372 a 26.25 26.25 0 0 1 4.36335 -4.36335 c 7.14851 -5.63543 17.62025 -5.63543 38.56372 -5.63543 Z" />
+    </clipPath>
+    <linearGradient id="cl-white" x1="72" y1="2" x2="72" y2="142" gradientUnits="userSpaceOnUse"><stop stop-color="#F5F5F5" /><stop offset="1" stop-color="#E6E6E6" /></linearGradient>
+    <linearGradient id="cl-blue" x1="36" y1="2" x2="36" y2="142" gradientUnits="userSpaceOnUse"><stop stop-color="#3B7FE4" /><stop offset="1" stop-color="#1A359E" /></linearGradient>
+    <linearGradient id="cl-red" x1="72" y1="2" x2="72" y2="142" gradientUnits="userSpaceOnUse"><stop stop-color="#FF3F3E" /><stop offset="1" stop-color="#C00405" /></linearGradient>
+  </defs>
+  <g clip-path="url(#sq-flag-clip)">
+    <g opacity="0.999">
+      <rect x="71.5" y="0" width="72.5" height="72.5" fill="url(#cl-white)" />
+      <rect x="0" y="72" width="144" height="72" fill="url(#cl-red)" />
+      <rect x="0" y="0" width="72" height="72.5" fill="url(#cl-blue)" />
+      <g xmlns="http://www.w3.org/2000/svg" transform="translate(37.5 37.5) scale(1.12) translate(-27.75 -46.62)"><path d="M 35.96631,59.13236 L 27.79207,53.29804 l -8.1536,5.89325 l 3.03438,-9.58635 L 14.53989,43.69205 l 10.05266,-0.09822 L 27.7095,34.04676 l 3.19951,9.52742 l 10.05266,0.01964 l -8.09167,5.97182 z" fill="url(#cl-white)" fill-rule="evenodd" />
+</g>
+    </g>
+  </g>
+</svg>

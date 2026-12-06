@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.166666667 0 0 1.166666667 -12 -12)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144"/></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.166666667 0 0 1.166666667 -12 -12)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
   <title>StackExchange</title>
   <desc>Qure-style StackExchange icon. Stack Exchange 程序员问答母平台网络</desc>
   <defs>
@@ -8,5 +8,5 @@
       <stop offset="1.0" stop-color="#123766" />
     </linearGradient>
   </defs>
-  <path d="M 120.64,89.885 l 0,5.18 c 0,8.77 -6.975,15.885 -15.5,15.885 l -4.52,0 L 80.225,132 l 0,-21.05 L 38.855,110.95 c -8.52,0 -15.495,-7.115 -15.495,-15.905 l 0,-5.16 l 97.28,0 z M 23.375,64.315 l 96.615,0 l 0,19.895 L 23.375,84.21 l 0,-19.895 z m 0,-25.705 l 96.615,0 l 0,19.895 L 23.375,58.505 L 23.375,38.61 z M 104.875,12 c 8.405,0 15.115,7.1 15.115,15.89 l 0,5.17 L 23.375,33.06 L 23.375,27.89 C 23.375,19.11 30.35,12 38.875,12 l 66,0 z" fill="url(#p8-stackexchange-grad)" />
+  <path d="M 120.64 89.885 L 120.64 90.7376 C 120.64 94.93925 120.64 97.04007 120.24018 98.77722 A 15.6925 15.6925 0 0 1 108.46722 110.55018 C 106.73007 110.95 104.62925 110.95 100.4276 110.95 L 100.62 110.95 L 80.225 132 L 80.225 110.95 L 44.2199 110.95 C 39.42156 110.95 37.02239 110.95 35.05228 110.42986 A 15.7 15.7 0 0 1 23.88014 99.25772 C 23.36 97.28761 23.36 94.88844 23.36 90.0901 L 23.36 89.885 Z M 23.375 64.315 L 119.99 64.315 L 119.99 84.21 L 23.375 84.21 Z M 23.375 38.61 L 119.99 38.61 L 119.99 58.505 L 23.375 58.505 Z M 99.3176 12 C 104.12547 12 106.5294 12 108.50166 12.52872 A 15.5025 15.5025 0 0 1 119.46128 23.48834 C 119.99 25.4606 119.99 27.86453 119.99 32.6724 L 119.99 33.06 L 23.375 33.06 L 23.375 32.8649 C 23.375 28.05722 23.375 25.65339 23.89731 23.67971 A 15.695 15.695 0 0 1 35.05471 12.52231 C 37.02839 12 39.43222 12 44.2399 12 Z" fill="url(#p8-stackexchange-grad)" />
 </g></g></svg>

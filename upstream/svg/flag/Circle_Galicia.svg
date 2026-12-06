@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><title>加利西亚</title><defs><clipPath id="cf-clip" clipPathUnits="userSpaceOnUse"><circle cx="72" cy="72" r="70" /></clipPath><linearGradient id="es-ga-white" x1="72" y1="21.4745" x2="72" y2="122.0526" gradientUnits="userSpaceOnUse"><stop stop-color="#F5F5F5" /><stop offset="1" stop-color="#E6E6E6" /></linearGradient>
+<linearGradient id="es-ga-sky" x1="72" y1="21.4745" x2="72" y2="122.0526" gradientUnits="userSpaceOnUse"><stop stop-color="#8ED0F4" /><stop offset="1" stop-color="#438FC5" /></linearGradient>
+<linearGradient id="es-ga-emblem-red" x1="72" y1="44.0000" x2="72" y2="65.0000" gradientUnits="userSpaceOnUse"><stop stop-color="#FF3F3E" /><stop offset="1" stop-color="#C00405" /></linearGradient>
+<linearGradient id="es-ga-emblem-blue" x1="72" y1="55.0000" x2="72" y2="98.0000" gradientUnits="userSpaceOnUse"><stop stop-color="#3B7FE4" /><stop offset="1" stop-color="#1A359E" /></linearGradient>
+</defs><g clip-path="url(#cf-clip)"><g transform="translate(-28.6380 -28.6050) scale(1.40190)"><path d="M 1.329 21.4745 h 140.9162 v 100.5781 h -140.9162 Z" fill="url(#es-ga-white)" stroke="url(#es-ga-white)" stroke-width="0.6" stroke-linejoin="round" />
+<path d="M 1.329,34.819 L 1.329,21.4745 L 22.14,21.4745 L 142.2452,107.7525 L 142.2452,122.0526 L 122.7905,122.0526 Z" fill="url(#es-ga-sky)" />
+</g><g transform="translate(-10.5552 -10.4074) scale(1.15000)"><path d="m 62.3371,59.3736 l 9.66,3.444 l 9.24,-3.444 l 0,-7.98 l -3.78,1.89 l -5.67,-5.67 l -5.67,5.67 l -3.78,-1.89 z" fill="url(#es-ga-emblem-red)" />
+<path d="M 57.0871,59.3736 l 0,21.63 a 14.7,14.7 0 0,0 29.4,0 L 86.4871,59.3736 z" fill="url(#es-ga-emblem-blue)" />
+</g></g></svg>

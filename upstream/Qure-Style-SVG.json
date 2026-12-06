@@ -1,7 +1,7 @@
 {
   "name": "Qure-Style-SVG",
   "icon": "https://avatars.githubusercontent.com/u/149130188?v=4",
-  "description": "Qure 风格 SVG 图标集，包含通用图标与地区、组织旗帜。作者：aaANDkk。",
+  "description": "Qure 风格 SVG 图标集，包含通用图标、矩形旗帜、方形旗帜与圆形旗帜。作者：aaANDkk。",
   "icons": [
     {
       "name": "1YunTi.svg",
@@ -4056,8 +4056,8 @@
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/iQIYI.svg"
     },
     {
-      "name": "ISIF_Cloud.svg",
-      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ISIF_Cloud.svg"
+      "name": "ISIFCloud.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ISIFCloud.svg"
     },
     {
       "name": "ItchIo.svg",
@@ -9962,6 +9962,2174 @@
     {
       "name": "Zimbabwe.svg",
       "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Zimbabwe.svg"
+    },
+    {
+      "name": "Square_Afghanistan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Afghanistan.svg"
+    },
+    {
+      "name": "Square_Aland_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Aland_Islands.svg"
+    },
+    {
+      "name": "Square_Albania.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Albania.svg"
+    },
+    {
+      "name": "Square_Algeria.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Algeria.svg"
+    },
+    {
+      "name": "Square_American_Samoa.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_American_Samoa.svg"
+    },
+    {
+      "name": "Square_Andorra.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Andorra.svg"
+    },
+    {
+      "name": "Square_Angola.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Angola.svg"
+    },
+    {
+      "name": "Square_Anguilla.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Anguilla.svg"
+    },
+    {
+      "name": "Square_Antarctica.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Antarctica.svg"
+    },
+    {
+      "name": "Square_Antigua_and_Barbuda.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Antigua_and_Barbuda.svg"
+    },
+    {
+      "name": "Square_Argentina.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Argentina.svg"
+    },
+    {
+      "name": "Square_Armenia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Armenia.svg"
+    },
+    {
+      "name": "Square_Aruba.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Aruba.svg"
+    },
+    {
+      "name": "Square_Ascension_Island.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Ascension_Island.svg"
+    },
+    {
+      "name": "Square_Association_of_Southeast_Asian_Nations.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Association_of_Southeast_Asian_Nations.svg"
+    },
+    {
+      "name": "Square_Australia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Australia.svg"
+    },
+    {
+      "name": "Square_Austria.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Austria.svg"
+    },
+    {
+      "name": "Square_Azerbaijan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Azerbaijan.svg"
+    },
+    {
+      "name": "Square_Bahamas.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Bahamas.svg"
+    },
+    {
+      "name": "Square_Bahrain.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Bahrain.svg"
+    },
+    {
+      "name": "Square_Bangladesh.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Bangladesh.svg"
+    },
+    {
+      "name": "Square_Barbados.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Barbados.svg"
+    },
+    {
+      "name": "Square_Basque_Country.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Basque_Country.svg"
+    },
+    {
+      "name": "Square_Belarus.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Belarus.svg"
+    },
+    {
+      "name": "Square_Belgium.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Belgium.svg"
+    },
+    {
+      "name": "Square_Belize.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Belize.svg"
+    },
+    {
+      "name": "Square_Benin.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Benin.svg"
+    },
+    {
+      "name": "Square_Bermuda.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Bermuda.svg"
+    },
+    {
+      "name": "Square_Bhutan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Bhutan.svg"
+    },
+    {
+      "name": "Square_Bolivia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Bolivia.svg"
+    },
+    {
+      "name": "Square_Bonaire_Sint_Eustatius_and_Saba.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Bonaire_Sint_Eustatius_and_Saba.svg"
+    },
+    {
+      "name": "Square_Bosnia_and_Herzegovina.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Bosnia_and_Herzegovina.svg"
+    },
+    {
+      "name": "Square_Botswana.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Botswana.svg"
+    },
+    {
+      "name": "Square_Bouvet_Island.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Bouvet_Island.svg"
+    },
+    {
+      "name": "Square_Brazil.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Brazil.svg"
+    },
+    {
+      "name": "Square_British_Indian_Ocean_Territory.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_British_Indian_Ocean_Territory.svg"
+    },
+    {
+      "name": "Square_Brunei_Darussalam.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Brunei_Darussalam.svg"
+    },
+    {
+      "name": "Square_Bulgaria.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Bulgaria.svg"
+    },
+    {
+      "name": "Square_Burkina_Faso.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Burkina_Faso.svg"
+    },
+    {
+      "name": "Square_Burundi.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Burundi.svg"
+    },
+    {
+      "name": "Square_C_te_d_Ivoire.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_C_te_d_Ivoire.svg"
+    },
+    {
+      "name": "Square_Cabo_Verde.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Cabo_Verde.svg"
+    },
+    {
+      "name": "Square_Cambodia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Cambodia.svg"
+    },
+    {
+      "name": "Square_Cameroon.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Cameroon.svg"
+    },
+    {
+      "name": "Square_Canada.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Canada.svg"
+    },
+    {
+      "name": "Square_Canary_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Canary_Islands.svg"
+    },
+    {
+      "name": "Square_Catalonia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Catalonia.svg"
+    },
+    {
+      "name": "Square_Cayman_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Cayman_Islands.svg"
+    },
+    {
+      "name": "Square_Central_African_Republic.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Central_African_Republic.svg"
+    },
+    {
+      "name": "Square_Central_European_Free_Trade_Agreement.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Central_European_Free_Trade_Agreement.svg"
+    },
+    {
+      "name": "Square_Chad.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Chad.svg"
+    },
+    {
+      "name": "Square_Chile.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Chile.svg"
+    },
+    {
+      "name": "Square_China.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_China.svg"
+    },
+    {
+      "name": "Square_China_Taiwan(1).svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_China_Taiwan%281%29.svg"
+    },
+    {
+      "name": "Square_China_Taiwan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_China_Taiwan.svg"
+    },
+    {
+      "name": "Square_Christmas_Island.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Christmas_Island.svg"
+    },
+    {
+      "name": "Square_Clipperton_Island.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Clipperton_Island.svg"
+    },
+    {
+      "name": "Square_Cocos_Keeling_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Cocos_Keeling_Islands.svg"
+    },
+    {
+      "name": "Square_Colombia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Colombia.svg"
+    },
+    {
+      "name": "Square_Comoros.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Comoros.svg"
+    },
+    {
+      "name": "Square_Cook_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Cook_Islands.svg"
+    },
+    {
+      "name": "Square_Costa_Rica.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Costa_Rica.svg"
+    },
+    {
+      "name": "Square_Croatia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Croatia.svg"
+    },
+    {
+      "name": "Square_Cuba.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Cuba.svg"
+    },
+    {
+      "name": "Square_Cura_ao.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Cura_ao.svg"
+    },
+    {
+      "name": "Square_Cyprus.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Cyprus.svg"
+    },
+    {
+      "name": "Square_Czechia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Czechia.svg"
+    },
+    {
+      "name": "Square_Democratic_Republic_of_the_Congo.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Democratic_Republic_of_the_Congo.svg"
+    },
+    {
+      "name": "Square_Denmark.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Denmark.svg"
+    },
+    {
+      "name": "Square_Diego_Garcia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Diego_Garcia.svg"
+    },
+    {
+      "name": "Square_Djibouti.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Djibouti.svg"
+    },
+    {
+      "name": "Square_Dominica.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Dominica.svg"
+    },
+    {
+      "name": "Square_Dominican_Republic.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Dominican_Republic.svg"
+    },
+    {
+      "name": "Square_East_African_Community.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_East_African_Community.svg"
+    },
+    {
+      "name": "Square_Ecuador.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Ecuador.svg"
+    },
+    {
+      "name": "Square_Egypt.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Egypt.svg"
+    },
+    {
+      "name": "Square_El_Salvador.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_El_Salvador.svg"
+    },
+    {
+      "name": "Square_England.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_England.svg"
+    },
+    {
+      "name": "Square_Equatorial_Guinea.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Equatorial_Guinea.svg"
+    },
+    {
+      "name": "Square_Eritrea.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Eritrea.svg"
+    },
+    {
+      "name": "Square_Estonia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Estonia.svg"
+    },
+    {
+      "name": "Square_Eswatini.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Eswatini.svg"
+    },
+    {
+      "name": "Square_Ethiopia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Ethiopia.svg"
+    },
+    {
+      "name": "Square_European_Union.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_European_Union.svg"
+    },
+    {
+      "name": "Square_Falkland_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Falkland_Islands.svg"
+    },
+    {
+      "name": "Square_Faroe_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Faroe_Islands.svg"
+    },
+    {
+      "name": "Square_Federated_States_of_Micronesia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Federated_States_of_Micronesia.svg"
+    },
+    {
+      "name": "Square_Fiji.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Fiji.svg"
+    },
+    {
+      "name": "Square_Finland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Finland.svg"
+    },
+    {
+      "name": "Square_France.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_France.svg"
+    },
+    {
+      "name": "Square_French_Guiana.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_French_Guiana.svg"
+    },
+    {
+      "name": "Square_French_Polynesia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_French_Polynesia.svg"
+    },
+    {
+      "name": "Square_French_Southern_Territories.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_French_Southern_Territories.svg"
+    },
+    {
+      "name": "Square_Gabon.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Gabon.svg"
+    },
+    {
+      "name": "Square_Galicia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Galicia.svg"
+    },
+    {
+      "name": "Square_Gambia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Gambia.svg"
+    },
+    {
+      "name": "Square_Georgia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Georgia.svg"
+    },
+    {
+      "name": "Square_Germany.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Germany.svg"
+    },
+    {
+      "name": "Square_Ghana.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Ghana.svg"
+    },
+    {
+      "name": "Square_Gibraltar.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Gibraltar.svg"
+    },
+    {
+      "name": "Square_Greece.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Greece.svg"
+    },
+    {
+      "name": "Square_Greenland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Greenland.svg"
+    },
+    {
+      "name": "Square_Grenada.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Grenada.svg"
+    },
+    {
+      "name": "Square_Guadeloupe.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Guadeloupe.svg"
+    },
+    {
+      "name": "Square_Guam.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Guam.svg"
+    },
+    {
+      "name": "Square_Guatemala.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Guatemala.svg"
+    },
+    {
+      "name": "Square_Guernsey.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Guernsey.svg"
+    },
+    {
+      "name": "Square_Guinea.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Guinea.svg"
+    },
+    {
+      "name": "Square_Guinea_Bissau.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Guinea_Bissau.svg"
+    },
+    {
+      "name": "Square_Guyana.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Guyana.svg"
+    },
+    {
+      "name": "Square_Haiti.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Haiti.svg"
+    },
+    {
+      "name": "Square_Heard_Island_and_McDonald_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Heard_Island_and_McDonald_Islands.svg"
+    },
+    {
+      "name": "Square_Holy_See.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Holy_See.svg"
+    },
+    {
+      "name": "Square_Honduras.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Honduras.svg"
+    },
+    {
+      "name": "Square_Hong_Kong.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Hong_Kong.svg"
+    },
+    {
+      "name": "Square_Hungary.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Hungary.svg"
+    },
+    {
+      "name": "Square_Iceland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Iceland.svg"
+    },
+    {
+      "name": "Square_India.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_India.svg"
+    },
+    {
+      "name": "Square_Indonesia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Indonesia.svg"
+    },
+    {
+      "name": "Square_Iran.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Iran.svg"
+    },
+    {
+      "name": "Square_Iraq.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Iraq.svg"
+    },
+    {
+      "name": "Square_Ireland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Ireland.svg"
+    },
+    {
+      "name": "Square_Isle_of_Man.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Isle_of_Man.svg"
+    },
+    {
+      "name": "Square_Israel.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Israel.svg"
+    },
+    {
+      "name": "Square_Italy.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Italy.svg"
+    },
+    {
+      "name": "Square_Jamaica.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Jamaica.svg"
+    },
+    {
+      "name": "Square_Japan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Japan.svg"
+    },
+    {
+      "name": "Square_Jersey.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Jersey.svg"
+    },
+    {
+      "name": "Square_Jordan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Jordan.svg"
+    },
+    {
+      "name": "Square_Kazakhstan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Kazakhstan.svg"
+    },
+    {
+      "name": "Square_Kenya.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Kenya.svg"
+    },
+    {
+      "name": "Square_Kiribati.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Kiribati.svg"
+    },
+    {
+      "name": "Square_Kosovo.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Kosovo.svg"
+    },
+    {
+      "name": "Square_Kuwait.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Kuwait.svg"
+    },
+    {
+      "name": "Square_Kyrgyzstan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Kyrgyzstan.svg"
+    },
+    {
+      "name": "Square_Laos.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Laos.svg"
+    },
+    {
+      "name": "Square_Latvia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Latvia.svg"
+    },
+    {
+      "name": "Square_League_of_Arab_States.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_League_of_Arab_States.svg"
+    },
+    {
+      "name": "Square_Lebanon.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Lebanon.svg"
+    },
+    {
+      "name": "Square_Lesotho.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Lesotho.svg"
+    },
+    {
+      "name": "Square_Liberia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Liberia.svg"
+    },
+    {
+      "name": "Square_Libya.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Libya.svg"
+    },
+    {
+      "name": "Square_Liechtenstein.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Liechtenstein.svg"
+    },
+    {
+      "name": "Square_Lithuania.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Lithuania.svg"
+    },
+    {
+      "name": "Square_Luxembourg.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Luxembourg.svg"
+    },
+    {
+      "name": "Square_Macau.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Macau.svg"
+    },
+    {
+      "name": "Square_Madagascar.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Madagascar.svg"
+    },
+    {
+      "name": "Square_Malawi.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Malawi.svg"
+    },
+    {
+      "name": "Square_Malaysia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Malaysia.svg"
+    },
+    {
+      "name": "Square_Maldives.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Maldives.svg"
+    },
+    {
+      "name": "Square_Mali.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Mali.svg"
+    },
+    {
+      "name": "Square_Malta.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Malta.svg"
+    },
+    {
+      "name": "Square_Marshall_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Marshall_Islands.svg"
+    },
+    {
+      "name": "Square_Martinique.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Martinique.svg"
+    },
+    {
+      "name": "Square_Mauritania.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Mauritania.svg"
+    },
+    {
+      "name": "Square_Mauritius.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Mauritius.svg"
+    },
+    {
+      "name": "Square_Mayotte.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Mayotte.svg"
+    },
+    {
+      "name": "Square_Mexico.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Mexico.svg"
+    },
+    {
+      "name": "Square_Moldova.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Moldova.svg"
+    },
+    {
+      "name": "Square_Monaco.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Monaco.svg"
+    },
+    {
+      "name": "Square_Mongolia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Mongolia.svg"
+    },
+    {
+      "name": "Square_Montenegro.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Montenegro.svg"
+    },
+    {
+      "name": "Square_Montserrat.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Montserrat.svg"
+    },
+    {
+      "name": "Square_Morocco.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Morocco.svg"
+    },
+    {
+      "name": "Square_Mozambique.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Mozambique.svg"
+    },
+    {
+      "name": "Square_Myanmar.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Myanmar.svg"
+    },
+    {
+      "name": "Square_Namibia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Namibia.svg"
+    },
+    {
+      "name": "Square_Nauru.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Nauru.svg"
+    },
+    {
+      "name": "Square_Nepal.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Nepal.svg"
+    },
+    {
+      "name": "Square_Netherlands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Netherlands.svg"
+    },
+    {
+      "name": "Square_New_Caledonia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_New_Caledonia.svg"
+    },
+    {
+      "name": "Square_New_Zealand.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_New_Zealand.svg"
+    },
+    {
+      "name": "Square_Nicaragua.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Nicaragua.svg"
+    },
+    {
+      "name": "Square_Niger.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Niger.svg"
+    },
+    {
+      "name": "Square_Nigeria.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Nigeria.svg"
+    },
+    {
+      "name": "Square_Niue.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Niue.svg"
+    },
+    {
+      "name": "Square_Norfolk_Island.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Norfolk_Island.svg"
+    },
+    {
+      "name": "Square_North_Korea.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_North_Korea.svg"
+    },
+    {
+      "name": "Square_North_Macedonia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_North_Macedonia.svg"
+    },
+    {
+      "name": "Square_Northern_Ireland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Northern_Ireland.svg"
+    },
+    {
+      "name": "Square_Northern_Mariana_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Northern_Mariana_Islands.svg"
+    },
+    {
+      "name": "Square_Norway.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Norway.svg"
+    },
+    {
+      "name": "Square_Oman.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Oman.svg"
+    },
+    {
+      "name": "Square_Pacific_Community.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Pacific_Community.svg"
+    },
+    {
+      "name": "Square_Pakistan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Pakistan.svg"
+    },
+    {
+      "name": "Square_Palau.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Palau.svg"
+    },
+    {
+      "name": "Square_Panama.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Panama.svg"
+    },
+    {
+      "name": "Square_Papua_New_Guinea.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Papua_New_Guinea.svg"
+    },
+    {
+      "name": "Square_Paraguay.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Paraguay.svg"
+    },
+    {
+      "name": "Square_Peru.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Peru.svg"
+    },
+    {
+      "name": "Square_Philippines.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Philippines.svg"
+    },
+    {
+      "name": "Square_Pitcairn.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Pitcairn.svg"
+    },
+    {
+      "name": "Square_Poland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Poland.svg"
+    },
+    {
+      "name": "Square_Portugal.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Portugal.svg"
+    },
+    {
+      "name": "Square_Puerto_Rico.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Puerto_Rico.svg"
+    },
+    {
+      "name": "Square_Qatar.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Qatar.svg"
+    },
+    {
+      "name": "Square_R_union.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_R_union.svg"
+    },
+    {
+      "name": "Square_Republic_of_the_Congo.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Republic_of_the_Congo.svg"
+    },
+    {
+      "name": "Square_Romania.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Romania.svg"
+    },
+    {
+      "name": "Square_Russia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Russia.svg"
+    },
+    {
+      "name": "Square_Rwanda.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Rwanda.svg"
+    },
+    {
+      "name": "Square_Saint_Barth_lemy.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Saint_Barth_lemy.svg"
+    },
+    {
+      "name": "Square_Saint_Helena.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Saint_Helena.svg"
+    },
+    {
+      "name": "Square_Saint_Helena_Ascension_and_Tristan_da_Cunha.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Saint_Helena_Ascension_and_Tristan_da_Cunha.svg"
+    },
+    {
+      "name": "Square_Saint_Kitts_and_Nevis.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Saint_Kitts_and_Nevis.svg"
+    },
+    {
+      "name": "Square_Saint_Lucia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Saint_Lucia.svg"
+    },
+    {
+      "name": "Square_Saint_Martin.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Saint_Martin.svg"
+    },
+    {
+      "name": "Square_Saint_Pierre_and_Miquelon.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Saint_Pierre_and_Miquelon.svg"
+    },
+    {
+      "name": "Square_Saint_Vincent_and_the_Grenadines.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Saint_Vincent_and_the_Grenadines.svg"
+    },
+    {
+      "name": "Square_Samoa.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Samoa.svg"
+    },
+    {
+      "name": "Square_San_Marino.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_San_Marino.svg"
+    },
+    {
+      "name": "Square_Sao_Tome_and_Principe.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Sao_Tome_and_Principe.svg"
+    },
+    {
+      "name": "Square_Saudi_Arabia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Saudi_Arabia.svg"
+    },
+    {
+      "name": "Square_Scotland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Scotland.svg"
+    },
+    {
+      "name": "Square_Senegal.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Senegal.svg"
+    },
+    {
+      "name": "Square_Serbia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Serbia.svg"
+    },
+    {
+      "name": "Square_Seychelles.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Seychelles.svg"
+    },
+    {
+      "name": "Square_Sierra_Leone.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Sierra_Leone.svg"
+    },
+    {
+      "name": "Square_Singapore.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Singapore.svg"
+    },
+    {
+      "name": "Square_Sint_Maarten.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Sint_Maarten.svg"
+    },
+    {
+      "name": "Square_Slovakia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Slovakia.svg"
+    },
+    {
+      "name": "Square_Slovenia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Slovenia.svg"
+    },
+    {
+      "name": "Square_Solomon_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Solomon_Islands.svg"
+    },
+    {
+      "name": "Square_Somalia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Somalia.svg"
+    },
+    {
+      "name": "Square_South_Africa.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_South_Africa.svg"
+    },
+    {
+      "name": "Square_South_Georgia_and_the_South_Sandwich_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_South_Georgia_and_the_South_Sandwich_Islands.svg"
+    },
+    {
+      "name": "Square_South_Korea.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_South_Korea.svg"
+    },
+    {
+      "name": "Square_South_Sudan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_South_Sudan.svg"
+    },
+    {
+      "name": "Square_Spain.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Spain.svg"
+    },
+    {
+      "name": "Square_Sri_Lanka.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Sri_Lanka.svg"
+    },
+    {
+      "name": "Square_State_of_Palestine.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_State_of_Palestine.svg"
+    },
+    {
+      "name": "Square_Sudan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Sudan.svg"
+    },
+    {
+      "name": "Square_Suriname.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Suriname.svg"
+    },
+    {
+      "name": "Square_Svalbard_and_Jan_Mayen.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Svalbard_and_Jan_Mayen.svg"
+    },
+    {
+      "name": "Square_Sweden.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Sweden.svg"
+    },
+    {
+      "name": "Square_Switzerland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Switzerland.svg"
+    },
+    {
+      "name": "Square_Syria.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Syria.svg"
+    },
+    {
+      "name": "Square_Tajikistan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Tajikistan.svg"
+    },
+    {
+      "name": "Square_Tanzania.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Tanzania.svg"
+    },
+    {
+      "name": "Square_Thailand.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Thailand.svg"
+    },
+    {
+      "name": "Square_Timor_Leste.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Timor_Leste.svg"
+    },
+    {
+      "name": "Square_Togo.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Togo.svg"
+    },
+    {
+      "name": "Square_Tokelau.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Tokelau.svg"
+    },
+    {
+      "name": "Square_Tonga.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Tonga.svg"
+    },
+    {
+      "name": "Square_Trinidad_and_Tobago.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Trinidad_and_Tobago.svg"
+    },
+    {
+      "name": "Square_Tristan_da_Cunha.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Tristan_da_Cunha.svg"
+    },
+    {
+      "name": "Square_Tunisia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Tunisia.svg"
+    },
+    {
+      "name": "Square_Turkey.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Turkey.svg"
+    },
+    {
+      "name": "Square_Turkmenistan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Turkmenistan.svg"
+    },
+    {
+      "name": "Square_Turks_and_Caicos_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Turks_and_Caicos_Islands.svg"
+    },
+    {
+      "name": "Square_Tuvalu.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Tuvalu.svg"
+    },
+    {
+      "name": "Square_Uganda.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Uganda.svg"
+    },
+    {
+      "name": "Square_Ukraine.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Ukraine.svg"
+    },
+    {
+      "name": "Square_United_Arab_Emirates.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_United_Arab_Emirates.svg"
+    },
+    {
+      "name": "Square_United_Kingdom.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_United_Kingdom.svg"
+    },
+    {
+      "name": "Square_United_Nations.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_United_Nations.svg"
+    },
+    {
+      "name": "Square_United_States.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_United_States.svg"
+    },
+    {
+      "name": "Square_United_States_Minor_Outlying_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_United_States_Minor_Outlying_Islands.svg"
+    },
+    {
+      "name": "Square_Uruguay.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Uruguay.svg"
+    },
+    {
+      "name": "Square_Uzbekistan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Uzbekistan.svg"
+    },
+    {
+      "name": "Square_Vanuatu.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Vanuatu.svg"
+    },
+    {
+      "name": "Square_Venezuela.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Venezuela.svg"
+    },
+    {
+      "name": "Square_Vietnam.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Vietnam.svg"
+    },
+    {
+      "name": "Square_Virgin_Islands_British.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Virgin_Islands_British.svg"
+    },
+    {
+      "name": "Square_Virgin_Islands_U_S.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Virgin_Islands_U_S.svg"
+    },
+    {
+      "name": "Square_Wales.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Wales.svg"
+    },
+    {
+      "name": "Square_Wallis_and_Futuna.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Wallis_and_Futuna.svg"
+    },
+    {
+      "name": "Square_Western_Sahara.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Western_Sahara.svg"
+    },
+    {
+      "name": "Square_Yemen.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Yemen.svg"
+    },
+    {
+      "name": "Square_Zambia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Zambia.svg"
+    },
+    {
+      "name": "Square_Zimbabwe.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Zimbabwe.svg"
+    },
+    {
+      "name": "Circle_Afghanistan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Afghanistan.svg"
+    },
+    {
+      "name": "Circle_Aland_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Aland_Islands.svg"
+    },
+    {
+      "name": "Circle_Albania.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Albania.svg"
+    },
+    {
+      "name": "Circle_Algeria.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Algeria.svg"
+    },
+    {
+      "name": "Circle_American_Samoa.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_American_Samoa.svg"
+    },
+    {
+      "name": "Circle_Andorra.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Andorra.svg"
+    },
+    {
+      "name": "Circle_Angola.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Angola.svg"
+    },
+    {
+      "name": "Circle_Anguilla.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Anguilla.svg"
+    },
+    {
+      "name": "Circle_Antarctica.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Antarctica.svg"
+    },
+    {
+      "name": "Circle_Antigua_and_Barbuda.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Antigua_and_Barbuda.svg"
+    },
+    {
+      "name": "Circle_Argentina.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Argentina.svg"
+    },
+    {
+      "name": "Circle_Armenia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Armenia.svg"
+    },
+    {
+      "name": "Circle_Aruba.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Aruba.svg"
+    },
+    {
+      "name": "Circle_Ascension_Island.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Ascension_Island.svg"
+    },
+    {
+      "name": "Circle_Association_of_Southeast_Asian_Nations.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Association_of_Southeast_Asian_Nations.svg"
+    },
+    {
+      "name": "Circle_Australia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Australia.svg"
+    },
+    {
+      "name": "Circle_Austria.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Austria.svg"
+    },
+    {
+      "name": "Circle_Azerbaijan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Azerbaijan.svg"
+    },
+    {
+      "name": "Circle_Bahamas.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Bahamas.svg"
+    },
+    {
+      "name": "Circle_Bahrain.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Bahrain.svg"
+    },
+    {
+      "name": "Circle_Bangladesh.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Bangladesh.svg"
+    },
+    {
+      "name": "Circle_Barbados.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Barbados.svg"
+    },
+    {
+      "name": "Circle_Basque_Country.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Basque_Country.svg"
+    },
+    {
+      "name": "Circle_Belarus.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Belarus.svg"
+    },
+    {
+      "name": "Circle_Belgium.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Belgium.svg"
+    },
+    {
+      "name": "Circle_Belize.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Belize.svg"
+    },
+    {
+      "name": "Circle_Benin.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Benin.svg"
+    },
+    {
+      "name": "Circle_Bermuda.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Bermuda.svg"
+    },
+    {
+      "name": "Circle_Bhutan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Bhutan.svg"
+    },
+    {
+      "name": "Circle_Bolivia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Bolivia.svg"
+    },
+    {
+      "name": "Circle_Bonaire_Sint_Eustatius_and_Saba.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Bonaire_Sint_Eustatius_and_Saba.svg"
+    },
+    {
+      "name": "Circle_Bosnia_and_Herzegovina.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Bosnia_and_Herzegovina.svg"
+    },
+    {
+      "name": "Circle_Botswana.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Botswana.svg"
+    },
+    {
+      "name": "Circle_Bouvet_Island.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Bouvet_Island.svg"
+    },
+    {
+      "name": "Circle_Brazil.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Brazil.svg"
+    },
+    {
+      "name": "Circle_British_Indian_Ocean_Territory.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_British_Indian_Ocean_Territory.svg"
+    },
+    {
+      "name": "Circle_Brunei_Darussalam.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Brunei_Darussalam.svg"
+    },
+    {
+      "name": "Circle_Bulgaria.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Bulgaria.svg"
+    },
+    {
+      "name": "Circle_Burkina_Faso.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Burkina_Faso.svg"
+    },
+    {
+      "name": "Circle_Burundi.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Burundi.svg"
+    },
+    {
+      "name": "Circle_C_te_d_Ivoire.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_C_te_d_Ivoire.svg"
+    },
+    {
+      "name": "Circle_Cabo_Verde.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Cabo_Verde.svg"
+    },
+    {
+      "name": "Circle_Cambodia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Cambodia.svg"
+    },
+    {
+      "name": "Circle_Cameroon.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Cameroon.svg"
+    },
+    {
+      "name": "Circle_Canada.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Canada.svg"
+    },
+    {
+      "name": "Circle_Canary_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Canary_Islands.svg"
+    },
+    {
+      "name": "Circle_Catalonia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Catalonia.svg"
+    },
+    {
+      "name": "Circle_Cayman_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Cayman_Islands.svg"
+    },
+    {
+      "name": "Circle_Central_African_Republic.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Central_African_Republic.svg"
+    },
+    {
+      "name": "Circle_Central_European_Free_Trade_Agreement.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Central_European_Free_Trade_Agreement.svg"
+    },
+    {
+      "name": "Circle_Chad.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Chad.svg"
+    },
+    {
+      "name": "Circle_Chile.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Chile.svg"
+    },
+    {
+      "name": "Circle_China.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_China.svg"
+    },
+    {
+      "name": "Circle_China_Taiwan(1).svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_China_Taiwan%281%29.svg"
+    },
+    {
+      "name": "Circle_China_Taiwan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_China_Taiwan.svg"
+    },
+    {
+      "name": "Circle_Christmas_Island.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Christmas_Island.svg"
+    },
+    {
+      "name": "Circle_Clipperton_Island.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Clipperton_Island.svg"
+    },
+    {
+      "name": "Circle_Cocos_Keeling_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Cocos_Keeling_Islands.svg"
+    },
+    {
+      "name": "Circle_Colombia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Colombia.svg"
+    },
+    {
+      "name": "Circle_Comoros.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Comoros.svg"
+    },
+    {
+      "name": "Circle_Cook_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Cook_Islands.svg"
+    },
+    {
+      "name": "Circle_Costa_Rica.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Costa_Rica.svg"
+    },
+    {
+      "name": "Circle_Croatia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Croatia.svg"
+    },
+    {
+      "name": "Circle_Cuba.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Cuba.svg"
+    },
+    {
+      "name": "Circle_Cura_ao.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Cura_ao.svg"
+    },
+    {
+      "name": "Circle_Cyprus.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Cyprus.svg"
+    },
+    {
+      "name": "Circle_Czechia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Czechia.svg"
+    },
+    {
+      "name": "Circle_Democratic_Republic_of_the_Congo.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Democratic_Republic_of_the_Congo.svg"
+    },
+    {
+      "name": "Circle_Denmark.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Denmark.svg"
+    },
+    {
+      "name": "Circle_Diego_Garcia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Diego_Garcia.svg"
+    },
+    {
+      "name": "Circle_Djibouti.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Djibouti.svg"
+    },
+    {
+      "name": "Circle_Dominica.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Dominica.svg"
+    },
+    {
+      "name": "Circle_Dominican_Republic.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Dominican_Republic.svg"
+    },
+    {
+      "name": "Circle_East_African_Community.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_East_African_Community.svg"
+    },
+    {
+      "name": "Circle_Ecuador.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Ecuador.svg"
+    },
+    {
+      "name": "Circle_Egypt.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Egypt.svg"
+    },
+    {
+      "name": "Circle_El_Salvador.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_El_Salvador.svg"
+    },
+    {
+      "name": "Circle_England.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_England.svg"
+    },
+    {
+      "name": "Circle_Equatorial_Guinea.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Equatorial_Guinea.svg"
+    },
+    {
+      "name": "Circle_Eritrea.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Eritrea.svg"
+    },
+    {
+      "name": "Circle_Estonia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Estonia.svg"
+    },
+    {
+      "name": "Circle_Eswatini.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Eswatini.svg"
+    },
+    {
+      "name": "Circle_Ethiopia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Ethiopia.svg"
+    },
+    {
+      "name": "Circle_European_Union.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_European_Union.svg"
+    },
+    {
+      "name": "Circle_Falkland_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Falkland_Islands.svg"
+    },
+    {
+      "name": "Circle_Faroe_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Faroe_Islands.svg"
+    },
+    {
+      "name": "Circle_Federated_States_of_Micronesia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Federated_States_of_Micronesia.svg"
+    },
+    {
+      "name": "Circle_Fiji.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Fiji.svg"
+    },
+    {
+      "name": "Circle_Finland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Finland.svg"
+    },
+    {
+      "name": "Circle_France.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_France.svg"
+    },
+    {
+      "name": "Circle_French_Guiana.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_French_Guiana.svg"
+    },
+    {
+      "name": "Circle_French_Polynesia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_French_Polynesia.svg"
+    },
+    {
+      "name": "Circle_French_Southern_Territories.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_French_Southern_Territories.svg"
+    },
+    {
+      "name": "Circle_Gabon.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Gabon.svg"
+    },
+    {
+      "name": "Circle_Galicia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Galicia.svg"
+    },
+    {
+      "name": "Circle_Gambia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Gambia.svg"
+    },
+    {
+      "name": "Circle_Georgia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Georgia.svg"
+    },
+    {
+      "name": "Circle_Germany.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Germany.svg"
+    },
+    {
+      "name": "Circle_Ghana.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Ghana.svg"
+    },
+    {
+      "name": "Circle_Gibraltar.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Gibraltar.svg"
+    },
+    {
+      "name": "Circle_Greece.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Greece.svg"
+    },
+    {
+      "name": "Circle_Greenland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Greenland.svg"
+    },
+    {
+      "name": "Circle_Grenada.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Grenada.svg"
+    },
+    {
+      "name": "Circle_Guadeloupe.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Guadeloupe.svg"
+    },
+    {
+      "name": "Circle_Guam.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Guam.svg"
+    },
+    {
+      "name": "Circle_Guatemala.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Guatemala.svg"
+    },
+    {
+      "name": "Circle_Guernsey.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Guernsey.svg"
+    },
+    {
+      "name": "Circle_Guinea.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Guinea.svg"
+    },
+    {
+      "name": "Circle_Guinea_Bissau.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Guinea_Bissau.svg"
+    },
+    {
+      "name": "Circle_Guyana.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Guyana.svg"
+    },
+    {
+      "name": "Circle_Haiti.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Haiti.svg"
+    },
+    {
+      "name": "Circle_Heard_Island_and_McDonald_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Heard_Island_and_McDonald_Islands.svg"
+    },
+    {
+      "name": "Circle_Holy_See.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Holy_See.svg"
+    },
+    {
+      "name": "Circle_Honduras.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Honduras.svg"
+    },
+    {
+      "name": "Circle_Hong_Kong.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Hong_Kong.svg"
+    },
+    {
+      "name": "Circle_Hungary.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Hungary.svg"
+    },
+    {
+      "name": "Circle_Iceland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Iceland.svg"
+    },
+    {
+      "name": "Circle_India.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_India.svg"
+    },
+    {
+      "name": "Circle_Indonesia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Indonesia.svg"
+    },
+    {
+      "name": "Circle_Iran.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Iran.svg"
+    },
+    {
+      "name": "Circle_Iraq.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Iraq.svg"
+    },
+    {
+      "name": "Circle_Ireland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Ireland.svg"
+    },
+    {
+      "name": "Circle_Isle_of_Man.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Isle_of_Man.svg"
+    },
+    {
+      "name": "Circle_Israel.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Israel.svg"
+    },
+    {
+      "name": "Circle_Italy.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Italy.svg"
+    },
+    {
+      "name": "Circle_Jamaica.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Jamaica.svg"
+    },
+    {
+      "name": "Circle_Japan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Japan.svg"
+    },
+    {
+      "name": "Circle_Jersey.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Jersey.svg"
+    },
+    {
+      "name": "Circle_Jordan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Jordan.svg"
+    },
+    {
+      "name": "Circle_Kazakhstan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Kazakhstan.svg"
+    },
+    {
+      "name": "Circle_Kenya.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Kenya.svg"
+    },
+    {
+      "name": "Circle_Kiribati.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Kiribati.svg"
+    },
+    {
+      "name": "Circle_Kosovo.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Kosovo.svg"
+    },
+    {
+      "name": "Circle_Kuwait.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Kuwait.svg"
+    },
+    {
+      "name": "Circle_Kyrgyzstan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Kyrgyzstan.svg"
+    },
+    {
+      "name": "Circle_Laos.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Laos.svg"
+    },
+    {
+      "name": "Circle_Latvia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Latvia.svg"
+    },
+    {
+      "name": "Circle_League_of_Arab_States.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_League_of_Arab_States.svg"
+    },
+    {
+      "name": "Circle_Lebanon.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Lebanon.svg"
+    },
+    {
+      "name": "Circle_Lesotho.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Lesotho.svg"
+    },
+    {
+      "name": "Circle_Liberia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Liberia.svg"
+    },
+    {
+      "name": "Circle_Libya.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Libya.svg"
+    },
+    {
+      "name": "Circle_Liechtenstein.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Liechtenstein.svg"
+    },
+    {
+      "name": "Circle_Lithuania.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Lithuania.svg"
+    },
+    {
+      "name": "Circle_Luxembourg.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Luxembourg.svg"
+    },
+    {
+      "name": "Circle_Macau.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Macau.svg"
+    },
+    {
+      "name": "Circle_Madagascar.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Madagascar.svg"
+    },
+    {
+      "name": "Circle_Malawi.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Malawi.svg"
+    },
+    {
+      "name": "Circle_Malaysia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Malaysia.svg"
+    },
+    {
+      "name": "Circle_Maldives.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Maldives.svg"
+    },
+    {
+      "name": "Circle_Mali.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Mali.svg"
+    },
+    {
+      "name": "Circle_Malta.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Malta.svg"
+    },
+    {
+      "name": "Circle_Marshall_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Marshall_Islands.svg"
+    },
+    {
+      "name": "Circle_Martinique.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Martinique.svg"
+    },
+    {
+      "name": "Circle_Mauritania.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Mauritania.svg"
+    },
+    {
+      "name": "Circle_Mauritius.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Mauritius.svg"
+    },
+    {
+      "name": "Circle_Mayotte.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Mayotte.svg"
+    },
+    {
+      "name": "Circle_Mexico.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Mexico.svg"
+    },
+    {
+      "name": "Circle_Moldova.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Moldova.svg"
+    },
+    {
+      "name": "Circle_Monaco.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Monaco.svg"
+    },
+    {
+      "name": "Circle_Mongolia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Mongolia.svg"
+    },
+    {
+      "name": "Circle_Montenegro.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Montenegro.svg"
+    },
+    {
+      "name": "Circle_Montserrat.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Montserrat.svg"
+    },
+    {
+      "name": "Circle_Morocco.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Morocco.svg"
+    },
+    {
+      "name": "Circle_Mozambique.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Mozambique.svg"
+    },
+    {
+      "name": "Circle_Myanmar.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Myanmar.svg"
+    },
+    {
+      "name": "Circle_Namibia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Namibia.svg"
+    },
+    {
+      "name": "Circle_Nauru.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Nauru.svg"
+    },
+    {
+      "name": "Circle_Nepal.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Nepal.svg"
+    },
+    {
+      "name": "Circle_Netherlands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Netherlands.svg"
+    },
+    {
+      "name": "Circle_New_Caledonia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_New_Caledonia.svg"
+    },
+    {
+      "name": "Circle_New_Zealand.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_New_Zealand.svg"
+    },
+    {
+      "name": "Circle_Nicaragua.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Nicaragua.svg"
+    },
+    {
+      "name": "Circle_Niger.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Niger.svg"
+    },
+    {
+      "name": "Circle_Nigeria.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Nigeria.svg"
+    },
+    {
+      "name": "Circle_Niue.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Niue.svg"
+    },
+    {
+      "name": "Circle_Norfolk_Island.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Norfolk_Island.svg"
+    },
+    {
+      "name": "Circle_North_Korea.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_North_Korea.svg"
+    },
+    {
+      "name": "Circle_North_Macedonia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_North_Macedonia.svg"
+    },
+    {
+      "name": "Circle_Northern_Ireland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Northern_Ireland.svg"
+    },
+    {
+      "name": "Circle_Northern_Mariana_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Northern_Mariana_Islands.svg"
+    },
+    {
+      "name": "Circle_Norway.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Norway.svg"
+    },
+    {
+      "name": "Circle_Oman.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Oman.svg"
+    },
+    {
+      "name": "Circle_Pacific_Community.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Pacific_Community.svg"
+    },
+    {
+      "name": "Circle_Pakistan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Pakistan.svg"
+    },
+    {
+      "name": "Circle_Palau.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Palau.svg"
+    },
+    {
+      "name": "Circle_Panama.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Panama.svg"
+    },
+    {
+      "name": "Circle_Papua_New_Guinea.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Papua_New_Guinea.svg"
+    },
+    {
+      "name": "Circle_Paraguay.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Paraguay.svg"
+    },
+    {
+      "name": "Circle_Peru.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Peru.svg"
+    },
+    {
+      "name": "Circle_Philippines.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Philippines.svg"
+    },
+    {
+      "name": "Circle_Pitcairn.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Pitcairn.svg"
+    },
+    {
+      "name": "Circle_Poland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Poland.svg"
+    },
+    {
+      "name": "Circle_Portugal.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Portugal.svg"
+    },
+    {
+      "name": "Circle_Puerto_Rico.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Puerto_Rico.svg"
+    },
+    {
+      "name": "Circle_Qatar.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Qatar.svg"
+    },
+    {
+      "name": "Circle_R_union.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_R_union.svg"
+    },
+    {
+      "name": "Circle_Republic_of_the_Congo.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Republic_of_the_Congo.svg"
+    },
+    {
+      "name": "Circle_Romania.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Romania.svg"
+    },
+    {
+      "name": "Circle_Russia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Russia.svg"
+    },
+    {
+      "name": "Circle_Rwanda.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Rwanda.svg"
+    },
+    {
+      "name": "Circle_Saint_Barth_lemy.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Saint_Barth_lemy.svg"
+    },
+    {
+      "name": "Circle_Saint_Helena.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Saint_Helena.svg"
+    },
+    {
+      "name": "Circle_Saint_Helena_Ascension_and_Tristan_da_Cunha.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Saint_Helena_Ascension_and_Tristan_da_Cunha.svg"
+    },
+    {
+      "name": "Circle_Saint_Kitts_and_Nevis.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Saint_Kitts_and_Nevis.svg"
+    },
+    {
+      "name": "Circle_Saint_Lucia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Saint_Lucia.svg"
+    },
+    {
+      "name": "Circle_Saint_Martin.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Saint_Martin.svg"
+    },
+    {
+      "name": "Circle_Saint_Pierre_and_Miquelon.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Saint_Pierre_and_Miquelon.svg"
+    },
+    {
+      "name": "Circle_Saint_Vincent_and_the_Grenadines.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Saint_Vincent_and_the_Grenadines.svg"
+    },
+    {
+      "name": "Circle_Samoa.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Samoa.svg"
+    },
+    {
+      "name": "Circle_San_Marino.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_San_Marino.svg"
+    },
+    {
+      "name": "Circle_Sao_Tome_and_Principe.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Sao_Tome_and_Principe.svg"
+    },
+    {
+      "name": "Circle_Saudi_Arabia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Saudi_Arabia.svg"
+    },
+    {
+      "name": "Circle_Scotland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Scotland.svg"
+    },
+    {
+      "name": "Circle_Senegal.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Senegal.svg"
+    },
+    {
+      "name": "Circle_Serbia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Serbia.svg"
+    },
+    {
+      "name": "Circle_Seychelles.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Seychelles.svg"
+    },
+    {
+      "name": "Circle_Sierra_Leone.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Sierra_Leone.svg"
+    },
+    {
+      "name": "Circle_Singapore.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Singapore.svg"
+    },
+    {
+      "name": "Circle_Sint_Maarten.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Sint_Maarten.svg"
+    },
+    {
+      "name": "Circle_Slovakia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Slovakia.svg"
+    },
+    {
+      "name": "Circle_Slovenia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Slovenia.svg"
+    },
+    {
+      "name": "Circle_Solomon_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Solomon_Islands.svg"
+    },
+    {
+      "name": "Circle_Somalia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Somalia.svg"
+    },
+    {
+      "name": "Circle_South_Africa.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_South_Africa.svg"
+    },
+    {
+      "name": "Circle_South_Georgia_and_the_South_Sandwich_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_South_Georgia_and_the_South_Sandwich_Islands.svg"
+    },
+    {
+      "name": "Circle_South_Korea.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_South_Korea.svg"
+    },
+    {
+      "name": "Circle_South_Sudan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_South_Sudan.svg"
+    },
+    {
+      "name": "Circle_Spain.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Spain.svg"
+    },
+    {
+      "name": "Circle_Sri_Lanka.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Sri_Lanka.svg"
+    },
+    {
+      "name": "Circle_State_of_Palestine.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_State_of_Palestine.svg"
+    },
+    {
+      "name": "Circle_Sudan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Sudan.svg"
+    },
+    {
+      "name": "Circle_Suriname.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Suriname.svg"
+    },
+    {
+      "name": "Circle_Svalbard_and_Jan_Mayen.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Svalbard_and_Jan_Mayen.svg"
+    },
+    {
+      "name": "Circle_Sweden.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Sweden.svg"
+    },
+    {
+      "name": "Circle_Switzerland.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Switzerland.svg"
+    },
+    {
+      "name": "Circle_Syria.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Syria.svg"
+    },
+    {
+      "name": "Circle_Tajikistan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Tajikistan.svg"
+    },
+    {
+      "name": "Circle_Tanzania.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Tanzania.svg"
+    },
+    {
+      "name": "Circle_Thailand.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Thailand.svg"
+    },
+    {
+      "name": "Circle_Timor_Leste.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Timor_Leste.svg"
+    },
+    {
+      "name": "Circle_Togo.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Togo.svg"
+    },
+    {
+      "name": "Circle_Tokelau.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Tokelau.svg"
+    },
+    {
+      "name": "Circle_Tonga.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Tonga.svg"
+    },
+    {
+      "name": "Circle_Trinidad_and_Tobago.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Trinidad_and_Tobago.svg"
+    },
+    {
+      "name": "Circle_Tristan_da_Cunha.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Tristan_da_Cunha.svg"
+    },
+    {
+      "name": "Circle_Tunisia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Tunisia.svg"
+    },
+    {
+      "name": "Circle_Turkey.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Turkey.svg"
+    },
+    {
+      "name": "Circle_Turkmenistan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Turkmenistan.svg"
+    },
+    {
+      "name": "Circle_Turks_and_Caicos_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Turks_and_Caicos_Islands.svg"
+    },
+    {
+      "name": "Circle_Tuvalu.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Tuvalu.svg"
+    },
+    {
+      "name": "Circle_Uganda.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Uganda.svg"
+    },
+    {
+      "name": "Circle_Ukraine.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Ukraine.svg"
+    },
+    {
+      "name": "Circle_United_Arab_Emirates.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_United_Arab_Emirates.svg"
+    },
+    {
+      "name": "Circle_United_Kingdom.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_United_Kingdom.svg"
+    },
+    {
+      "name": "Circle_United_Nations.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_United_Nations.svg"
+    },
+    {
+      "name": "Circle_United_States.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_United_States.svg"
+    },
+    {
+      "name": "Circle_United_States_Minor_Outlying_Islands.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_United_States_Minor_Outlying_Islands.svg"
+    },
+    {
+      "name": "Circle_Uruguay.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Uruguay.svg"
+    },
+    {
+      "name": "Circle_Uzbekistan.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Uzbekistan.svg"
+    },
+    {
+      "name": "Circle_Vanuatu.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Vanuatu.svg"
+    },
+    {
+      "name": "Circle_Venezuela.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Venezuela.svg"
+    },
+    {
+      "name": "Circle_Vietnam.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Vietnam.svg"
+    },
+    {
+      "name": "Circle_Virgin_Islands_British.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Virgin_Islands_British.svg"
+    },
+    {
+      "name": "Circle_Virgin_Islands_U_S.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Virgin_Islands_U_S.svg"
+    },
+    {
+      "name": "Circle_Wales.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Wales.svg"
+    },
+    {
+      "name": "Circle_Wallis_and_Futuna.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Wallis_and_Futuna.svg"
+    },
+    {
+      "name": "Circle_Western_Sahara.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Western_Sahara.svg"
+    },
+    {
+      "name": "Circle_Yemen.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Yemen.svg"
+    },
+    {
+      "name": "Circle_Zambia.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Zambia.svg"
+    },
+    {
+      "name": "Circle_Zimbabwe.svg",
+      "url": "https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Zimbabwe.svg"
     }
   ]
 }

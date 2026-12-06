@@ -3,40 +3,40 @@
   <desc>Qure-style YueZhiAnMian (月之暗面) icon with crisp red/white circular badge and bold crossed hammers.</desc>
   <defs>
     <linearGradient id="yzam-white" gradientUnits="userSpaceOnUse" x1="72" y1="6" x2="72" y2="74">
-      <stop offset="0.0" stop-color="#FFFFFF"/>
-      <stop offset="1.0" stop-color="#EAEFF5"/>
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="1.0" stop-color="#EAEFF5" />
     </linearGradient>
     <linearGradient id="yzam-red" gradientUnits="userSpaceOnUse" x1="72" y1="70" x2="72" y2="138">
-      <stop offset="0.0" stop-color="#F53838"/>
-      <stop offset="0.55" stop-color="#DC1414"/>
-      <stop offset="1.0" stop-color="#B00B0B"/>
+      <stop offset="0.0" stop-color="#F53838" />
+      <stop offset="0.55" stop-color="#DC1414" />
+      <stop offset="1.0" stop-color="#B00B0B" />
     </linearGradient>
     <linearGradient id="yzam-steel" gradientUnits="userSpaceOnUse" x1="48" y1="28" x2="94" y2="52">
-      <stop offset="0.0" stop-color="#FFFFFF"/>
-      <stop offset="0.6" stop-color="#DDE4EE"/>
-      <stop offset="1.0" stop-color="#B7C4D6"/>
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.6" stop-color="#DDE4EE" />
+      <stop offset="1.0" stop-color="#B7C4D6" />
     </linearGradient>
     <linearGradient id="yzam-ring" gradientUnits="userSpaceOnUse" x1="72" y1="6" x2="72" y2="138">
-      <stop offset="0.0" stop-color="#353A44"/>
-      <stop offset="1.0" stop-color="#14171D"/>
+      <stop offset="0.0" stop-color="#353A44" />
+      <stop offset="1.0" stop-color="#14171D" />
     </linearGradient>
-    <clipPath id="yzam-clip"><circle cx="72" cy="72" r="65"/></clipPath>
+    <clipPath id="yzam-clip"><circle cx="72" cy="72" r="65" /></clipPath>
   </defs>
   <g clip-path="url(#yzam-clip)">
-    <rect x="0" y="0" width="144" height="72" fill="url(#yzam-white)"/>
-    <rect x="0" y="72" width="144" height="72" fill="url(#yzam-red)"/>
+    <rect x="0" y="0" width="144" height="72" fill="url(#yzam-white)" />
+    <rect x="0" y="72" width="144" height="72" fill="url(#yzam-red)" />
   </g>
-  <circle cx="72" cy="72" r="65" fill="none" stroke="url(#yzam-ring)" stroke-width="7.2"/>
+  <circle cx="72" cy="72" r="65" fill="none" stroke="url(#yzam-ring)" stroke-width="7.2" />
   <g transform="translate(72 74) rotate(-36) scale(1 1) translate(-72 -74)">
-    <rect x="66.5" y="34" width="11" height="86" rx="2.6" fill="#181B21"/>
-    <rect x="69.5" y="38" width="5" height="78" rx="1.4" fill="url(#yzam-red)"/>
-    <path d="M 55,20 L 74,20 C 83,20 91,23 96,30 C 90,29 85,31 80,35 L 80,38 L 64,38 L 64,33 L 55,33 Z" fill="url(#yzam-steel)" stroke="#181B21" stroke-width="3.8" stroke-linejoin="round"/>
-    <rect x="48" y="18.5" width="8.5" height="16" rx="2.2" fill="url(#yzam-steel)" stroke="#181B21" stroke-width="3.8" stroke-linejoin="round"/>
+    <path d="M 72.69 34 C 74.7644 34 75.8016 34 76.50964 34.55818 A 2.6 2.6 0 0 1 76.94182 34.99036 C 77.5 35.6984 77.5 36.7356 77.5 38.81 L 77.5 115.19 C 77.5 117.2644 77.5 118.3016 76.94182 119.00964 A 2.6 2.6 0 0 1 76.50964 119.44182 C 75.8016 120 74.7644 120 72.69 120 L 71.31 120 C 69.2356 120 68.1984 120 67.49036 119.44182 A 2.6 2.6 0 0 1 67.05818 119.00964 C 66.5 118.3016 66.5 117.2644 66.5 115.19 L 66.5 38.81 C 66.5 36.7356 66.5 35.6984 67.05818 34.99036 A 2.6 2.6 0 0 1 67.49036 34.55818 C 68.1984 34 69.2356 34 71.31 34 Z" fill="#181B21" />
+    <path d="M 72.00005 38 C 73.03082 38 73.5462 38 73.91011 38.25819 A 1.4 1.4 0 0 1 74.24181 38.58989 C 74.5 38.9538 74.5 39.46918 74.5 40.49995 L 74.5 113.50005 C 74.5 114.53082 74.5 115.0462 74.24181 115.41011 A 1.4 1.4 0 0 1 73.91011 115.74181 C 73.5462 116 73.03082 116 72.00005 116 L 71.99995 116 C 70.96918 116 70.4538 116 70.08989 115.74181 A 1.4 1.4 0 0 1 69.75819 115.41011 C 69.5 115.0462 69.5 114.53082 69.5 113.50005 L 69.5 40.49995 C 69.5 39.46918 69.5 38.9538 69.75819 38.58989 A 1.4 1.4 0 0 1 70.08989 38.25819 C 70.4538 38 70.96918 38 71.99995 38 Z" fill="url(#yzam-red)" />
+    <path d="M 55,20 L 74,20 C 83,20 91,23 96,30 C 90,29 85,31 80,35 L 80,38 L 64,38 L 64,33 L 55,33 Z" fill="url(#yzam-steel)" stroke="#181B21" stroke-width="3.8" stroke-linejoin="round" />
+    <path d="M 52.43001 18.5 C 54.18527 18.5 55.0629 18.5 55.66202 18.9723 A 2.2 2.2 0 0 1 56.02771 19.33799 C 56.50001 19.93711 56.50001 20.81474 56.50001 22.57 L 56.5 30.43001 C 56.5 32.18527 56.5 33.0629 56.0277 33.66202 A 2.2 2.2 0 0 1 55.66201 34.02771 C 55.06289 34.50001 54.18526 34.50001 52.43 34.50001 L 52.06999 34.5 C 50.31473 34.5 49.4371 34.5 48.83798 34.0277 A 2.2 2.2 0 0 1 48.47229 33.66201 C 47.99999 33.06289 47.99999 32.18526 47.99999 30.43 L 48 22.56999 C 48 20.81473 48 19.9371 48.4723 19.33798 A 2.2 2.2 0 0 1 48.83799 18.97229 C 49.43711 18.49999 50.31474 18.49999 52.07 18.49999 Z" fill="url(#yzam-steel)" stroke="#181B21" stroke-width="3.8" stroke-linejoin="round" />
   </g>
   <g transform="translate(72 74) rotate(36) scale(-1 1) translate(-72 -74)">
-    <rect x="66.5" y="34" width="11" height="86" rx="2.6" fill="#181B21"/>
-    <rect x="69.5" y="38" width="5" height="78" rx="1.4" fill="url(#yzam-red)"/>
-    <path d="M 55,20 L 74,20 C 83,20 91,23 96,30 C 90,29 85,31 80,35 L 80,38 L 64,38 L 64,33 L 55,33 Z" fill="url(#yzam-steel)" stroke="#181B21" stroke-width="3.8" stroke-linejoin="round"/>
-    <rect x="48" y="18.5" width="8.5" height="16" rx="2.2" fill="url(#yzam-steel)" stroke="#181B21" stroke-width="3.8" stroke-linejoin="round"/>
+    <path d="M 72.69 34 C 74.7644 34 75.8016 34 76.50964 34.55818 A 2.6 2.6 0 0 1 76.94182 34.99036 C 77.5 35.6984 77.5 36.7356 77.5 38.81 L 77.5 115.19 C 77.5 117.2644 77.5 118.3016 76.94182 119.00964 A 2.6 2.6 0 0 1 76.50964 119.44182 C 75.8016 120 74.7644 120 72.69 120 L 71.31 120 C 69.2356 120 68.1984 120 67.49036 119.44182 A 2.6 2.6 0 0 1 67.05818 119.00964 C 66.5 118.3016 66.5 117.2644 66.5 115.19 L 66.5 38.81 C 66.5 36.7356 66.5 35.6984 67.05818 34.99036 A 2.6 2.6 0 0 1 67.49036 34.55818 C 68.1984 34 69.2356 34 71.31 34 Z" fill="#181B21" />
+    <path d="M 72.00005 38 C 73.03082 38 73.5462 38 73.91011 38.25819 A 1.4 1.4 0 0 1 74.24181 38.58989 C 74.5 38.9538 74.5 39.46918 74.5 40.49995 L 74.5 113.50005 C 74.5 114.53082 74.5 115.0462 74.24181 115.41011 A 1.4 1.4 0 0 1 73.91011 115.74181 C 73.5462 116 73.03082 116 72.00005 116 L 71.99995 116 C 70.96918 116 70.4538 116 70.08989 115.74181 A 1.4 1.4 0 0 1 69.75819 115.41011 C 69.5 115.0462 69.5 114.53082 69.5 113.50005 L 69.5 40.49995 C 69.5 39.46918 69.5 38.9538 69.75819 38.58989 A 1.4 1.4 0 0 1 70.08989 38.25819 C 70.4538 38 70.96918 38 71.99995 38 Z" fill="url(#yzam-red)" />
+    <path d="M 55,20 L 74,20 C 83,20 91,23 96,30 C 90,29 85,31 80,35 L 80,38 L 64,38 L 64,33 L 55,33 Z" fill="url(#yzam-steel)" stroke="#181B21" stroke-width="3.8" stroke-linejoin="round" />
+    <path d="M 52.43001 18.5 C 54.18527 18.5 55.0629 18.5 55.66202 18.9723 A 2.2 2.2 0 0 1 56.02771 19.33799 C 56.50001 19.93711 56.50001 20.81474 56.50001 22.57 L 56.5 30.43001 C 56.5 32.18527 56.5 33.0629 56.0277 33.66202 A 2.2 2.2 0 0 1 55.66201 34.02771 C 55.06289 34.50001 54.18526 34.50001 52.43 34.50001 L 52.06999 34.5 C 50.31473 34.5 49.4371 34.5 48.83798 34.0277 A 2.2 2.2 0 0 1 48.47229 33.66201 C 47.99999 33.06289 47.99999 32.18526 47.99999 30.43 L 48 22.56999 C 48 20.81473 48 19.9371 48.4723 19.33798 A 2.2 2.2 0 0 1 48.83799 18.97229 C 49.43711 18.49999 50.31474 18.49999 52.07 18.49999 Z" fill="url(#yzam-steel)" stroke="#181B21" stroke-width="3.8" stroke-linejoin="round" />
   </g>
 </g></svg>

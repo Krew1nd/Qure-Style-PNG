@@ -10,12 +10,11 @@
     <clipPath id="oh-circle">
       <circle cx="72" cy="72" r="60"/>
     </clipPath>
-    <mask id="oh-ring-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="144" height="144">
-      <rect width="144" height="144" fill="#fff"/>
-      <path d="M 12,113 L 72,53" fill="none" stroke="#000" stroke-width="26" stroke-linecap="butt"/>
-    </mask>
+    <clipPath id="oh-ring-clip" clipPathUnits="userSpaceOnUse">
+      <path clip-rule="evenodd" d="M 0,0 H 144 V 144 H 0 Z M 2.8076,103.8076 L 62.8076,43.8076 L 81.1924,62.1924 L 21.1924,122.1924 Z"/>
+    </clipPath>
   </defs>
-  <circle cx="72" cy="72" r="53.5" fill="none" stroke="url(#p11-openhab-grad)" stroke-width="13" mask="url(#oh-ring-mask)"/>
+  <circle cx="72" cy="72" r="53.5" fill="none" stroke="url(#p11-openhab-grad)" stroke-width="13" clip-path="url(#oh-ring-clip)"/>
   <g clip-path="url(#oh-circle)">
     <path d="M 15,110 L 72,53 L 103.5,84.5" fill="none" stroke="url(#p11-openhab-grad)" stroke-width="13" stroke-linecap="butt" stroke-linejoin="miter"/>
   </g>

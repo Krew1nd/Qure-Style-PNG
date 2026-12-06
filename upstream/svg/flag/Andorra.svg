@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(0.991501416 0 0 0.991501416 0.8101983 0.8101983)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144"/></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
 <title>安道尔</title>
 <defs>
-<mask id="ad-board" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="144" height="144" mask-type="alpha"><path d="M 116.6452 21.4745 c 8.9608 0 13.4413 0 16.8638 1.7439 a 16 16 0 0 1 6.9923 6.9923 c 1.7439 3.4226 1.7439 7.903 1.7439 16.8638 L 142.2452 96.4526 c 0 8.9608 0 13.4413 -1.7439 16.8638 a 16 16 0 0 1 -6.9923 6.9923 c -3.4226 1.7439 -7.903 1.7439 -16.8638 1.7439 L 26.929 122.0526 c -8.9608 0 -13.4413 0 -16.8638 -1.7439 a 16 16 0 0 1 -6.9923 -6.9923 c -1.7439 -3.4226 -1.7439 -7.903 -1.7439 -16.8638 L 1.329 47.0745 c 0 -8.9608 0 -13.4413 1.7439 -16.8638 a 16 16 0 0 1 6.9923 -6.9923 c 3.4226 -1.7439 7.903 -1.7439 16.8638 -1.7439 Z" fill="#FFFFFF" /></mask>
+<clipPath id="ad-board" clipPathUnits="userSpaceOnUse"><path d="M 112.6452 21.4745 C 125.41074 21.4745 131.79352 21.4745 136.1507 24.90943 A 16 16 0 0 1 138.81027 27.569 C 142.2452 31.92618 142.2452 38.30896 142.2452 51.0745 L 142.2452 92.4526 C 142.2452 105.21814 142.2452 111.60092 138.81027 115.9581 A 16 16 0 0 1 136.1507 118.61767 C 131.79352 122.0526 125.41074 122.0526 112.6452 122.0526 L 30.929 122.0526 C 18.16346 122.0526 11.78068 122.0526 7.4235 118.61767 A 16 16 0 0 1 4.76393 115.9581 C 1.329 111.60092 1.329 105.21814 1.329 92.4526 L 1.329 51.0745 C 1.329 38.30896 1.329 31.92618 4.76393 27.569 A 16 16 0 0 1 7.4235 24.90943 C 11.78068 21.4745 18.16346 21.4745 30.929 21.4745 Z" /></clipPath>
 <linearGradient id="ad-blue" x1="72" y1="21.4745" x2="72" y2="122.0526" gradientUnits="userSpaceOnUse"><stop stop-color="#3B7FE4" /><stop offset="1" stop-color="#1A359E" /></linearGradient>
 <linearGradient id="ad-yellow" x1="72" y1="21.4745" x2="72" y2="122.0526" gradientUnits="userSpaceOnUse"><stop stop-color="#FFDD3D" /><stop offset="1" stop-color="#F7BE00" /></linearGradient>
 <linearGradient id="ad-red" x1="72" y1="21.4745" x2="72" y2="122.0526" gradientUnits="userSpaceOnUse"><stop stop-color="#FF3F3E" /><stop offset="1" stop-color="#C00405" /></linearGradient>
 <linearGradient id="ad-emblem-red" x1="72" y1="48.0000" x2="72" y2="96.0000" gradientUnits="userSpaceOnUse"><stop stop-color="#FF3F3E" /><stop offset="1" stop-color="#C00405" /></linearGradient>
 <linearGradient id="ad-emblem-orange" x1="72" y1="48.0000" x2="72" y2="96.0000" gradientUnits="userSpaceOnUse"><stop stop-color="#FFB14A" /><stop offset="1" stop-color="#EE7D08" /></linearGradient>
 </defs>
-<g mask="url(#ad-board)">
+<g clip-path="url(#ad-board)">
 <path d="M 1.329 21.4745 h 44.0363 v 100.5781 h -44.0363 Z" fill="url(#ad-blue)" stroke="url(#ad-blue)" stroke-width="0.6" stroke-linejoin="round" />
 <path d="M 45.3653 21.4745 h 52.8436 v 100.5781 h -52.8436 Z" fill="url(#ad-yellow)" stroke="url(#ad-yellow)" stroke-width="0.6" stroke-linejoin="round" />
 <path d="M 98.2089 21.4745 h 44.0363 v 100.5781 h -44.0363 Z" fill="url(#ad-red)" stroke="url(#ad-red)" stroke-width="0.6" stroke-linejoin="round" />

@@ -2,7 +2,7 @@
 
 [English](README_en.md) · [简体中文](README.md)
 
-A Qure-style SVG icon pack containing **2,490 SVGs**: **2,219 common icons** and **271 regional & organization flags**, standardized to a **144 × 144** canvas. All flag SVGs feature **continuous Bézier curvature rounded corners**. Pull requests (**PRs**) following the icon design specifications are welcome to add missing icons.
+A Qure-style SVG icon pack containing **3,032 SVGs**: **2,219 common icons**, **271 rectangular flags**, **271 square flags**, and **271 circular flags**, standardized to a **144 × 144** canvas. **All rounded corners across every icon strictly use iOS continuous-curvature squircles (smooth Bézier curvature, `smoothing = 85%`) — plain `<rect rx>` or naive circular-arc corners are strictly forbidden.** Pull requests (**PRs**) following the [Icon Drawing Rules](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) are welcome.
 
 **[Open the Icon Preview Site →](https://aaandkk.github.io/qure/)**
 
@@ -14,7 +14,7 @@ Search, preview, download, and copy icon links on the preview site.
 
 <img src="https://avatars.githubusercontent.com/u/149130188?v=4" width="60" height="60" alt="aaANDkk's GitHub Avatar" style="border-radius: 80%;">
 
-**Qure-Style-SVG** · 2,490 icons · Author: [aaANDkk](https://github.com/aaANDkk)
+**Qure-Style-SVG** · 3,032 icons · Author: [aaANDkk](https://github.com/aaANDkk)
 
 Copy the subscription link below and add it to apps or tools that support JSON icon collections and SVG vector images:
 
@@ -35,11 +35,11 @@ Network utilities, system tools, AI, streaming, social platforms, and everyday s
 
 [![60 selected Qure-style common SVG icons](docs/assets/common-preview.svg)](https://aaandkk.github.io/qure/)
 
-### Regional Flags · 30 Selected Flags
+### Regional Flags · 30 Selected Regions
 
-A preview of commonly used regions. Browse the full collection on the [preview site](https://aaandkk.github.io/qure/).
+A preview of commonly used rectangular, square, and circular flags. Browse the full collection on the [preview site](https://aaandkk.github.io/qure/).
 
-[![30 selected Qure-style flag SVG icons](docs/assets/flags-preview.svg)](https://aaandkk.github.io/qure/)
+[![30 selected Qure-style regional flag SVG icons](docs/assets/flags-preview.svg)](https://aaandkk.github.io/qure/)
 
 ---
 
@@ -52,9 +52,19 @@ Find an icon on the [preview site](https://aaandkk.github.io/qure/) and copy its
   https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ChatGPT.svg
   ```
 
-- **Flag Icon Example**:
+- **Rectangular Flag Example**:
   ```text
   https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Japan.svg
+  ```
+
+- **Square Flag Example**:
+  ```text
+  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Japan.svg
+  ```
+
+- **Circular Flag Example**:
+  ```text
+  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Japan.svg
   ```
 
 ---
@@ -64,10 +74,22 @@ Find an icon on the [preview site](https://aaandkk.github.io/qure/) and copy its
 | Directory / File | Description |
 | :--- | :--- |
 | [`icon/svg/common/`](icon/svg/common/) | Common SVG source files |
-| [`icon/svg/flag/`](icon/svg/flag/) | Regional & organization flag SVG source files |
+| [`icon/svg/flag/`](icon/svg/flag/) | Regional & organization flag SVG source files (rectangular, `Square_` square & `Circle_` circular variants) |
 | [`docs/assets/`](docs/assets/) | Selected SVG preview images |
 | [`Other/Qure-Style-SVG.json`](Other/Qure-Style-SVG.json) | Icon pack manifest |
+| [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) | Icon design rules, continuous-curvature corner iron rule & SVG red lines |
+| [`scripts/build_icon_pack.py`](scripts/build_icon_pack.py) | Icon pack JSON manifest generator & validator script |
 | [`licenses/`](licenses/) | Third-party license texts |
+
+---
+
+## 📐 Design Iron Rules (Required for PRs)
+
+1. **Universal iOS Continuous-Curvature Rounded Corners (Iron Rule)**: Every rounded corner across **all icons** in this repository (tiles, cards, houses, frames, polygonal corners, etc.) MUST use **iOS continuous-curvature squircle curves (G2 zero-curvature entry, `smoothing = 85%`, `c ... a ... c` construction)**. Plain `<rect rx="..." ry="..." />` (excluding pure pills/circles), naive circular-arc `A` corner fillets, and single-cubic circular approximations (`k ≈ 0.552`) are strictly forbidden.
+2. **Standard Canvas & Safe Margin**: Every SVG uses `viewBox="0 0 144 144" width="144" height="144"` with a uniform `2px` safe margin and optically centered visual weight.
+3. **Pure Vector, Cross-Engine Anti-Aliasing**: Never use `<mask>`, `<filter>`, `<style>`, `mix-blend-mode`, `<image>`, or `<text>`, ensuring crisp rendering across Flutter (`flutter_svg` / `vector_graphics`) and modern browsers.
+
+See [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) for exact formulas, palettes, and validation checklists.
 
 > [!TIP]
 > All icon source files use SVG. Visit the [preview site](https://aaandkk.github.io/qure/) for the complete collection.

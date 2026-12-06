@@ -3,13 +3,13 @@
   <desc>Qure-style KernelSU icon with official geometric 2x2 checkered kernel-root emblem.</desc>
   <defs>
     <linearGradient id="ksu-ink" gradientUnits="userSpaceOnUse" x1="16" y1="16" x2="128" y2="128">
-      <stop offset="0.0" stop-color="#5B6E8C"/>
-      <stop offset="0.5" stop-color="#2E3B52"/>
-      <stop offset="1.0" stop-color="#192233"/>
+      <stop offset="0.0" stop-color="#5B6E8C" />
+      <stop offset="0.5" stop-color="#2E3B52" />
+      <stop offset="1.0" stop-color="#192233" />
     </linearGradient>
   </defs>
-  <rect x="16" y="16" width="112" height="112" rx="6" fill="#FFFFFF"/>
-  <rect x="14" y="14" width="58" height="58" fill="url(#ksu-ink)"/>
-  <rect x="72" y="72" width="58" height="58" fill="url(#ksu-ink)"/>
-  <rect x="14" y="14" width="116" height="116" fill="none" stroke="url(#ksu-ink)" stroke-width="11" stroke-linejoin="miter"/>
+  <path d="M 116.9 16 C 121.68708 16 124.08062 16 125.71456 17.2881 A 6 6 0 0 1 126.7119 18.28544 C 128 19.91938 128 22.31292 128 27.1 L 128 116.9 C 128 121.68708 128 124.08062 126.7119 125.71456 A 6 6 0 0 1 125.71456 126.7119 C 124.08062 128 121.68708 128 116.9 128 L 27.1 128 C 22.31292 128 19.91938 128 18.28544 126.7119 A 6 6 0 0 1 17.2881 125.71456 C 16 124.08062 16 121.68708 16 116.9 L 16 27.1 C 16 22.31292 16 19.91938 17.2881 18.28544 A 6 6 0 0 1 18.28544 17.2881 C 19.91938 16 22.31292 16 27.1 16 Z" fill="#FFFFFF" />
+  <rect x="14" y="14" width="58" height="58" fill="url(#ksu-ink)" />
+  <rect x="72" y="72" width="58" height="58" fill="url(#ksu-ink)" />
+  <rect x="14" y="14" width="116" height="116" fill="none" stroke="url(#ksu-ink)" stroke-width="11" stroke-linejoin="miter" />
 </g></svg>

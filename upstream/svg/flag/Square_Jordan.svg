@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <title>约旦</title>
+  <defs>
+    <clipPath id="sq-flag-clip" clipPathUnits="userSpaceOnUse">
+      <path d="M 93.4375 2 c 20.94347 0 31.41521 0 38.56372 5.63543 a 26.25 26.25 0 0 1 4.36335 4.36335 c 5.63543 7.14851 5.63543 17.62025 5.63543 38.56372 L 142 93.4375 c 0 20.94347 0 31.41521 -5.63543 38.56372 a 26.25 26.25 0 0 1 -4.36335 4.36335 c -7.14851 5.63543 -17.62025 5.63543 -38.56372 5.63543 L 50.5625 142 c -20.94347 0 -31.41521 0 -38.56372 -5.63543 a 26.25 26.25 0 0 1 -4.36335 -4.36335 c -5.63543 -7.14851 -5.63543 -17.62025 -5.63543 -38.56372 L 2 50.5625 c 0 -20.94347 0 -31.41521 5.63543 -38.56372 a 26.25 26.25 0 0 1 4.36335 -4.36335 c 7.14851 -5.63543 17.62025 -5.63543 38.56372 -5.63543 Z" />
+    </clipPath>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="jo-green" x1="72" y1="88.3" x2="72" y2="122.0526" gradientUnits="userSpaceOnUse"><stop stop-color="#35C879" /><stop offset="1" stop-color="#008344" /></linearGradient>
+
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="jo-white" x1="72" y1="21.4745" x2="72" y2="88.9" gradientUnits="userSpaceOnUse"><stop stop-color="#F5F5F5" /><stop offset="1" stop-color="#E6E6E6" /></linearGradient>
+
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="jo-black" x1="72" y1="21.4745" x2="72" y2="55.4" gradientUnits="userSpaceOnUse"><stop stop-color="#3D3838" /><stop offset="1" stop-color="#181616" /></linearGradient>
+
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="jo-red" x1="72" y1="21.4745" x2="72" y2="122.0526" gradientUnits="userSpaceOnUse"><stop stop-color="#FF3F3E" /><stop offset="1" stop-color="#C00405" /></linearGradient>
+  </defs>
+  <g clip-path="url(#sq-flag-clip)">
+    <g opacity="0.999">
+      <g xmlns="http://www.w3.org/2000/svg" transform="translate(0.1702 -28.6050) scale(1.00059 1.40190)"><path d="M 1.329 21.4745 h 140.9162 v 100.5781 h -140.9162 Z" fill="url(#jo-green)" stroke="url(#jo-green)" stroke-width="0.6" stroke-linejoin="round" />
+<path d="M 1.329 21.4745 h 140.9162 v 67.4 h -140.9162 Z" fill="url(#jo-white)" stroke="url(#jo-white)" stroke-width="0.6" stroke-linejoin="round" />
+<path d="M 1.329 21.4745 h 140.9162 v 33.9 h -140.9162 Z" fill="url(#jo-black)" stroke="url(#jo-black)" stroke-width="0.6" stroke-linejoin="round" />
+<path d="M 1.329 21.4745 v 100.5781 l 70.4581 -50.2891 Z" fill="url(#jo-red)" stroke="url(#jo-red)" stroke-width="0.6" stroke-linejoin="round" />
+</g>
+      <g xmlns="http://www.w3.org/2000/svg" transform="translate(34.45 71.51) scale(1.0000) translate(-33.99 -71.41)"><path d="m 30.71636,78.24612 l 1.1766,-4.8914 L 26.62924,73.35473 l 4.74766,-2.16086 l -3.28208,-3.90919 l 4.74766,2.16086 l 1.15595,-4.87175 l 1.1766,4.8914 L 39.90206,67.28468 l -3.30272,3.90919 l 4.74766,2.16086 L 36.10393,73.35473 l 1.1766,4.8914 l -3.28208,-3.92883 z" fill="url(#jo-white)" fill-rule="evenodd" stroke="url(#jo-white)" stroke-width="0.4" stroke-linejoin="round" />
+</g>
+    </g>
+  </g>
+</svg>

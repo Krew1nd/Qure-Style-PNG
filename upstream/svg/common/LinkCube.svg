@@ -3,7 +3,7 @@
   <desc>Qure-style geometric vector redraw of official LinkCube (linkcube.org) folded green leaf emblem; 144x144 canvas with 2px margin.</desc>
   <defs>
     <clipPath id="lc-leaf-clip" clipPathUnits="userSpaceOnUse">
-      <path d="M63.5 2 H128.5 V67 A48 48 0 0 1 80.5 115 H47.5 L21.8 140.7 A3.7 3.7 0 0 1 15.5 138.1 V50 A48 48 0 0 1 63.5 2 Z" />
+      <path d="M 104.3 2 L 128.5 2 L 128.5 34.0001 C 128.5 64.8556 128.5 80.28335 121.67101 91.67686 A 48 48 0 0 1 105.17686 108.17101 C 93.78335 115 78.3556 115 47.5001 115 L 47.5 115 L 27.18515 135.31485 C 22.65149 139.84851 20.38466 142.11534 18.40706 141.68144 A 3.7 3.7 0 0 1 17.20519 141.18361 C 15.5 140.09205 15.5 136.88627 15.5 130.47471 L 15.5 90.8 C 15.5 52.50337 15.5 33.35505 25.80479 20.28349 A 48 48 0 0 1 33.78349 12.30479 C 46.85505 2 66.00337 2 104.3 2 Z" />
     </clipPath>
     <linearGradient id="lc-base" gradientUnits="userSpaceOnUse" x1="32" y1="74" x2="118" y2="122">
       <stop offset="0" stop-color="#0CE056" />
@@ -31,19 +31,19 @@
   </defs>
 
   <g clip-path="url(#lc-leaf-clip)">
-    <!-- Base bright emerald body (bottom-right belly + stem tip) -->
+    
     <rect x="0" y="0" width="144" height="144" fill="url(#lc-base)" />
 
-    <!-- Subtle folded shadow triangle beneath the bottom-left horizontal fold -->
+    
     <path d="M24.2 115 H48.2 L38.2 125 Z" fill="url(#lc-fold-shadow)" />
 
-    <!-- Left curved leaf facet (overlaps 0.4px behind top-mid to guarantee zero seam) -->
+    
     <path d="M14 0 H64 V67.4 L14 117.4 Z" fill="url(#lc-left)" />
 
-    <!-- Top-center-right triangular facet -->
+    
     <path d="M63.5 0 H130 L63.5 67.5 Z" fill="url(#lc-top-mid)" />
 
-    <!-- Upper-right bright spring-green triangular facet -->
+    
     <path d="M128.5 2 L130 67 H63.5 Z" fill="url(#lc-top-right)" />
   </g>
 </svg>

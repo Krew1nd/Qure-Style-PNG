@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
+  <title>阿尔及利亚</title>
+  <defs>
+    <clipPath id="sq-flag-clip" clipPathUnits="userSpaceOnUse">
+      <path d="M 93.4375 2 c 20.94347 0 31.41521 0 38.56372 5.63543 a 26.25 26.25 0 0 1 4.36335 4.36335 c 5.63543 7.14851 5.63543 17.62025 5.63543 38.56372 L 142 93.4375 c 0 20.94347 0 31.41521 -5.63543 38.56372 a 26.25 26.25 0 0 1 -4.36335 4.36335 c -7.14851 5.63543 -17.62025 5.63543 -38.56372 5.63543 L 50.5625 142 c -20.94347 0 -31.41521 0 -38.56372 -5.63543 a 26.25 26.25 0 0 1 -4.36335 -4.36335 c -5.63543 -7.14851 -5.63543 -17.62025 -5.63543 -38.56372 L 2 50.5625 c 0 -20.94347 0 -31.41521 5.63543 -38.56372 a 26.25 26.25 0 0 1 4.36335 -4.36335 c 7.14851 -5.63543 17.62025 -5.63543 38.56372 -5.63543 Z" />
+    </clipPath>
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="dz-white" x1="72" y1="21.47450" x2="72" y2="122.05260" gradientUnits="userSpaceOnUse"><stop stop-color="#F5F5F5" /><stop offset="1" stop-color="#E6E6E6" /></linearGradient>
+
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="dz-green" x1="72" y1="21.47450" x2="72" y2="122.05260" gradientUnits="userSpaceOnUse"><stop stop-color="#35C879" /><stop offset="1" stop-color="#008344" /></linearGradient>
+
+    <linearGradient xmlns="http://www.w3.org/2000/svg" id="dz-red" x1="72" y1="46.61903" x2="72" y2="96.90807" gradientUnits="userSpaceOnUse"><stop stop-color="#FF3F3E" /><stop offset="1" stop-color="#C00405" /></linearGradient>
+  </defs>
+  <g clip-path="url(#sq-flag-clip)">
+    <g opacity="0.999">
+      <g xmlns="http://www.w3.org/2000/svg" transform="translate(0.1702 -28.6050) scale(1.00059 1.40190)"><path d="M1.329 21.4745h140.9162v100.5781h-140.9162Z" fill="url(#dz-white)" stroke="url(#dz-white)" stroke-width=".5" stroke-linejoin="round" />
+<path d="M 71.7871,21.4745 l 70.4581,0 l 0,100.5781 L 71.7871,122.0526 z" fill="url(#dz-white)" stroke="url(#dz-white)" stroke-width=".5" stroke-linejoin="round" />
+<path d="M 1.329,21.4745 l 70.4581,0 l 0,100.5781 L 1.329,122.0526 z" fill="url(#dz-green)" stroke="url(#dz-green)" stroke-width=".5" stroke-linejoin="round" />
+</g>
+      <g xmlns="http://www.w3.org/2000/svg" transform="translate(72.00 72.00) scale(1.1600) translate(-71.79 -71.76)"><path d="M 94.68598,59.19129 a 26.4218,25.1445 0 1,0 0,25.14453 a 21.1374,20.1156 0 1,1 0,-25.14453 m 0.88073,12.57226 l -23.77961,-7.37573 l 14.7962,19.27747 L 86.5833,59.86181 l -14.7962,19.27747 z" fill="url(#dz-red)" />
+</g>
+    </g>
+  </g>
+</svg>
