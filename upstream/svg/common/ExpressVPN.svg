@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.147540984 0 0 1.147540984 -10.62295082 -10.62295082)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>ExpressVPN</title>
-  <desc>Qure-style ExpressVPN icon. ExpressVPN 国际知名超高速加密网络安全连接</desc>
-  <defs>
-    <linearGradient id="p9-expressvpn-grad" gradientUnits="userSpaceOnUse" x1="72" y1="12" x2="72" y2="132">
-      <stop offset="0.0" stop-color="#E17074" />
-      <stop offset="0.5" stop-color="#DA3940" />
-      <stop offset="1.0" stop-color="#B81E25" />
-    </linearGradient>
-  </defs>
-  <path d="M 84.01062 22.93825 C 71.00963 22.93825 64.50914 22.93825 59.11337 25.76117 A 24.7762 24.7762 0 0 0 55.56242 28.02259 C 50.72247 31.71827 47.97339 37.60886 42.47523 49.39003 L 41.66775 51.12025 L 115.91491 51.12025 C 117.99908 51.12025 119.43258 52.68591 119.43258 54.51591 C 119.43258 56.34083 117.99908 57.90141 115.91491 57.90141 L 24.176 57.90141 L 11 86.0885 L 25.35533 86.0885 C 21.309 94.83183 20.26183 99.13741 20.26183 102.66016 C 20.26183 113.36058 29.00517 121.06183 42.70983 121.06183 L 84.59141 121.06183 C 93.59399 121.06183 101.55449 113.88416 101.55449 105.65933 C 101.55449 98.48674 95.42399 92.87474 87.46349 92.87474 L 39.44633 92.87474 C 35.00858 92.87474 32.91933 89.87558 34.74933 86.0885 L 95.03258 86.0885 C 115.38624 86.0885 132.99999 70.69108 132.99999 51.51166 C 132.99999 35.33142 119.69183 22.93825 101.68666 22.93825 Z" fill="url(#p9-expressvpn-grad)" />
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p9-expressvpn-grad" gradientUnits="userSpaceOnUse" x1="72" y1="3.15" x2="72" y2="140.85"><stop offset="0" stop-color="#E17074"/><stop offset="0.5" stop-color="#DA3940"/><stop offset="1" stop-color="#B81E25"/></linearGradient></defs><path d="M85.78 15.7c-14.92 0 -22.38 0 -28.57 3.24A28.43 28.43 0 0 0 53.14 21.53c-5.55 4.24 -8.71 11 -15.02 24.52l-0.93 1.99h85.2c2.39 0 4.04 1.8 4.04 3.9s-1.65 3.89 -4.04 3.89H17.12L2 88.17H18.47c-4.64 10.03 -5.85 14.97 -5.85 19.02c0 12.28 10.03 21.12 25.76 21.12H86.45c10.33 0 19.47 -8.24 19.47 -17.68c0 -8.23 -7.04 -14.67 -16.17 -14.67H34.64c-5.09 0 -7.49 -3.44 -5.39 -7.79H98.43C121.79 88.17 142 70.5 142 48.49C142 29.92 126.73 15.7 106.07 15.7Z" fill="url(#p9-expressvpn-grad)"/></svg>

@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.164725458 0 0 1.164725458 -11.860232945 -11.743760399)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>Progress</title>
-  <desc>Qure-style Progress icon. Progress 全球企业数字化体验与基础设施软件</desc>
-  <defs>
-    <linearGradient id="p9-progress-grad" gradientUnits="userSpaceOnUse" x1="72" y1="12" x2="72" y2="132">
-      <stop offset="0.0" stop-color="#84CE72" />
-      <stop offset="0.5" stop-color="#5BC241" />
-      <stop offset="1.0" stop-color="#43982E" />
-    </linearGradient>
-  </defs>
-  <path d="M 128.17784 46.12442 L 128.17784 103.78603 C 128.17784 105.80809 128.17784 106.81913 127.79735 107.69771 A 4.62003 4.62003 0 0 1 127.30937 108.55808 C 126.75058 109.33553 125.88285 109.8544 124.14739 110.89215 L 124.11782 110.90983 C 114.31275 116.58487 105.6827 121.5799 96.96264 126.60993 L 96.96264 61.73952 L 40.79728 29.26931 C 50.51735 23.68927 60.20241 18.05424 69.93247 12.4992 A 4.63503 4.63503 0 0 1 74.1175 12.4992 L 128.16784 43.7144 L 128.16784 46.12442 Z M 84.47256 68.93456 A 48158.8 48158.8 0 0 0 46.00232 46.71442 A 4.70003 4.70003 0 0 0 41.81729 46.71442 C 33.15224 51.71945 24.48218 56.71449 15.82212 61.73452 L 56.38738 85.15467 L 56.38738 131.99997 C 65.04744 127.00494 73.68749 121.9699 82.37255 117.02487 A 4.63503 4.63503 0 0 0 84.46756 113.40485 Z M 15.82712 108.58482 L 43.8923 124.78992 L 43.8923 92.34971 Z" fill="url(#p9-progress-grad)" />
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p9-progress-grad" gradientUnits="userSpaceOnUse" x1="72" y1="2.23" x2="72" y2="142"><stop offset="0" stop-color="#84CE72"/><stop offset="0.5" stop-color="#5BC241"/><stop offset="1" stop-color="#43982E"/></linearGradient></defs><path d="M137.43 41.98v67.16c0 2.36 0 3.53 -0.44 4.56A5.38 5.38 0 0 1 136.42 114.7c-0.65 0.91 -1.66 1.51 -3.68 2.72l-0.03 0.02c-11.42 6.61 -21.47 12.43 -31.63 18.29V60.17L35.66 22.35C46.98 15.85 58.26 9.28 69.59 2.81A5.4 5.4 0 0 1 74.47 2.81l62.95 36.36v2.81ZM86.53 68.55A56091.78 56091.78 0 0 0 41.72 42.67A5.47 5.47 0 0 0 36.85 42.67C26.75 48.5 16.65 54.31 6.57 60.16L53.82 87.44V142C63.9 136.18 73.97 130.32 84.08 124.56A5.4 5.4 0 0 0 86.52 120.34ZM6.57 114.73L39.26 133.6V95.82Z" fill="url(#p9-progress-grad)"/></svg>

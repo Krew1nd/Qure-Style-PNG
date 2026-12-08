@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.162790698 0 0 1.162790698 -11.720930233 -11.720930233)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>Atlassian</title>
-  <desc>Qure-style Atlassian icon. Atlassian Jira 与 Confluence 研发协同巨头</desc>
-  <defs>
-    <linearGradient id="p8-atlassian-grad" gradientUnits="userSpaceOnUse" x1="72" y1="12" x2="72" y2="132">
-      <stop offset="0.0" stop-color="#106EF9" />
-      <stop offset="0.5" stop-color="#0052CC" />
-      <stop offset="1.0" stop-color="#00398F" />
-    </linearGradient>
-  </defs>
-  <path d="M 47.58305 67.41767 A 3.41719 3.41719 0 0 0 41.77933 68.04807 L 14.49896 122.58098 C 12.57169 126.43357 11.60805 128.35987 12.24144 129.85435 A 3.51726 3.51726 0 0 0 12.80351 130.764 C 13.8567 131.99909 16.01058 131.99909 20.31835 131.99909 L 56.46374 131.99909 A 3.39218 3.39218 0 0 0 59.61577 130.04784 C 68.45644 111.78613 63.098 84.00331 47.57804 67.40766 Z M 69.16689 13.89334 A 77.6248 77.6248 0 0 0 64.63398 90.52749 L 83.56881 128.39713 C 84.37106 130.00164 84.77218 130.8039 85.45015 131.30511 A 3.51726 3.51726 0 0 0 85.94646 131.61185 C 86.69795 131.99409 87.5949 131.99409 89.38879 131.99409 L 123.68287 131.99409 C 127.98962 131.99409 130.143 131.99409 131.19617 130.75927 A 3.51726 3.51726 0 0 0 131.75829 129.84979 C 132.3918 128.3556 131.42885 126.42953 129.50295 122.57738 L 75.15073 13.86332 A 3.32213 3.32213 0 0 0 69.16689 13.89334 Z" fill="url(#p8-atlassian-grad)" />
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p8-atlassian-grad" gradientUnits="userSpaceOnUse" x1="72" y1="2.23" x2="72" y2="141.77"><stop offset="0" stop-color="#106EF9"/><stop offset="0.5" stop-color="#0052CC"/><stop offset="1" stop-color="#00398F"/></linearGradient></defs><path d="M43.61 66.67A3.97 3.97 0 0 0 36.86 67.4L5.14 130.82c-2.24 4.48 -3.36 6.72 -2.63 8.46A4.09 4.09 0 0 0 3.17 140.33c1.22 1.44 3.73 1.44 8.74 1.44H53.93A3.94 3.94 0 0 0 57.6 139.5C67.88 118.26 61.65 85.96 43.6 66.66ZM68.71 4.43A90.26 90.26 0 0 0 63.43 93.54l22.02 44.03c0.93 1.87 1.4 2.8 2.19 3.38A4.09 4.09 0 0 0 88.22 141.32c0.87 0.44 1.92 0.44 4 0.44H132.1c5.01 0 7.51 0 8.74 -1.44A4.09 4.09 0 0 0 141.49 139.27c0.74 -1.74 -0.38 -3.98 -2.62 -8.46L75.66 4.4A3.86 3.86 0 0 0 68.71 4.43Z" fill="url(#p8-atlassian-grad)"/></svg>

@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.166666667 0 0 1.166666667 -12 -12)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>ElectronFiddle</title>
-  <desc>Qure-style ElectronFiddle icon. Electron Fiddle 极速体验与测试跨平台 Electron 桌面应用的沙箱</desc>
-  <defs>
-    <linearGradient id="p11-electronfiddle-grad" gradientUnits="userSpaceOnUse" x1="72" y1="12" x2="72" y2="132">
-      <stop offset="0.0" stop-color="#EAB271" />
-      <stop offset="0.5" stop-color="#E79537" />
-      <stop offset="1.0" stop-color="#CD7714" />
-    </linearGradient>
-  </defs>
-  <path d="M 56.85712 12 C 52.29783 12 50.01818 12 48.46199 13.22681 A 5.7145 5.7145 0 0 0 47.51211 14.17669 C 46.2853 15.73288 46.2853 18.01253 46.2853 22.57183 L 46.2853 87.006 C 36.4273 89.5435 29.1428 98.4925 29.1428 109.143 C 29.1428 121.7665 39.3763 132 51.9998 132 C 64.6233 132 74.8568 121.7665 74.8568 109.143 C 74.8568 98.4925 67.5723 89.543 57.7143 87.006 L 57.7143 63.4285 L 81.3873 63.4285 C 84.0923 63.4285 86.2853 60.87 86.2853 57.7145 C 86.2853 54.5585 84.0923 52 81.3873 52 L 57.7148 52 L 57.7148 23.4285 L 109.1433 23.4285 C 112.2993 23.4285 114.8573 20.87 114.8573 17.7145 C 114.8568 14.5585 112.2988 12 109.1428 12 Z M 51.9998 97.7145 C 58.3118 97.7145 63.4283 102.831 63.4283 109.143 C 63.4283 115.4545 58.3118 120.5715 51.9998 120.5715 C 45.6878 120.5715 40.5713 115.4545 40.5713 109.143 C 40.5713 102.831 45.6878 97.7145 51.9998 97.7145 Z" fill="url(#p11-electronfiddle-grad)" />
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p11-electronfiddle-grad" gradientUnits="userSpaceOnUse" x1="72" y1="2" x2="72" y2="142"><stop offset="0" stop-color="#EAB271"/><stop offset="0.5" stop-color="#E79537"/><stop offset="1" stop-color="#CD7714"/></linearGradient></defs><path d="M54.33 2C49.01 2 46.35 2 44.54 3.43A6.67 6.67 0 0 0 43.43 4.54C42 6.36 42 9.01 42 14.33V89.51c-11.5 2.96 -20 13.4 -20 25.83C22 130.06 33.94 142 48.67 142S75.33 130.06 75.33 115.33c0 -12.43 -8.5 -22.87 -20 -25.83V62H82.95c3.16 0 5.71 -2.98 5.71 -6.67S86.11 48.67 82.95 48.67H55.33V15.33h60c3.68 0 6.67 -2.98 6.67 -6.67S119.02 2 115.33 2ZM48.67 102C56.03 102 62 107.97 62 115.33s-5.97 13.33 -13.33 13.33S35.33 122.7 35.33 115.33S41.3 102 48.67 102Z" fill="url(#p11-electronfiddle-grad)"/></svg>

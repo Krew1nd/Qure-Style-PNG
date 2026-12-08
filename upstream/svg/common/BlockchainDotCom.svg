@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.151315789 0 0 1.151315789 -10.894736842 -10.894736842)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>BlockchainDotCom</title>
-  <desc>Qure-style BlockchainDotCom icon. Blockchain.com 历史最悠久且广受信赖的加密货币钱包与浏览器</desc>
-  <defs>
-    <linearGradient id="p10-blockchaindotcom-grad" gradientUnits="userSpaceOnUse" x1="72" y1="12" x2="72" y2="132">
-      <stop offset="0.0" stop-color="#24375F" />
-      <stop offset="0.5" stop-color="#121D33" />
-      <stop offset="1.0" stop-color="#0A111F" />
-    </linearGradient>
-  </defs>
-  <path d="M 111.55419 44.77518 L 93.03332 26.20399 C 84.09766 17.24404 79.62983 12.76407 74.17022 12.11356 A 15.8408 15.8408 0 0 0 70.44324 12.11103 C 64.98276 12.75412 60.50885 17.22803 51.56103 26.17584 L 32.96169 44.77518 L 72.14426 64.32857 Z M 122.2555 56.06764 L 122.22761 56.03975 C 127.61881 61.43095 130.31442 64.12656 131.51619 67.15849 A 15.764 15.764 0 0 1 131.54451 78.70396 C 130.35763 81.74175 127.67529 84.45055 122.31061 89.86814 L 83.21693 129.34737 A 13.5641 13.5641 0 0 1 79.57909 131.99996 L 79.57909 77.43995 Z M 21.74502 56.06764 L 21.77291 56.03975 C 16.38104 61.43162 13.68511 64.12755 12.48341 67.15996 A 15.763 15.763 0 0 0 12.45509 78.70248 C 13.64189 81.74075 16.32457 84.44988 21.68991 89.86814 L 60.78359 129.34737 C 61.84008 130.42862 63.06987 131.32494 64.42143 131.99996 L 64.42143 77.43995 Z" fill="url(#p10-blockchaindotcom-grad)" />
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p10-blockchaindotcom-grad" gradientUnits="userSpaceOnUse" x1="72" y1="2.92" x2="72" y2="141.08"><stop offset="0" stop-color="#24375F"/><stop offset="0.5" stop-color="#121D33"/><stop offset="1" stop-color="#0A111F"/></linearGradient></defs><path d="M117.54 40.66L96.22 19.27C85.93 8.96 80.78 3.8 74.5 3.05A18.24 18.24 0 0 0 70.21 3.05C63.92 3.79 58.77 8.94 48.47 19.24L27.05 40.66L72.17 63.17ZM129.86 53.66l-0.03 -0.03c6.21 6.21 9.31 9.31 10.69 12.8A18.15 18.15 0 0 1 140.55 79.72c-1.37 3.5 -4.45 6.62 -10.63 12.85L84.91 138.02A15.62 15.62 0 0 1 80.73 141.08V78.26ZM14.14 53.66l0.03 -0.03C7.97 59.83 4.86 62.94 3.48 66.43A18.15 18.15 0 0 0 3.45 79.72c1.37 3.5 4.45 6.62 10.63 12.86l45.01 45.45c1.22 1.24 2.63 2.28 4.19 3.05V78.26Z" fill="url(#p10-blockchaindotcom-grad)"/></svg>

@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144">
-  <title>GLaDOS</title>
-  <desc>Qure-style vector redraw of the GLaDOS six slanted frequency bars emblem.</desc>
-  <defs>
-    <linearGradient id="gl-bar" gradientUnits="userSpaceOnUse" x1="52" y1="22" x2="92" y2="122">
-      <stop offset="0" stop-color="#768099" />
-      <stop offset="0.48" stop-color="#4A5266" />
-      <stop offset="1" stop-color="#2F3545" />
-    </linearGradient>
-  </defs>
-  <path d="M 6.12,116.10 L 17.95,119.07 L 25.24,90.08 L 13.40,87.11 Z" fill="url(#gl-bar)" />
-  <path d="M 27.92,116.10 L 39.75,119.07 L 56.56,52.15 L 44.73,49.18 Z" fill="url(#gl-bar)" />
-  <path d="M 49.72,116.10 L 61.55,119.07 L 84.45,27.90 L 72.62,24.93 Z" fill="url(#gl-bar)" />
-  <path d="M 71.52,116.10 L 83.35,119.07 L 106.25,27.90 L 94.42,24.93 Z" fill="url(#gl-bar)" />
-  <path d="M 93.32,116.10 L 105.15,119.07 L 122.44,50.24 L 110.61,47.27 Z" fill="url(#gl-bar)" />
-  <path d="M 115.12,116.10 L 126.95,119.07 L 137.88,75.58 L 126.05,72.61 Z" fill="url(#gl-bar)" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="gl-bar" gradientUnits="userSpaceOnUse" x1="52" y1="22" x2="92" y2="122"><stop offset="0" stop-color="#768099"/><stop offset="0.48" stop-color="#4A5266"/><stop offset="1" stop-color="#2F3545"/></linearGradient></defs><path d="M6.12 116.1l11.83 2.97L25.24 90.08L13.4 87.11Z" fill="url(#gl-bar)"/><path d="M27.92 116.1l11.83 2.97L56.56 52.15L44.73 49.18Z" fill="url(#gl-bar)"/><path d="M49.72 116.1l11.83 2.97L84.45 27.9L72.62 24.93Z" fill="url(#gl-bar)"/><path d="M71.52 116.1l11.83 2.97L106.25 27.9L94.42 24.93Z" fill="url(#gl-bar)"/><path d="M93.32 116.1l11.83 2.97L122.44 50.24L110.61 47.27Z" fill="url(#gl-bar)"/><path d="M115.12 116.1l11.83 2.97L137.88 75.58L126.05 72.61Z" fill="url(#gl-bar)"/></svg>

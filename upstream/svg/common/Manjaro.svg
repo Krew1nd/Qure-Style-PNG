@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.166666667 0 0 1.166666667 -12 -12)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>Manjaro</title>
-  <desc>Qure-style Manjaro icon. Manjaro 基于 Arch Linux 打造的直观友好滚动更新发行版</desc>
-  <defs>
-    <linearGradient id="p10-manjaro-grad" gradientUnits="userSpaceOnUse" x1="72" y1="12" x2="72" y2="132">
-      <stop offset="0.0" stop-color="#62D0BA" />
-      <stop offset="0.5" stop-color="#35BFA4" />
-      <stop offset="1.0" stop-color="#25927C" />
-    </linearGradient>
-  </defs>
-  <path d="M 32.13725 12 C 23.45269 12 19.11041 12 16.14616 14.33683 A 10.885 10.885 0 0 0 14.33683 16.14616 C 12 19.11041 12 23.45269 12 32.13725 L 12 111.81645 C 12 120.52096 12 124.87321 14.34219 127.84426 A 10.91 10.91 0 0 0 16.15569 129.65776 C 19.12674 131.99995 23.47899 131.99995 32.1835 131.99995 L 44.72499 131.99995 L 44.72499 44.72499 L 88.36497 44.72499 L 88.36497 12 Z M 99.27497 12 L 99.27497 131.99995 L 111.8627 131.99995 C 120.54726 131.99995 124.88954 131.99995 127.85379 129.66312 A 10.885 10.885 0 0 0 129.66312 127.85379 C 131.99995 124.88954 131.99995 120.54726 131.99995 111.8627 L 131.99995 32.13725 C 131.99995 23.45269 131.99995 19.11041 129.66312 16.14616 A 10.885 10.885 0 0 0 127.85379 14.33683 C 124.88954 12 120.54726 12 111.8627 12 Z M 55.63498 55.63498 L 55.63498 131.99995 L 88.36497 131.99995 L 88.36497 55.63498 Z" fill="url(#p10-manjaro-grad)" />
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p10-manjaro-grad" gradientUnits="userSpaceOnUse" x1="72" y1="2" x2="72" y2="142"><stop offset="0" stop-color="#62D0BA"/><stop offset="0.5" stop-color="#35BFA4"/><stop offset="1" stop-color="#25927C"/></linearGradient></defs><path d="M25.49 2C15.36 2 10.3 2 6.84 4.73A12.7 12.7 0 0 0 4.73 6.84C2 10.3 2 15.36 2 25.49v92.96c0 10.16 0 15.23 2.73 18.7A12.73 12.73 0 0 0 6.85 139.27C10.31 142 15.39 142 25.55 142H40.18V40.18H91.09V2ZM103.82 2V142h14.69c10.13 0 15.2 0 18.66 -2.73A12.7 12.7 0 0 0 139.27 137.16C142 133.7 142 128.64 142 118.51V25.49c0 -10.13 0 -15.2 -2.73 -18.66A12.7 12.7 0 0 0 137.16 4.73C133.7 2 128.64 2 118.51 2ZM52.91 52.91V142H91.09V52.91Z" fill="url(#p10-manjaro-grad)"/></svg>

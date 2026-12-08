@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(0.939597 0 0 0.939597 4.818792 4.348993)"><g data-canvas-fit="2px" transform="matrix(1.313320826 0 0 1.313320826 -22.69043152 -23.084427767)"><g>
-  <title>NextUI</title>
-  <desc>Qure-style NextUI icon. HeroUI (原 NextUI) 优雅美观现代的 React 全功能组件库</desc>
-  <defs>
-    <linearGradient id="p11-heroui-grad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0.0" stop-color="#4A4A4E" />
-      <stop offset="0.5" stop-color="#2B2B2F" />
-      <stop offset="1.0" stop-color="#16161A" />
-    </linearGradient>
-  </defs>
-  <g transform="translate(-40.5, -40.6667) scale(9.3333)">
-    <path d="M14.108 6.913h-.933v6.702a2.88 2.88 0 0 1-.362 1.45c-.24.424-.596.77-1.025 1-.443.244-.96.365-1.553.365-.592 0-1.108-.121-1.55-.364a2.603 2.603 0 0 1-1.024-1 2.865 2.865 0 0 1-.365-1.45V6.912h-.933v6.767a3.558 3.558 0 0 0 .489 1.862c.327.547.798.994 1.362 1.292.582.316 1.256.474 2.021.474.769 0 1.444-.157 2.024-.471a3.473 3.473 0 0 0 1.36-1.293c.33-.565.5-1.21.49-1.864V6.913Zm3.648 10.22V6.914h-.933v10.22h.933Z" fill="url(#p11-heroui-grad)"  stroke="url(#p11-heroui-grad)" stroke-width="0.68" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill"/>
-  </g>
-</g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p11-heroui-grad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A4A4E"/><stop offset="0.5" stop-color="#2B2B2F"/><stop offset="1" stop-color="#16161A"/></linearGradient></defs><path d="M96.01 12.1H85.26V89.28A33.17 33.17 0 0 1 81.09 105.98c-2.76 4.88 -6.86 8.87 -11.81 11.52c-5.1 2.81 -11.06 4.2 -17.89 4.2S38.64 120.31 33.55 117.51A29.98 29.98 0 0 1 21.76 105.99A33 33 0 0 1 17.55 89.3V12.08H6.81V90.02A40.98 40.98 0 0 0 12.44 111.47c3.77 6.3 9.19 11.45 15.69 14.88c6.7 3.64 14.47 5.46 23.28 5.46c8.86 0 16.63 -1.81 23.31 -5.42A40 40 0 0 0 90.38 111.49c3.8 -6.51 5.76 -13.94 5.64 -21.47V12.1ZM138.02 129.8V12.11H127.28V129.81h10.75Z" fill="url(#p11-heroui-grad)" stroke="url(#p11-heroui-grad)" stroke-width="7.83" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill"/></svg>

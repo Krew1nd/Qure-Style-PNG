@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.147540984 0 0 1.147540984 -10.62295082 -10.62295082)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>Snapcraft</title>
-  <desc>Qure-style Snapcraft icon. Snapcraft Canonical 跨平台软件包管理</desc>
-  <defs>
-    <linearGradient id="p8-snapcraft-grad" gradientUnits="userSpaceOnUse" x1="72" y1="12" x2="72" y2="132">
-      <stop offset="0.0" stop-color="#EB815B" />
-      <stop offset="0.5" stop-color="#E95420" />
-      <stop offset="1.0" stop-color="#BE3C0E" />
-    </linearGradient>
-  </defs>
-  <path d="M 52.53023 68.61955 A 0.53883 0.53883 0 0 0 51.65083 68.73138 L 19.91604 130.28458 A 0.53374 0.53374 0 0 0 20.0787 130.96065 C 20.28203 131.10807 20.59211 131.0979 20.78019 130.89965 L 65.97037 84.59116 A 0.54391 0.54391 0 0 0 65.99579 83.85917 L 52.53023 68.60939 Z M 102.14285 50.73156 L 11.74216 12.98327 C 11.20841 12.75961 10.76109 13.4306 11.14233 13.84743 L 72.31428 79.28931 A 0.55916 0.55916 0 0 0 72.69553 79.46215 A 0.51849 0.51849 0 0 0 73.07677 79.30965 L 102.29535 51.61605 A 0.53883 0.53883 0 0 0 102.13269 50.73156 Z M 132.88133 53.5121 L 122.00829 31.62193 C 121.76542 31.13296 121.64398 30.88847 121.43795 30.73567 A 1.06748 1.06748 0 0 0 121.28708 30.64215 C 121.05857 30.5256 120.78559 30.5256 120.23962 30.5256 L 76.21823 30.5256 A 1.07765 1.07765 0 0 0 75.81157 32.59957 L 131.52409 54.99133 A 1.07257 1.07257 0 0 0 132.88641 53.51719 Z" fill="url(#p8-snapcraft-grad)" />
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p8-snapcraft-grad" gradientUnits="userSpaceOnUse" x1="72" y1="3.15" x2="72" y2="140.85"><stop offset="0" stop-color="#EB815B"/><stop offset="0.5" stop-color="#E95420"/><stop offset="1" stop-color="#BE3C0E"/></linearGradient></defs><path d="M49.66 68.12A0.62 0.62 0 0 0 48.65 68.25L12.23 138.88A0.61 0.61 0 0 0 12.42 139.66c0.23 0.17 0.59 0.16 0.8 -0.07L65.08 86.45A0.62 0.62 0 0 0 65.11 85.61L49.66 68.11ZM106.59 47.59L2.85 4.28C2.24 4.02 1.73 4.79 2.16 5.27l70.2 75.1A0.64 0.64 0 0 0 72.8 80.56A0.59 0.59 0 0 0 73.24 80.39L106.77 48.61A0.62 0.62 0 0 0 106.58 47.59ZM141.86 50.78L129.39 25.66c-0.28 -0.56 -0.42 -0.84 -0.65 -1.02A1.22 1.22 0 0 0 128.56 24.54c-0.26 -0.13 -0.58 -0.13 -1.2 -0.13H76.84A1.24 1.24 0 0 0 76.37 26.79l63.93 25.7A1.23 1.23 0 0 0 141.87 50.79Z" fill="url(#p8-snapcraft-grad)"/></svg>

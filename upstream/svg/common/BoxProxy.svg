@@ -1,18 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.044776 0 0 1.044776 -3.223881 -3.223881)">
-  <title>BoxProxy</title>
-  <desc>Qure-style BoxProxy icon with official double concentric rounded-square emblem in steel-cobalt and electric blue.</desc>
-  <defs>
-    <linearGradient id="bp-outer" gradientUnits="userSpaceOnUse" x1="12" y1="12" x2="132" y2="132">
-      <stop offset="0.0" stop-color="#5E7399" />
-      <stop offset="0.5" stop-color="#33425E" />
-      <stop offset="1.0" stop-color="#1E283D" />
-    </linearGradient>
-    <linearGradient id="bp-inner" gradientUnits="userSpaceOnUse" x1="28" y1="28" x2="116" y2="116">
-      <stop offset="0.0" stop-color="#40C4FF" />
-      <stop offset="0.52" stop-color="#1C82FF" />
-      <stop offset="1.0" stop-color="#0B52D6" />
-    </linearGradient>
-  </defs>
-  <path d="M 80.2 12 C 102.5397 12 113.70955 12 121.33463 18.01113 A 28 28 0 0 1 125.98887 22.66537 C 132 30.29045 132 41.4603 132 63.8 L 132 80.2 C 132 102.5397 132 113.70955 125.98887 121.33463 A 28 28 0 0 1 121.33463 125.98887 C 113.70955 132 102.5397 132 80.2 132 L 63.8 132 C 41.4603 132 30.29045 132 22.66537 125.98887 A 28 28 0 0 1 18.01113 121.33463 C 12 113.70955 12 102.5397 12 80.2 L 12 63.8 C 12 41.4603 12 30.29045 18.01113 22.66537 A 28 28 0 0 1 22.66537 18.01113 C 30.29045 12 41.4603 12 63.8 12 Z" fill="none" stroke="url(#bp-outer)" stroke-width="14" />
-  <path d="M 81.40001 33 C 94.16555 33 100.54833 33 104.90551 36.43493 A 16 16 0 0 1 107.56508 39.0945 C 111.00001 43.45168 111.00001 49.83446 111.00001 62.6 L 111 81.40001 C 111 94.16555 111 100.54833 107.56507 104.90551 A 16 16 0 0 1 104.9055 107.56508 C 100.54832 111.00001 94.16554 111.00001 81.4 111.00001 L 62.59999 111 C 49.83445 111 43.45167 111 39.09449 107.56507 A 16 16 0 0 1 36.43492 104.9055 C 32.99999 100.54832 32.99999 94.16554 32.99999 81.4 L 33 62.59999 C 33 49.83445 33 43.45167 36.43493 39.09449 A 16 16 0 0 1 39.0945 36.43492 C 43.45168 32.99999 49.83446 32.99999 62.6 32.99999 Z" fill="none" stroke="url(#bp-inner)" stroke-width="12.5" />
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="bp-outer" gradientUnits="userSpaceOnUse" x1="9.31" y1="9.31" x2="134.69" y2="134.69"><stop offset="0" stop-color="#5E7399"/><stop offset="0.5" stop-color="#33425E"/><stop offset="1" stop-color="#1E283D"/></linearGradient><linearGradient id="bp-inner" gradientUnits="userSpaceOnUse" x1="26.03" y1="26.03" x2="117.97" y2="117.97"><stop offset="0" stop-color="#40C4FF"/><stop offset="0.52" stop-color="#1C82FF"/><stop offset="1" stop-color="#0B52D6"/></linearGradient></defs><path d="M80.57 9.31c23.34 0 35.01 0 42.98 6.28A29.25 29.25 0 0 1 128.41 20.46c6.28 7.97 6.28 19.64 6.28 42.98V80.57c0 23.34 0 35.01 -6.28 42.98A29.25 29.25 0 0 1 123.54 128.41c-7.97 6.28 -19.64 6.28 -42.98 6.28H63.43c-23.34 0 -35.01 0 -42.98 -6.28A29.25 29.25 0 0 1 15.59 123.54C9.31 115.58 9.31 103.91 9.31 80.57V63.43c0 -23.34 0 -35.01 6.28 -42.98A29.25 29.25 0 0 1 20.46 15.59C28.42 9.31 40.09 9.31 63.43 9.31Z" fill="none" stroke="url(#bp-outer)" stroke-width="14.63"/><path d="M81.82 31.25c13.34 0 20.01 0 24.56 3.59A16.72 16.72 0 0 1 109.16 37.62c3.59 4.55 3.59 11.22 3.59 24.56V81.82c0 13.34 0 20.01 -3.59 24.56A16.72 16.72 0 0 1 106.38 109.16c-4.55 3.59 -11.22 3.59 -24.56 3.59H62.18c-13.34 0 -20.01 0 -24.56 -3.59A16.72 16.72 0 0 1 34.84 106.38C31.25 101.83 31.25 95.16 31.25 81.82V62.18c0 -13.34 0 -20.01 3.59 -24.56A16.72 16.72 0 0 1 37.62 34.84c4.55 -3.59 11.22 -3.59 24.56 -3.59Z" fill="none" stroke="url(#bp-inner)" stroke-width="13.06"/></svg>

@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.186440678 0 0 1.186440678 -13.423728814 -13.423728814)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>UV</title>
-  <desc>Qure-style UV icon. uv Astral 出品的极速 Python 包安装器与全流程依赖解析</desc>
-  <defs>
-    <linearGradient id="p15-uv-grad" gradientUnits="userSpaceOnUse" x1="72" y1="12" x2="72" y2="132">
-      <stop offset="0.0" stop-color="#E797EE" />
-      <stop offset="0.5" stop-color="#DE5FE9" />
-      <stop offset="1.0" stop-color="#D725E6" />
-    </linearGradient>
-  </defs>
-  <path d="M 12.99998 13.52017 L 13.24767 72.27257 L 13.40372 109.28632 C 13.44324 118.66136 13.46299 123.34888 15.9991 126.53818 A 11.75057 11.75057 0 0 0 17.96052 128.48314 C 21.17108 130.99228 25.8586 130.97254 35.23365 130.93305 L 72.24748 130.77712 L 101.62387 130.65315 L 104.61086 130.64052 C 111.08101 130.6132 116.31177 125.25025 116.31177 118.7798 L 121.69352 118.7798 L 121.69352 130.52801 L 130.99996 130.52918 L 130.50438 13.0248 L 76.45241 13.25267 L 76.68038 60.08137 L 76.68038 89.40283 L 71.98015 89.40283 L 67.05197 89.40283 L 67.27993 60.12103 L 67.05197 13.2923 Z" fill="url(#p15-uv-grad)" fill-rule="evenodd" />
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p15-uv-grad" gradientUnits="userSpaceOnUse" x1="72" y1="0.81" x2="72" y2="143.19"><stop offset="0" stop-color="#E797EE"/><stop offset="0.5" stop-color="#DE5FE9"/><stop offset="1" stop-color="#D725E6"/></linearGradient></defs><path d="M2 2.62L2.29 72.32l0.19 43.91c0.05 11.12 0.07 16.68 3.08 20.47A13.94 13.94 0 0 0 7.89 139.01c3.81 2.98 9.37 2.95 20.49 2.91l43.91 -0.19l34.85 -0.15l3.54 -0.01c7.68 -0.03 13.88 -6.4 13.88 -14.07h6.39v13.94H142L141.41 2.03L77.28 2.3l0.27 55.56V92.65H71.98H66.13L66.4 57.91L66.13 2.35Z" fill="url(#p15-uv-grad)" fill-rule="evenodd"/></svg>

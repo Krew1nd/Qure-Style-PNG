@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.184433164 0 0 1.184433164 -13.160744501 -13.279187817)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>Jina</title>
-  <desc>Qure-style Jina (Jina AI) icon from LobeHub (provider).</desc>
-  <defs>
-    <linearGradient id="p17-jina-dot" gradientUnits="userSpaceOnUse" x1="12.0000" y1="2.0000" x2="12.0000" y2="21.4930"><stop offset="0.0" stop-color="#F38484" /><stop offset="0.5" stop-color="#EB5757" /><stop offset="1.0" stop-color="#DF1212" /></linearGradient>
-    <linearGradient id="p17-jina-stem" gradientUnits="userSpaceOnUse" x1="12.0000" y1="2.0000" x2="12.0000" y2="21.4930"><stop offset="0.0" stop-color="#00F7F7" /><stop offset="0.5" stop-color="#009191" /><stop offset="1.0" stop-color="#006363" /></linearGradient>
-  </defs>
-  <g transform="translate(1.2032, 2.6974) scale(5.899853)" fill-rule="evenodd">
-    <path d="M6.608 21.416a4.608 4.608 0 100-9.217 4.608 4.608 0 000 9.217z" fill="url(#p17-jina-dot)" />
-    <path d="M 20.894 2.015 C 21.508 2.015 22 2.507 22 3.121 L 22 12.123 C 22 17.253 17.852 21.432 12.783 21.493 L 12.783 12.138 L 12.75614 4.04948 C 12.7532 3.16587 12.75173 2.72407 12.98874 2.42224 A 1.10416 1.10416 0 0 1 13.17236 2.23801 C 13.4734 2 13.91521 2 14.79882 2 L 21.017 2 Z" fill="url(#p17-jina-stem)" />
-  </g>
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.184433164 0 0 1.184433164 -13.160744501 -13.279187817)"><g><defs><linearGradient id="p17-jina-dot" gradientUnits="userSpaceOnUse" x1="12.0000" y1="2.0000" x2="12.0000" y2="21.4930"><stop offset="0" stop-color="#F38484"/><stop offset="0.5" stop-color="#EB5757"/><stop offset="1" stop-color="#DF1212"/></linearGradient><linearGradient id="p17-jina-stem" gradientUnits="userSpaceOnUse" x1="12.0000" y1="2.0000" x2="12.0000" y2="21.4930"><stop offset="0" stop-color="#00F7F7"/><stop offset="0.5" stop-color="#009191"/><stop offset="1" stop-color="#006363"/></linearGradient></defs><g transform="translate(1.2032, 2.6974) scale(5.899853)" fill-rule="evenodd"><path d="M6.61 21.42A4.61 4.61 0 1 0 6.61 12.2A4.61 4.61 0 0 0 6.61 21.42Z" fill="url(#p17-jina-dot)"/><path d="M20.89 2.02C21.51 2.02 22 2.51 22 3.12v9c0 5.13 -4.15 9.31 -9.22 9.37V12.14L12.76 4.05c0 -0.88 0 -1.33 0.23 -1.63A1.1 1.1 0 0 1 13.17 2.24C13.47 2 13.92 2 14.8 2h6.22Z" fill="url(#p17-jina-stem)"/></g></g></g></svg>

@@ -1,15 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.25 0 0 1.25 -18 -18)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>小黑盒</title>
-  <desc>Qure standard boutique pure vector icon for 小黑盒. Transparent background, no squircle baseplate.</desc>
-  <defs>
-    <linearGradient id="p12-xiaoheihe-grad" gradientUnits="userSpaceOnUse" x1="72" y1="16" x2="72" y2="128">
-      <stop offset="0.0" stop-color="#38383D" />
-      <stop offset="0.5" stop-color="#1C1C1F" />
-      <stop offset="1.0" stop-color="#0A0A0D" />
-    </linearGradient>
-  </defs>
-  <path d="M 45.6 18 L 98.4 18 C 111.16554 18 117.54832 18 121.9055 21.43493 A 16 16 0 0 1 124.56507 24.0945 C 128 28.45168 128 34.83446 128 47.6 L 128 96.4 C 128 109.16554 128 115.54832 124.56507 119.9055 A 16 16 0 0 1 121.9055 122.56507 C 117.54832 126 111.16554 126 98.4 126 L 45.6 126 C 32.83446 126 26.45168 126 22.0945 122.56507 A 16 16 0 0 1 19.43493 119.9055 C 16 115.54832 16 109.16554 16 96.4 L 16 47.6 C 16 34.83446 16 28.45168 19.43493 24.0945 A 16 16 0 0 1 22.0945 21.43493 C 26.45168 18 32.83446 18 45.6 18 Z" fill="url(#p12-xiaoheihe-grad)" />
-  <path d="M 48 56 H 60 V 44 H 70 V 56 H 82 V 66 H 70 V 78 H 60 V 66 H 48 Z" fill="#FFFFFF" />
-  <path d="M 96 52 A 6 6 0 1 1 95.9 52 Z" fill="#FFFFFF" />
-  <path d="M 106 68 A 6 6 0 1 1 105.9 68 Z" fill="#FFFFFF" />
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p12-xiaoheihe-grad" gradientUnits="userSpaceOnUse" x1="72" y1="2" x2="72" y2="142"><stop offset="0" stop-color="#38383D"/><stop offset="0.5" stop-color="#1C1C1F"/><stop offset="1" stop-color="#0A0A0D"/></linearGradient></defs><path d="M39 4.5h66c15.96 0 23.94 0 29.38 4.29A20 20 0 0 1 137.71 12.12C142 17.56 142 25.54 142 41.5v61c0 15.96 0 23.94 -4.29 29.38A20 20 0 0 1 134.38 135.21c-5.45 4.29 -13.42 4.29 -29.38 4.29H39c-15.96 0 -23.94 0 -29.38 -4.29A20 20 0 0 1 6.29 131.88C2 126.44 2 118.46 2 102.5v-61C2 25.54 2 17.56 6.29 12.12A20 20 0 0 1 9.62 8.79C15.06 4.5 23.04 4.5 39 4.5Z" fill="url(#p12-xiaoheihe-grad)"/><path d="M42 52H57V37H69.5V52h15V64.5h-15v15H57v-15H42Z" fill="#FFFFFF"/><path d="M102 47A7.5 7.5 0 1 1 101.88 47Z" fill="#FFFFFF"/><path d="M114.5 67A7.5 7.5 0 1 1 114.38 67Z" fill="#FFFFFF"/></svg>

@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.166666667 0 0 1.166666667 -12 -12)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144"/></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>Tailscale</title>
-  <desc>Qure-style Tailscale icon. Tailscale 零配置 WireGuard 组网</desc>
-  <defs>
-    <linearGradient id="p7-tailscale-grad" gradientUnits="userSpaceOnUse" x1="72" y1="12" x2="72" y2="132">
-      <stop offset="0.0" stop-color="#46546D" />
-      <stop offset="0.5" stop-color="#2D3748" />
-      <stop offset="1.0" stop-color="#151A23" />
-    </linearGradient>
-  </defs>
-  <path d="M 132,72 a 15,15 0 0,1 -30,0 a 15,15 0 0,1 30,0 z m -45,45 a 15,15 0 0,1 -30,0 a 15,15 0 0,1 30,0 z m 0,-45 a 15,15 0 0,1 -30,0 a 15,15 0 0,1 30,0 z m 30,-30 a 15,15 0 0,1 0,-30 a 15,15 0 0,1 0,30 z m 0,-2.5 a 12.5,12.5 0 0,0 0,-25 a 12.5,12.5 0 0,0 0,25 z M 27,132 a 15,15 0 0,1 0,-30 a 15,15 0 0,1 0,30 z m 0,-2.5 a 12.5,12.5 0 0,0 0,-25 a 12.5,12.5 0 0,0 0,25 z m 90,2.5 a 15,15 0 0,1 0,-30 a 15,15 0 0,1 0,30 z m 0,-2.5 a 12.5,12.5 0 0,0 0,-25 a 12.5,12.5 0 0,0 0,25 z M 42,72 a 15,15 0 0,1 -30,0 a 15,15 0 0,1 30,0 z m 45,-45 a 15,15 0 0,1 -30,0 a 15,15 0 0,1 30,0 z m -15,12.5 a 12.5,12.5 0 0,0 0,-25 a 12.5,12.5 0 0,0 0,25 z M 42,27 a 15,15 0 0,1 -30,0 a 15,15 0 0,1 30,0 z M 27,39.5 a 12.5,12.5 0 0,0 0,-25 a 12.5,12.5 0 0,0 0,25 z" fill="url(#p7-tailscale-grad)" />
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p7-tailscale-grad" gradientUnits="userSpaceOnUse" x1="72" y1="2" x2="72" y2="142"><stop offset="0" stop-color="#46546D"/><stop offset="1" stop-color="#151A23"/></linearGradient></defs><path d="M142 72A17.5 17.5 0 0 1 107 72A17.5 17.5 0 0 1 142 72ZM89.5 124.5A17.5 17.5 0 0 1 54.5 124.5A17.5 17.5 0 0 1 89.5 124.5ZM89.5 72A17.5 17.5 0 0 1 54.5 72A17.5 17.5 0 0 1 89.5 72ZM124.5 37A17.5 17.5 0 0 1 124.5 2A17.5 17.5 0 0 1 124.5 37ZM124.5 34.08A14.58 14.58 0 0 0 124.5 4.92A14.58 14.58 0 0 0 124.5 34.08ZM19.5 142A17.5 17.5 0 0 1 19.5 107A17.5 17.5 0 0 1 19.5 142ZM19.5 139.08A14.58 14.58 0 0 0 19.5 109.92A14.58 14.58 0 0 0 19.5 139.08ZM124.5 142A17.5 17.5 0 0 1 124.5 107A17.5 17.5 0 0 1 124.5 142ZM124.5 139.08A14.58 14.58 0 0 0 124.5 109.92A14.58 14.58 0 0 0 124.5 139.08ZM37 72A17.5 17.5 0 0 1 2 72A17.5 17.5 0 0 1 37 72ZM89.5 19.5A17.5 17.5 0 0 1 54.5 19.5A17.5 17.5 0 0 1 89.5 19.5ZM72 34.08A14.58 14.58 0 0 0 72 4.92A14.58 14.58 0 0 0 72 34.08ZM37 19.5A17.5 17.5 0 0 1 2 19.5A17.5 17.5 0 0 1 37 19.5ZM19.5 34.08A14.58 14.58 0 0 0 19.5 4.92A14.58 14.58 0 0 0 19.5 34.08Z" fill="url(#p7-tailscale-grad)"/></svg>

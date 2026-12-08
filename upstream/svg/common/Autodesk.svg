@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.147540984 0 0 1.147540984 -10.62295082 -10.62295082)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>Autodesk</title>
-  <desc>Qure-style Autodesk icon. Autodesk 全球工程设计与 3D 建模工业软件</desc>
-  <defs>
-    <linearGradient id="p8-autodesk-grad" gradientUnits="userSpaceOnUse" x1="72" y1="12" x2="72" y2="132">
-      <stop offset="0.0" stop-color="#27B4F3" />
-      <stop offset="0.5" stop-color="#0696D7" />
-      <stop offset="1.0" stop-color="#016E9F" />
-    </linearGradient>
-  </defs>
-  <path d="M 11.65575 113.68969 L 86.38075 67.24836 L 125.14116 67.24836 C 126.33574 67.24836 127.40324 68.20403 127.40324 69.51045 C 127.40324 70.57795 126.93558 71.06086 126.33574 71.4167 L 89.62391 93.39194 C 87.23475 94.83053 86.40616 97.68736 86.40616 99.82236 L 86.3655 113.67444 L 132.99999 113.67444 L 132.99999 35.58861 C 132.99999 33.31335 132.99999 32.17572 132.38777 31.39912 A 2.85175 2.85175 0 0 0 131.91374 30.92509 C 131.13714 30.31287 129.99951 30.31287 127.72425 30.31287 L 85.53691 30.31287 L 11 76.53561 L 11 113.67953 L 11.65575 113.67953 Z" fill="url(#p8-autodesk-grad)" />
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p8-autodesk-grad" gradientUnits="userSpaceOnUse" x1="72" y1="3.15" x2="72" y2="140.85"><stop offset="0" stop-color="#27B4F3"/><stop offset="0.5" stop-color="#0696D7"/><stop offset="1" stop-color="#016E9F"/></linearGradient></defs><path d="M2.75 119.84L88.5 66.55h44.48c1.37 0 2.6 1.1 2.6 2.6c0 1.23 -0.54 1.78 -1.23 2.19L92.22 96.55c-2.74 1.65 -3.69 4.93 -3.69 7.38l-0.05 15.9H142V30.22c0 -2.61 0 -3.92 -0.7 -4.81A3.27 3.27 0 0 0 140.75 24.86c-0.89 -0.7 -2.2 -0.7 -4.81 -0.7H87.53L2 77.2v42.62H2.75Z" fill="url(#p8-autodesk-grad)"/></svg>

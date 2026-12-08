@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.186440678 0 0 1.186440678 -13.423728814 -13.423728814)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144"/></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>Appwrite</title>
-  <desc>Qure-style Appwrite (Appwrite) icon from LobeHub (application).</desc>
-  <defs>
-    <linearGradient id="p17-appwrite-g0" gradientUnits="userSpaceOnUse" x1="12.0000" y1="1.4190" x2="12.0000" y2="22.5810"><stop offset="0.0" stop-color="#FF6D96" /><stop offset="0.5" stop-color="#FD366E" /><stop offset="1.0" stop-color="#E60041" /></linearGradient>
-  </defs>
-  <g transform="translate(13.0000, 13.0000) scale(4.916667)">
-    <path d="M24 17.291v5.29H10.557A10.58 10.58 0 0 1 0 12.715v-1.43c.048-.735.174-1.463.374-2.171C1.63 4.673 5.713 1.419 10.557 1.419c4.844 0 8.927 3.254 10.183 7.695h-5.749a5.283 5.283 0 0 0-4.434-2.404 5.282 5.282 0 0 0-4.434 2.404A5.23 5.23 0 0 0 5.267 12a5.27 5.27 0 0 0 1.66 3.848 5.27 5.27 0 0 0 3.63 1.443H24Zm0-6.734v5.291h-9.813A5.276 5.276 0 0 0 15.848 12c0-.5-.07-.984-.199-1.443H24Z" fill="url(#p17-appwrite-g0)"></path>
-  </g>
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.186440678 0 0 1.186440678 -13.423728814 -13.423728814)"><g><defs><linearGradient id="p17-appwrite-g0" gradientUnits="userSpaceOnUse" x1="12.0000" y1="1.4190" x2="12.0000" y2="22.5810"><stop offset="0" stop-color="#FF6D96"/><stop offset="0.5" stop-color="#FD366E"/><stop offset="1" stop-color="#E60041"/></linearGradient></defs><g transform="translate(13.0000, 13.0000) scale(4.916667)"><path d="M24 17.29v5.29H10.56A10.58 10.58 0 0 1 0 12.71V11.29C0.05 10.55 0.17 9.82 0.37 9.11C1.63 4.67 5.71 1.42 10.56 1.42s8.93 3.25 10.18 7.7H14.99A5.28 5.28 0 0 0 10.56 6.71A5.28 5.28 0 0 0 6.12 9.11A5.23 5.23 0 0 0 5.27 12A5.27 5.27 0 0 0 6.93 15.85A5.27 5.27 0 0 0 10.56 17.29ZM24 10.56v5.29H14.19A5.28 5.28 0 0 0 15.85 12c0 -0.5 -0.07 -0.98 -0.2 -1.44Z" fill="url(#p17-appwrite-g0)"/></g></g></g></svg>

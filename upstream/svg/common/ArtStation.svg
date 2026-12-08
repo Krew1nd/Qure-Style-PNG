@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><g data-canvas-fit="2px" transform="matrix(1.147540984 0 0 1.147540984 -10.62295082 -10.62295082)"><defs><clipPath id="canvas-fit-clip" clipPathUnits="userSpaceOnUse"><rect x="0" y="0" width="144" height="144" /></clipPath></defs><g clip-path="url(#canvas-fit-clip)">
-  <title>ArtStation</title>
-  <desc>Qure-style ArtStation icon. ArtStation 游戏与影视 CG 概念艺术</desc>
-  <defs>
-    <linearGradient id="p7-artstation-grad" gradientUnits="userSpaceOnUse" x1="72" y1="12" x2="72" y2="132">
-      <stop offset="0.0" stop-color="#51C1EF" />
-      <stop offset="0.5" stop-color="#13AFF0" />
-      <stop offset="1.0" stop-color="#0789BE" />
-    </linearGradient>
-  </defs>
-  <path d="M 11 101.09191 L 21.30392 118.90899 L 21.309 118.90899 A 12.322 12.322 0 0 0 32.30933 125.68508 L 100.71574 125.68508 L 86.52308 101.09191 Z M 132.99999 101.21899 C 132.99999 98.75866 132.27308 96.46608 131.02766 94.53949 L 93.75601 29.74431 C 90.81393 24.62963 89.34289 22.0723 87.04291 20.48845 A 12.322 12.322 0 0 0 85.36663 19.51887 C 82.84691 18.31492 79.89667 18.31492 73.99618 18.31492 L 58.87991 18.31492 L 120.78983 125.57833 L 130.54983 108.67624 C 132.47133 105.43816 132.99999 104.00466 132.99999 101.21899 Z M 76.42758 83.6205 L 48.759 35.69483 L 21.08533 83.6205 Z" fill="url(#p7-artstation-grad)" />
-</g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144"><defs><linearGradient id="p7-artstation-grad" gradientUnits="userSpaceOnUse" x1="72" y1="3.15" x2="72" y2="140.85"><stop offset="0" stop-color="#51C1EF"/><stop offset="0.5" stop-color="#13AFF0"/><stop offset="1" stop-color="#0789BE"/></linearGradient></defs><path d="M2 105.38l11.82 20.45A14.14 14.14 0 0 0 26.45 133.61h78.5L88.67 105.38ZM142 105.53c0 -2.82 -0.83 -5.45 -2.26 -7.67L96.97 23.51C93.59 17.64 91.9 14.71 89.26 12.89A14.14 14.14 0 0 0 87.34 11.78C84.45 10.39 81.06 10.39 74.29 10.39H56.94l71.04 123.09l11.2 -19.4c2.21 -3.72 2.81 -5.36 2.81 -8.56ZM77.08 85.34l-31.75 -55l-31.76 55Z" fill="url(#p7-artstation-grad)"/></svg>
