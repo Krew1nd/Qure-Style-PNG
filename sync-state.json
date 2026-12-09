@@ -1,11 +1,11 @@
 {
   "upstream": "aaANDkk/Qure_Style_SVG",
-  "upstream_commit": "fb1731e2e2e9aa3b41b4d01d1b3269dff83b6d5f",
+  "upstream_commit": "f328a552f443fe8ebcaba7c110bf89a816b9066c",
   "renderer": "resvg-2.6.2-256-v1",
   "size": 256,
-  "count": 3032,
+  "count": 3034,
   "categories": {
-    "common": 2219,
+    "common": 2221,
     "flag": 813
   },
   "icons": {
@@ -7658,12 +7658,20 @@
       "png_sha256": "ce68030a2513130a851cb5c415cdea02c9aab9ccd462bb875911617cdba8ff75"
     },
     "common/TikTok(1).svg": {
+      "svg_sha256": "f5da3bb89c41a1718d7dfd8a80d399245a7b5e279477625080aff79a2ca7150d",
+      "png_sha256": "f871f82f98f8644c07e2f79da0e23b359a16a1a9d57bde8422487851aec34f85"
+    },
+    "common/TikTok(2).svg": {
+      "svg_sha256": "086b733fc770968d35bbc9ad04486b587256501ff45b45062444f5d667b04cf6",
+      "png_sha256": "446d5dff9afcd06f2a2a09f96374c6d9deec39f5b98a09a76aea277b7dfef441"
+    },
+    "common/TikTok(3).svg": {
       "svg_sha256": "17fa3552d6fe11afce89394a10a0118c6e29f96ccd6d1672aceba8eb358404e2",
       "png_sha256": "94fc06e049059d76cc96081cf9ed50b06112a3f3cec1c2dcc9b845a4f870b4a3"
     },
     "common/TikTok.svg": {
-      "svg_sha256": "499ca776cbca2de7911a6a9bc1ab8bd65624613ac135d7677e7f0e313a30f7c0",
-      "png_sha256": "cf38be6b5d425815dddbc338d35d98770e25de4170749a240c90eae9b2033f52"
+      "svg_sha256": "6b3a09840e2cb35b6a6cfa5b318566172eb36af8baa0917dc8ab50dabdaf2c95",
+      "png_sha256": "5ecfb3fe5aabd05b415f921eb7f278299e0898d0de56bf05edc76cb3f1eb98ff"
     },
     "common/TimescaleDB.svg": {
       "svg_sha256": "3bd3ef7bafadfe445e75f99771b3a9f39949c62b149001b58c00ccd012901864",

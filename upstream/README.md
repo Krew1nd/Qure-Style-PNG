@@ -2,7 +2,7 @@
 
 [English](README_en.md) · [简体中文](README.md)
 
-Qure 风格的 SVG 图标集，包含 **3032 个 SVG**：**2219 个通用图标**、**271 个矩形旗帜**、**271 个方形旗帜**、**271 个圆形旗帜**，统一为 **144 × 144** 画布，全库圆角均采用 G2 连续曲率贝塞尔曲线绘制。
+Qure 风格的 SVG 图标集，包含 **3034 个 SVG**：**2221 个通用图标**、**271 个矩形旗帜**、**271 个方形旗帜**、**271 个圆形旗帜**，统一为 **144 × 144** 画布，全库圆角均采用 G2 连续曲率贝塞尔曲线绘制。
 
 **[前往图标预览站 →](https://aaandkk.github.io/qure/)**
 
@@ -14,7 +14,7 @@ Qure 风格的 SVG 图标集，包含 **3032 个 SVG**：**2219 个通用图标*
 
 <img src="https://avatars.githubusercontent.com/u/149130188?v=4" width="60" height="60" alt="aaANDkk 的 GitHub 头像" style="border-radius: 80%;">
 
-**Qure-Style-SVG** · 3032 个图标 · 作者：[aaANDkk](https://github.com/aaANDkk)
+**Qure-Style-SVG** · 3034 个图标 · 作者：[aaANDkk](https://github.com/aaANDkk)
 
 复制下方订阅链接，添加到支持 JSON 图标集与 SVG 矢量格式的应用或工具中：
 
