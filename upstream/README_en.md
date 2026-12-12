@@ -1,8 +1,8 @@
-# Qure-Style-SVG
+﻿# Qure-Style-SVG
 
 [English](README_en.md) · [简体中文](README.md)
 
-A Qure-style SVG icon pack containing **3,034 SVGs**: **2,221 common icons**, **271 rectangular flags**, **271 square flags**, and **271 circular flags**, standardized to a **144 × 144** canvas with G2 continuous-curvature Bézier rounded corners throughout.
+A Qure-style SVG icon pack containing **3,034 SVGs**: **2,221 common icons**, **271 rectangular flags**, **271 square flags**, and **271 circular flags**, standardized to a **144 × 144** canvas with G2 continuous-curvature Bézier rounded corners throughout. The same set is also available as **3,034 PNGs at 288 × 288**, rasterized directly from the SVGs.
 
 **[Open the Icon Preview Site →](https://aaandkk.github.io/qure/)**
 
@@ -16,14 +16,22 @@ Search, preview, download, and copy icon links on the preview site.
 
 **Qure-Style-SVG** · 3,034 icons · Author: [aaANDkk](https://github.com/aaANDkk)
 
-Copy the subscription link below and add it to apps or tools that support JSON icon collections and SVG vector images:
+Copy one of the subscription links below and add it to apps or tools that support JSON icon collections:
+
+**SVG edition** (vector; the client must support SVG)
 
 ```text
 https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-SVG.json
 ```
 
+**PNG edition** (288 × 288, for clients that only support PNG)
+
+```text
+https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-SVG-PNG.json
+```
+
 > [!NOTE]
-> All images in the manifest are in SVG vector format; the application must support both JSON icon collections and SVG images. Apps that only support PNG cannot load this icon pack directly.
+> Both manifests contain the same icons in the same order; only the image format differs. The SVG edition requires SVG support, while the PNG edition works in bitmap-only clients.
 
 ---
 
@@ -64,33 +72,7 @@ Please include the icon name and **at least one of the following**:
 2. **Standard Canvas & Safe Margin**: Every SVG uses `viewBox="0 0 144 144" width="144" height="144"` with a uniform `2px` safe margin and optically centered visual weight.
 3. **Pure Vector, Cross-Engine Anti-Aliasing**: Never use `<mask>`, `<filter>`, `<style>`, `<image>`, or `<text>`, ensuring crisp rendering across Flutter (`flutter_svg` / `vector_graphics`) and modern browsers.
 
-See [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) for exact formulas, palettes, and validation checklists.
-
----
-
-## 🔗 Using Individual Icons
-
-Find an icon on the [preview site](https://aaandkk.github.io/qure/) and copy its URL, or use the raw file URLs below (filenames are case-sensitive):
-
-- **Common Icon Example**:
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ChatGPT.svg
-  ```
-
-- **Rectangular Flag Example**:
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Japan.svg
-  ```
-
-- **Square Flag Example**:
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Japan.svg
-  ```
-
-- **Circular Flag Example**:
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Japan.svg
-  ```
+See [`docs/图标绘画规则.md`](docs/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) for exact formulas, palettes, and validation checklists.
 
 ---
 
@@ -100,14 +82,16 @@ Find an icon on the [preview site](https://aaandkk.github.io/qure/) and copy its
 | :--- | :--- |
 | [`icon/svg/common/`](icon/svg/common/) | Common SVG source files |
 | [`icon/svg/flag/`](icon/svg/flag/) | Regional & organization flag SVG source files (rectangular, `Square_` square & `Circle_` circular variants) |
+| [`icon/png/`](icon/png/) | PNGs exported from the SVGs (288 × 288, transparent, same layout as `icon/svg/`) |
 | [`docs/assets/`](docs/assets/) | Selected SVG preview images |
-| [`Other/Qure-Style-SVG.json`](Other/Qure-Style-SVG.json) | Icon pack manifest |
-| [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) | Icon design rules, continuous-curvature corner iron rule & SVG red lines |
-| [`scripts/build_icon_pack.py`](scripts/build_icon_pack.py) | Icon pack JSON manifest generator & validator script |
+| [`docs/图标绘画规则.md`](docs/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) | Icon design rules, continuous-curvature corner iron rule & SVG red lines |
+| [`Other/Qure-Style-SVG.json`](Other/Qure-Style-SVG.json) | SVG edition icon pack manifest |
+| [`Other/Qure-Style-SVG-PNG.json`](Other/Qure-Style-SVG-PNG.json) | PNG edition icon pack manifest |
+| [`scripts/build_icon_pack.py`](scripts/build_icon_pack.py) | SVG / PNG manifest generator & validator script |
 | [`licenses/`](licenses/) | Third-party license texts |
 
 > [!TIP]
-> All icon source files use SVG. Visit the [preview site](https://aaandkk.github.io/qure/) for the complete collection.
+> `icon/svg/` is the single source of truth; everything in `icon/png/` is rasterized from it (288 × 288).
 
 ---
 

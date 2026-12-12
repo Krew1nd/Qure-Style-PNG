@@ -1,6 +1,6 @@
 {
   "upstream": "aaANDkk/Qure_Style_SVG",
-  "upstream_commit": "f328a552f443fe8ebcaba7c110bf89a816b9066c",
+  "upstream_commit": "768776bb5f8971a2e38661ce9e01debd3198b2d6",
   "renderer": "resvg-2.6.2-256-v1",
   "size": 256,
   "count": 3034,

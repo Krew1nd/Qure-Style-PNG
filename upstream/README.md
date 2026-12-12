@@ -1,8 +1,8 @@
-# Qure-Style-SVG
+﻿# Qure-Style-SVG
 
 [English](README_en.md) · [简体中文](README.md)
 
-Qure 风格的 SVG 图标集，包含 **3034 个 SVG**：**2221 个通用图标**、**271 个矩形旗帜**、**271 个方形旗帜**、**271 个圆形旗帜**，统一为 **144 × 144** 画布，全库圆角均采用 G2 连续曲率贝塞尔曲线绘制。
+Qure 风格的 SVG 图标集，包含 **3034 个 SVG**：**2221 个通用图标**、**271 个矩形旗帜**、**271 个方形旗帜**、**271 个圆形旗帜**，统一为 **144 × 144** 画布，全库圆角均采用 G2 连续曲率贝塞尔曲线绘制。另附同款 **3034 张 288 × 288 PNG**，由 SVG 直接导出。
 
 **[前往图标预览站 →](https://aaandkk.github.io/qure/)**
 
@@ -16,14 +16,22 @@ Qure 风格的 SVG 图标集，包含 **3034 个 SVG**：**2221 个通用图标*
 
 **Qure-Style-SVG** · 3034 个图标 · 作者：[aaANDkk](https://github.com/aaANDkk)
 
-复制下方订阅链接，添加到支持 JSON 图标集与 SVG 矢量格式的应用或工具中：
+复制下方订阅链接，添加到支持 JSON 图标集的应用或工具中：
+
+**SVG 版**（矢量，客户端需支持 SVG）
 
 ```text
 https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-SVG.json
 ```
 
+**PNG 版**（288 × 288，适配仅支持 PNG 的客户端）
+
+```text
+https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-SVG-PNG.json
+```
+
 > [!NOTE]
-> 清单中的图片均为 SVG 矢量格式；使用方需同时支持 JSON 图标集和 SVG 格式，仅支持 PNG 的应用无法直接加载此图标包。
+> 两个清单的图标与顺序完全一致，仅图片格式不同：SVG 版需客户端支持矢量格式，PNG 版可直接用于只认位图的客户端。
 
 ---
 
@@ -64,33 +72,7 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 2. **统一画布与安全边距**：所有 SVG 统一 `viewBox="0 0 144 144" width="144" height="144"`，四周保留 `2px` 安全边距，主体视觉重量居中。
 3. **纯矢量跨端零锯齿**：严禁使用 `<mask>`、`<filter>`、`<style>`、`<image>`、`<text>` 等在 Flutter（`flutter_svg` / `vector_graphics`）等引擎中会引发锯齿、发虚或失效的写法。
 
-完整参数、色板与公式详见 [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md)。
-
----
-
-## 🔗 单个图标使用
-
-在[图标预览站](https://aaandkk.github.io/qure/)搜索图标并复制链接，也可直接使用以下原始文件链接（文件名区分大小写）：
-
-- **通用图标示例**：
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/common/ChatGPT.svg
-  ```
-
-- **矩形旗帜示例**：
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Japan.svg
-  ```
-
-- **方形旗帜示例**：
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Square_Japan.svg
-  ```
-
-- **圆形旗帜示例**：
-  ```text
-  https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/icon/svg/flag/Circle_Japan.svg
-  ```
+完整参数、色板与公式详见 [`docs/图标绘画规则.md`](docs/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md)。
 
 ---
 
@@ -100,14 +82,16 @@ https://raw.githubusercontent.com/aaANDkk/Qure_Style_SVG/main/Other/Qure-Style-S
 | :--- | :--- |
 | [`icon/svg/common/`](icon/svg/common/) | 通用 SVG 图标源文件 |
 | [`icon/svg/flag/`](icon/svg/flag/) | 地区与组织旗帜 SVG 源文件（含矩形、`Square_` 方形与 `Circle_` 圆形三套） |
+| [`icon/png/`](icon/png/) | 由 SVG 导出的 PNG（288 × 288，透明底，目录结构与 `icon/svg/` 一致） |
 | [`docs/assets/`](docs/assets/) | 精选 SVG 预览图 |
-| [`Other/Qure-Style-SVG.json`](Other/Qure-Style-SVG.json) | 图标包清单 |
-| [`Other/图标绘画规则.md`](Other/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) | 图标设计规范、连续曲率圆角铁律与 SVG 红线 |
-| [`scripts/build_icon_pack.py`](scripts/build_icon_pack.py) | 图标包 JSON 清单生成与校验脚本 |
+| [`docs/图标绘画规则.md`](docs/%E5%9B%BE%E6%A0%87%E7%BB%98%E7%94%BB%E8%A7%84%E5%88%99.md) | 图标设计规范、连续曲率圆角铁律与 SVG 红线 |
+| [`Other/Qure-Style-SVG.json`](Other/Qure-Style-SVG.json) | SVG 版图标包清单 |
+| [`Other/Qure-Style-SVG-PNG.json`](Other/Qure-Style-SVG-PNG.json) | PNG 版图标包清单 |
+| [`scripts/build_icon_pack.py`](scripts/build_icon_pack.py) | SVG / PNG 两版清单的生成与校验脚本 |
 | [`licenses/`](licenses/) | 第三方许可文本 |
 
 > [!TIP]
-> 所有图标源文件均为 SVG 格式，完整图标库请前往[图标预览站](https://aaandkk.github.io/qure/)查看。
+> `icon/svg/` 是唯一源文件，`icon/png/` 全部由 SVG 直接栅格化导出（288 × 288）。
 
 ---
 
